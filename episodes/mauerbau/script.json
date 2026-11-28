@@ -1,0 +1,844 @@
+{
+ "slug": "mauerbau",
+ "title": "13. August 1961: Über Nacht wird Berlin durch die Mauer geteilt",
+ "year_label": "1961",
+ "place": "Berlin",
+ "hook_question": "Wie konnte eine ganze Millionenstadt über Nacht durch eine Grenze zerrissen werden?",
+ "intro": "Am 13. August 1961 begann der Bau der Berliner Mauer. Die Dokumentation zeigt die Hintergründe der Abriegelung und die Folgen für die geteilte Stadt.",
+ "hashtags": [
+  "#Berlin",
+  "#Mauerbau",
+  "#Geschichte",
+  "#KalterKrieg"
+ ],
+ "tags": [
+  "Berlin 1961",
+  "Berliner Mauer",
+  "Grenze",
+  "DDR",
+  "Kalter Krieg",
+  "Ost-Berlin",
+  "West-Berlin",
+  "Flucht"
+ ],
+ "cover": {
+  "hero": "barbed wire and concrete wall blocking a city street in Berlin",
+  "hooks": [
+   "ÜBER NACHT",
+   "GETEILTE STADT",
+   "DIE GRENZE"
+  ],
+  "tag": "1.378 KM",
+  "stamp": "VERBOTEN?"
+ },
+ "sources": [
+  {
+   "what": "Berliner Mauer",
+   "where": "de.wikipedia.org/wiki/Berliner_Mauer",
+   "revision": 271989391
+  },
+  {
+   "what": "Ost-Berlin",
+   "where": "de.wikipedia.org/wiki/Ost-Berlin",
+   "revision": 272149252
+  }
+ ],
+ "chapters": [
+  {
+   "title": "Vier Sektoren in Berlin",
+   "lines": [
+    {
+     "text": "Nach dem Ende des Zweiten Weltkriegs teilen die alliierten Siegermächte Deutschland im Jahre neunzehnhundertfünfundvierzig in vier Besatzungszonen auf.",
+     "en": "After the end of the Second World War, the Allied victor powers divide Germany into four occupation zones in the year 1945.",
+     "look": "a ruined city street with four flags of different nations fluttering"
+    },
+    {
+     "text": "Auch das Gebiet von Groß-Berlin wird in vier Teile getrennt und unter gemeinsame Verwaltung gestellt.",
+     "en": "The area of Greater Berlin is also divided into four parts and placed under joint administration.",
+     "look": "a large map of Berlin divided into four distinct colored sectors"
+    },
+    {
+     "text": "Die oberste Regierungsgewalt steht dem Alliierten Kontrollrat zu.",
+     "en": "The supreme governmental authority belongs to the Allied Control Council.",
+     "look": "several men in military uniforms sitting around a large wooden conference table"
+    },
+    {
+     "text": "Dieses Gremium hat seinen Sitz in der ehemaligen Reichshauptstadt Berlin.",
+     "en": "This body has its seat in the former capital of the Reich, Berlin.",
+     "look": "an imposing classical government building facade seen from the street"
+    },
+    {
+     "text": "Berlin ist eine Viersektorenstadt, die von den vier Siegermächten gemeinsam durch die Alliierte Kommandantur verwaltet wird.",
+     "en": "Berlin is a four-sector city jointly administered by the four victor powers through the Allied Kommandatura.",
+     "look": "four military officers shaking hands in front of a ruined building"
+    },
+    {
+     "text": "Die Vereinigten Staaten, die Sowjetunion, Großbritannien und Frankreich übernehmen die Kontrolle über die Stadt.",
+     "en": "The United States, the Soviet Union, Great Britain, and France take control of the city.",
+     "look": "jeeps with soldiers from different nations driving past each other on a street"
+    },
+    {
+     "text": "Im östlichen Teil der Stadt entsteht der Sowjetische Sektor von Groß-Berlin.",
+     "en": "In the eastern part of the city, the Soviet sector of Greater Berlin is created.",
+     "look": "a large red flag hanging from a heavily damaged stone balcony"
+    },
+    {
+     "text": "Acht verschiedene Bezirke bilden diesen östlichen Bereich.",
+     "en": "Eight different districts form this eastern area.",
+     "look": "street signs and empty roads in a devastated urban residential district",
+     "tag": "8 BEZIRKE"
+    },
+    {
+     "text": "Dazu gehören die Bezirke Mitte, Prenzlauer Berg und Friedrichshain.",
+     "en": "These include the districts of Mitte, Prenzlauer Berg, and Friedrichshain.",
+     "look": "pedestrians walking past piles of rubble on a wide avenue"
+    },
+    {
+     "text": "Auch Pankow und Weißensee gehören zum sowjetischen Sektor.",
+     "en": "Pankow and Weißensee also belong to the Soviet sector.",
+     "look": "old residential apartment buildings with cracked walls and broken windows"
+    },
+    {
+     "text": "Die weiteren Bezirke sind Lichtenberg, Treptow und Köpenick.",
+     "en": "The other districts are Lichtenberg, Treptow, and Köpenick.",
+     "look": "a tram moving slowly down a narrow street flanked by ruins"
+    },
+    {
+     "text": "Damit ist die Stadt in vier verschiedene Zonen aufgeteilt, bevor der Bau der Mauer die Wege trennt.",
+     "en": "Thus the city is divided into four different zones before the construction of the wall separates the paths.",
+     "look": "people crossing a sector boundary line on a cobble-paved street"
+    }
+   ]
+  },
+  {
+   "title": "Beginn des Kalten Krieges",
+   "lines": [
+    {
+     "text": "Im Sommer neunzehnhundertfünfundvierzig wurden Demarkationslinien zwischen den Besatzungszonen gezogen, die man als Zonengrenzen bezeichnete.",
+     "en": "In the summer of 1945, demarcation lines between the occupation zones were drawn, which were called zone borders.",
+     "look": "a wooden barrier post on a dirt road in a rural landscape"
+    },
+    {
+     "text": "Auf Befehl der Sowjetischen Militäradministration wurde in der Sowjetischen Besatzungszone die Deutsche Grenzpolizei aufgebaut.",
+     "en": "On the orders of the Soviet Military Administration, the German Border Police was established in the Soviet occupation zone.",
+     "look": "men in uniform standing near a wooden fence outdoors"
+    },
+    {
+     "text": "Diese Grenzpolizei wurde am ersten Dezember neunzehnhundertsechsundvierzig erstmals aktiv und kontrollierte die Wege.",
+     "en": "This border police became active for the first time on 1 December 1946 and controlled the paths.",
+     "look": "a person in uniform checking documents at a wooden barrier"
+    },
+    {
+     "text": "Im März neunzehnhundertachtundvierzig zog sich die Sowjetunion aus der obersten Behörde der Alliierten zurück.",
+     "en": "In March 1948, the Soviet Union withdrew from the supreme authority of the Allies.",
+     "look": "an empty large meeting room with chairs and a long table"
+    },
+    {
+     "text": "Diese oberste Behörde war der Kontrollrat, der in der ehemaligen Reichshauptstadt seinen Sitz hatte.",
+     "en": "This supreme authority was the Control Council, which had its seat in the former capital of the Reich.",
+     "look": "an old brick building exterior viewed from the street"
+    },
+    {
+     "text": "Am zwanzigsten Juni neunzehnhundertachtundvierzig wurde die Währungsreform in der neuen Trizone vollzogen.",
+     "en": "On 20 June 1948, the currency reform was carried out in the new Trizone.",
+     "look": "people standing in a queue outside a bank building"
+    },
+    {
+     "text": "Dadurch wurde die Deutsche Mark eingeführt und die alte Reichsmark wurde entwertet.",
+     "en": "As a result, the Deutsche Mark was introduced and the old Reichsmark was devalued.",
+     "look": "close-up of old paper banknotes on a wooden table",
+     "tag": "D-MARK"
+    },
+    {
+     "text": "Später ergänzte die Berliner Mauer die eintausenddreihundertachtundachtzig Kilometer lange innerdeutsche Grenze.",
+     "en": "Later, the Berlin Wall supplemented the 1,378-kilometre-long inner-German border.",
+     "look": "a high concrete wall with barbed wire on top seen from a distance"
+    },
+    {
+     "text": "Die innerdeutsche Grenze war bereits mehr als neun Jahre vorher befestigt worden, um den Flüchtlingsstrom zu stoppen.",
+     "en": "The inner-German border had already been fortified more than nine years earlier to stop the flow of refugees.",
+     "look": "a metal wire fence running through a green field"
+    },
+    {
+     "text": "Damit war der Beginn des Kalten Krieges und die dauerhafte Trennung der Wege besiegelt.",
+     "en": "Thus the beginning of the Cold War and the permanent separation of the paths were sealed.",
+     "look": "two watchtowers standing near a concrete barrier in an open area"
+    }
+   ]
+  },
+  {
+   "title": "Die Berlin-Blockade",
+   "lines": [
+    {
+     "text": "Die Sowjetunion reagierte auf die Währungsreform im Sommer neunzehnhundertachtundvierzig mit einer massiven Blockade der Stadt.",
+     "en": "The Soviet Union responded to the currency reform in the summer of 1948 with a massive blockade of the city.",
+     "look": "a closed border crossing with barricades and guards",
+     "tag": "24. JUNI 1948"
+    },
+    {
+     "text": "Diese Berlin-Blockade dauerte vom vierundzwanzigsten Juni neunzehnhundertachtundvierzig bis zum zwölften Mai neunzehnhundertneunundvierzig.",
+     "en": "This Berlin Blockade lasted from 24 June 1948 to 12 May 1949.",
+     "look": "a calendar showing summer and spring months"
+    },
+    {
+     "text": "Bereits im Juni neunzehnhundertachtundvierzig ließ die Sowjetische Militäradministration einen festen Ring um Berlin anlegen.",
+     "en": "Already in June 1948, the Soviet Military Administration had a tight ring built around Berlin.",
+     "look": "armed soldiers patrolling a boundary line in the countryside"
+    },
+    {
+     "text": "Diesen Befehl zur Absperrung setzte damals die brandenburgische Landespolizei direkt vor Ort praktisch um.",
+     "en": "This order for the cordoning off was implemented practically on site by the Brandenburg state police back then.",
+     "look": "police officers standing near wooden barriers on a road"
+    },
+    {
+     "text": "Durch diese harten Maßnahmen spaltete sich Groß-Berlin in zwei völlig unterschiedliche Zonen auf.",
+     "en": "Through these harsh measures, Greater Berlin split into two completely different zones.",
+     "look": "a split map of the city showing two distinct areas"
+    },
+    {
+     "text": "In diesen beiden feindlichen Bereichen entstanden nun auch zwei ganz unterschiedliche Währungen für die Menschen.",
+     "en": "In these two hostile areas, two completely different currencies now emerged for the people.",
+     "look": "different banknotes laid out on a wooden table"
+    },
+    {
+     "text": "Die alte Reichshauptstadt war damit wirtschaftlich und organisatorisch in zwei feindliche Lager getrennt.",
+     "en": "The old capital of the Reich was thus economically and organizationally separated into two hostile camps.",
+     "look": "empty streets with concrete roadblocks dividing a district"
+    },
+    {
+     "text": "Die sowjetische Besatzungsmacht versuchte mit diesen Schritten, die westlichen Alliierten aus der Stadt zu drängen.",
+     "en": "The Soviet occupying power tried with these steps to push the Western Allies out of the city.",
+     "look": "officials sitting at a large conference table discussing"
+    },
+    {
+     "text": "Die Bevölkerung in den westlichen Sektoren spürte die harten Folgen dieser künstlichen wirtschaftlichen Abschottung sofort.",
+     "en": "The population in the western sectors immediately felt the harsh consequences of this artificial economic isolation.",
+     "look": "citizens looking at empty store shelves in a shop"
+    },
+    {
+     "text": "Lebensmittel und Rohstoffe wurden im gesamten westlichen Stadtgebiet durch den Druck Mangelware.",
+     "en": "Food and raw materials became scarce throughout the western urban area due to the pressure.",
+     "look": "people standing in a long line with empty bags"
+    },
+    {
+     "text": "Trotz dieser schweren Bedrohung hielten die Westmächte an ihrer gemeinsamen Präsenz in der geteilten Stadt fest.",
+     "en": "Despite this severe threat, the Western Allies maintained their joint presence in the divided city.",
+     "look": "allied flags waving in front of a government building"
+    }
+   ]
+  },
+  {
+   "title": "Zwei deutsche Staaten",
+   "lines": [
+    {
+     "text": "Am dreiundzwanzigsten Mai neunzehnhundertneunundvierzig wurde auf dem Gebiet der Trizone die Bundesrepublik Deutschland gegründet.",
+     "en": "On 23 May 1949, the Federal Republic of Germany was founded in the area of the trizonal zone.",
+     "look": "people standing in front of a government building in western germany"
+    },
+    {
+     "text": "Am siebten Oktober neunzehnhundertneunundvierzig folgte in der Sowjetischen Besatzungszone die Gründung der Deutschen Demokratischen Republik.",
+     "en": "On 7 October 1949, the foundation of the German Democratic Republic followed in the Soviet occupation zone.",
+     "look": "people gathering on a public square in eastern germany"
+    },
+    {
+     "text": "Bei der Gründung der Deutschen Demokratischen Republik wurde Berlin laut Verfassung zu deren Hauptstadt erklärt.",
+     "en": "When the German Democratic Republic was founded, Berlin was declared its capital according to the constitution.",
+     "look": "large public square in a city with flags and banners"
+    },
+    {
+     "text": "Jedoch galt diese Verfassung damals nicht im Ost-Teil der Stadt.",
+     "en": "However, this constitution did not apply in the eastern part of the city at that time.",
+     "look": "street scene with old cars and pedestrians walking past buildings"
+    },
+    {
+     "text": "Dieser Status der Hauptstadt blieb bestehen bis zur deutschen Wiedervereinigung am dritten Oktober neunzehnhundertneunzig.",
+     "en": "This status as capital remained until German reunification on 3 October 1990.",
+     "look": "people walking along a wide street with trees"
+    },
+    {
+     "text": "Völkerrechtlich war der sowjetische Sektor Berlins jedoch ein Teil der Viersektorenstadt.",
+     "en": "Under international law, however, the Soviet sector of Berlin was part of the four-sector city.",
+     "look": "military vehicle driving past a street corner in a city"
+    },
+    {
+     "text": "Die Stadt stand unter der Hoheit der vier Mächte Vereinigte Staaten, Sowjetunion, Vereinigtes Königreich und Frankreich.",
+     "en": "The city was under the sovereignty of the four powers United States, Soviet Union, United Kingdom, and France.",
+     "look": "four different flags flying on poles in front of a building"
+    },
+    {
+     "text": "Damit war der östliche Teil von Berlin kein konstitutiver Teil der Deutschen Demokratischen Republik.",
+     "en": "Thus, the eastern part of Berlin was not a constitutive part of the German Democratic Republic.",
+     "look": "large administrative building with people walking on the sidewalk"
+    },
+    {
+     "text": "Die unterschiedlichen Auffassungen über den Status von Ost-Berlin blieben lange Zeit Gegenstand der sogenannten Berlin-Frage.",
+     "en": "The differing views on the status of East Berlin remained the subject of the so-called Berlin question for a long time.",
+     "look": "newspapers displayed on a stand on the sidewalk"
+    },
+    {
+     "text": "Spätestens ab den siebziger Jahren hatten diese unterschiedlichen Rechtsauffassungen in der praktischen Politik nur noch eine geringe Bedeutung.",
+     "en": "At the latest from the 1970s onwards, these differing legal views had only minor significance in practical politics.",
+     "look": "cars driving on a wide road past modern residential blocks"
+    }
+   ]
+  },
+  {
+   "title": "Grenzen im Umland",
+   "lines": [
+    {
+     "text": "Die Berliner Mauer umschloss alle drei Sektoren des Westteils vollständig und unterbrach damit auch seine Verbindungen zum sonstigen Umland.",
+     "en": "The Berlin Wall completely enclosed all three sectors of the western part and thus also interrupted its connections to the surrounding area.",
+     "look": "a concrete wall standing in an open landscape with fields and trees"
+    },
+    {
+     "text": "Dieses Umland lag im Bezirk Potsdam der Deutschen Demokratischen Republik.",
+     "en": "This surrounding area was located in the Potsdam district of the German Democratic Republic.",
+     "look": "a rural landscape with a dirt road and distant houses"
+    },
+    {
+     "text": "Die Mauer verlief dabei zumeist einige Meter hinter der eigentlichen Grenze.",
+     "en": "The wall mostly ran a few meters behind the actual border.",
+     "look": "a high wall running parallel to an empty strip of land"
+    },
+    {
+     "text": "Im Jahr neunzehnhundertzweiundfünfzig begann die Deutsche Demokratische Republik, die innerdeutsche Grenze mittels Zäunen, Bewachung und Alarmvorrichtungen zu sichern.",
+     "en": "In 1952, the German Democratic Republic began securing the inner-German border using fences, guards, and alarm devices.",
+     "look": "metal fences with barbed wire in a forest"
+    },
+    {
+     "text": "Dazu richtete die Deutsche Demokratische Republik eine fünf Kilometer breite Sperrzone ein.",
+     "en": "For this purpose, the German Democratic Republic established a restricted zone five kilometers wide.",
+     "look": "a wide path cutting through a dense green forest"
+    },
+    {
+     "text": "Diese Sperrzone durfte nur mit einer Sondergenehmigung betreten werden.",
+     "en": "This restricted zone could only be entered with a special permit.",
+     "look": "a wooden sign standing by a forest path with a barrier"
+    },
+    {
+     "text": "An die Sperrzone grenzte ein fünfhundert Meter breiter Schutzstreifen unmittelbar an.",
+     "en": "A protective strip five hundred meters wide directly bordered the restricted zone.",
+     "look": "a cleared strip of land running through trees and bushes"
+    },
+    {
+     "text": "Direkt an der Grenze befand sich zudem ein zehn Meter breiter Kontrollstreifen.",
+     "en": "Directly at the border there was also a ten-meter-wide control strip.",
+     "look": "a raked sand strip running parallel to a wooden fence"
+    },
+    {
+     "text": "Unzuverlässige Bewohner wurden aus dem Grenzgebiet zwangsumgesiedelt.",
+     "en": "Unreliable residents were forcibly resettled from the border area.",
+     "look": "people standing with luggage outside a small rural house"
+    }
+   ]
+  },
+  {
+   "title": "Millionen Menschen auf der Flucht",
+   "lines": [
+    {
+     "text": "Von neunzehnhundertfünfundvierzig bis zum Bau der Berliner Mauer flohen insgesamt etwa dreieinhalb Millionen Menschen.",
+     "en": "From 1945 to the construction of the Berlin Wall, a total of about 3.5 million people fled.",
+     "look": "people with suitcases walking along a street near a border crossing",
+     "tag": "3,5 MIO"
+    },
+    {
+     "text": "Zwischen neunzehnhundertneunundvierzig und neunzehnhunderteinundsechzig flohen rund zweieinhalb Millionen Menschen aus der sowjetischen Besatzungszone.",
+     "en": "Between 1949 and 1961, around 2.6 million people fled from the Soviet occupation zone.",
+     "look": "a group of people waiting at a train station platform with luggage"
+    },
+    {
+     "text": "Dazu kamen die Menschen aus der späteren deutschen demokratischen Republik und aus Ost-Berlin.",
+     "en": "In addition came people from the later German Democratic Republic and from East Berlin.",
+     "look": "crowds of citizens standing on a city street looking around"
+    },
+    {
+     "text": "Auch für viele Menschen aus Polen und der Tschechoslowakei war Berlin ein Tor zur Flucht in den Westen.",
+     "en": "For many people from Poland and Czechoslovakia, Berlin was also a gateway to flee to the West.",
+     "look": "people walking through a crowded urban transit station with bags"
+    },
+    {
+     "text": "Die kontinuierliche Abwanderung hatte schwerwiegende Folgen für den betroffenen Staat im Osten.",
+     "en": "The continuous emigration had serious consequences for the affected state in the east.",
+     "look": "empty desks in a school classroom or a factory floor with few workers"
+    },
+    {
+     "text": "Vor allem gut ausgebildete junge Leute verließen damals in großer Zahl ihre bisherige Heimat.",
+     "en": "Above all, well-trained young people left their previous homeland in large numbers back then.",
+     "look": "young adults standing outside a building holding travel documents"
+    },
+    {
+     "text": "Diese massive Abwanderung bedrohte direkt die Wirtschaftskraft und den gesamten Bestand des Staates.",
+     "en": "This massive emigration directly threatened the economic strength and the entire existence of the state.",
+     "look": "industrial machinery operating in a factory with scattered workers"
+    },
+    {
+     "text": "Die Arbeitskräfte fehlten in den Betrieben und in den Büros an allen Ecken und Enden.",
+     "en": "The workers were missing everywhere in the companies and offices.",
+     "look": "an empty office desk with a telephone and unwritten papers"
+    },
+    {
+     "text": "Die politische Führung sah deshalb eine extreme Bedrohung für ihre Gesellschaftsordnung.",
+     "en": "The political leadership therefore saw an extreme threat to their social order.",
+     "look": "politicians sitting around a long table in a conference room listening"
+    },
+    {
+     "text": "Um den anhaltenden Flüchtlingsstrom zu stoppen, war die Grenze zuvor bereits verstärkt worden.",
+     "en": "To stop the ongoing stream of refugees, the border had already been reinforced beforehand.",
+     "look": "wooden fences and barbed wire stretching across a rural landscape"
+    },
+    {
+     "text": "Schließlich folgte im August neunzehnhunderteinundsechzig die komplette Abriegelung der Sektoren.",
+     "en": "Finally, in August 1961, the complete sealing off of the sectors followed.",
+     "look": "concrete blocks and barbed wire being placed across a city street"
+    }
+   ]
+  },
+  {
+   "title": "Arbeit und Währung",
+   "lines": [
+    {
+     "text": "Am dreiundzwanzigsten Juni neunzehnhundertachtundvierzig wird die Ostmark in Berlin und der Sowjetischen Besatzungszone eingeführt.",
+     "en": "On 23 June 1948, the East Mark is introduced in Berlin and the Soviet occupation zone.",
+     "look": "banknotes of the East Mark on a wooden table"
+    },
+    {
+     "text": "Nur einen Tag später folgt am vierundzwanzigsten Juni die DMMark West in den Westsektoren.",
+     "en": "Only one day later, on 24 June, the West DM follows in the western sectors.",
+     "look": "west german banknotes in a person's hands"
+    },
+    {
+     "text": "Zwei völlig unterschiedliche Währungen stehen nun im Alltag der geteilten Stadt nebeneinander.",
+     "en": "Two completely different currencies now stand side by side in the everyday life of the divided city.",
+     "look": "a dividing line on a street surface with buildings in the background",
+     "tag": "ZWEI WÄHRUNGEN"
+    },
+    {
+     "text": "Hunderttundzweiundzwanzigtausend WestBerliner arbeiten damals in OstBerlin oder im Umland und erhalten ihren Lohn in Ostmark.",
+     "en": "122,000 West Berliners work in East Berlin or the surrounding area back then and receive their wages in East Marks.",
+     "look": "people walking across a street towards a factory gate"
+    },
+    {
+     "text": "Umgekehrt verdienen sechsundsiebzigtausend OstBerliner ihr Geld in den Westsektoren der geteilten Stadt.",
+     "en": "Conversely, 76,000 East Berliners earn their money in the western sectors of the divided city.",
+     "look": "people standing at a border checkpoint waiting to cross"
+    },
+    {
+     "text": "Diese Arbeitnehmer werden mit Ostmark und dazu noch mit höheren Sätzen in DMMark West bezahlt.",
+     "en": "These employees are paid with East Marks and additionally with higher rates in West DMs.",
+     "look": "a worker counting banknotes in a small workshop"
+    },
+    {
+     "text": "Die Menschen nutzen die wirtschaftlichen Unterschiede des geteilten Alltags gezielt aus.",
+     "en": "People make targeted use of the economic differences in their divided everyday life.",
+     "look": "crowds of commuters walking through an urban street station"
+    },
+    {
+     "text": "Im März neunzehnhundertneunundvierzig reagieren die Westmächte auf diese schwierige Situation mit einer neuen Einrichtung.",
+     "en": "In March 1949, the western powers respond to this difficult situation with a new institution.",
+     "look": "an official building facade with windows and a large wooden door"
+    },
+    {
+     "text": "Sie schaffen eine spezielle Lohnausgleichskasse für die Menschen an der Grenze der Sektoren.",
+     "en": "They create a special wage equalization fund for the people at the border of the sectors.",
+     "look": "clerks sitting at desks counting paper money in an office"
+    },
+    {
+     "text": "Dort können Ostgrenzgänger einen Teil ihrer Einnahmen unkompliziert gegen die andere Währung umtauschen.",
+     "en": "There, eastern commuters can easily exchange a portion of their earnings for the other currency.",
+     "look": "hands exchanging paper money across a wooden counter"
+    },
+    {
+     "text": "Genau sechzig Prozent ihrer OstmarkLohnsumme lassen sich eins zu eins in DMMark West wechseln.",
+     "en": "Exactly sixty percent of their East Mark wage sum can be exchanged one-to-one into West DMs.",
+     "look": "stacks of coins and banknotes lying on a desk"
+    }
+   ]
+  },
+  {
+   "title": "Das Chruschtschow-Ultimatum",
+   "lines": [
+    {
+     "text": "Die Sowjetunion verfolgte ein klares Ziel für die geteilte Stadt und die beteiligten Mächte.",
+     "en": "The Soviet Union pursued a clear goal for the divided city and the involved powers.",
+     "look": "historic street corner in Berlin with large old buildings and sparse traffic"
+    },
+    {
+     "text": "West-Berlin sollte nach den Vorstellungen aus Moskau in eine Freie Stadt umgewandelt werden.",
+     "en": "West Berlin was to be transformed into a Free City according to ideas from Moscow.",
+     "look": "street sign in Berlin near a sector border with blurred background"
+    },
+    {
+     "text": "Zudem strebte die sowjetische Führung den Abschluss eines Friedensvertrages für Deutschland an.",
+     "en": "In addition, the Soviet leadership aimed for the conclusion of a peace treaty for Germany.",
+     "look": "large newspaper rolls in a printing house with unreadable text headlines"
+    },
+    {
+     "text": "Am siebten November neunzehnhundertachtundfünfzig folgte dann ein drastischer Schritt der Sowjetunion.",
+     "en": "On 7 November 1958, a drastic step by the Soviet Union followed then.",
+     "look": "close-up of a calendar page showing November nineteen fifty-eight"
+    },
+    {
+     "text": "Mit dem Chruschtschow-Ultimatum forderte die Regierung in Moskau die neue Statusänderung.",
+     "en": "With the Khrushchev Ultimatum, the government in Moscow demanded the new status change.",
+     "look": "politicians sitting at a long wooden conference table speaking with each other"
+    },
+    {
+     "text": "Das Ultimatum verlangte ultimativ die Umwandlung West-Berlins in eine politisch freie Stadt.",
+     "en": "The ultimatum demanded decisively the transformation of West Berlin into a politically free city.",
+     "look": "official typed documents lying on a dark desk under a lamp"
+    },
+    {
+     "text": "Die Bundesregierung in Bonn ließ keine Zweifel an ihrer Haltung zu diesem Vorstoß.",
+     "en": "The federal government in Bonn left no doubt about its stance on this advance.",
+     "look": "governmental building facade seen from the street level with windows"
+    },
+    {
+     "text": "Am fünften Januar neunzehnhundertneunundfünfzig wies die Bundesregierung die Forderungen offiziell zurück.",
+     "en": "On 5 January 1959, the federal government officially rejected the demands.",
+     "look": "politician standing at a lectern speaking into several microphones"
+    },
+    {
+     "text": "Auch die Vereinigten Staaten machten ihren westlichen Standpunkt gegenüber Moskau unmissverständlich klar.",
+     "en": "The United States also made their western standpoint toward Moscow unmistakably clear.",
+     "look": "American flag hanging still in front of an official brick building"
+    },
+    {
+     "text": "Die Regierung in Washington lehnte eine Aufgabe ihrer eigenen Position in Berlin ebenfalls ab.",
+     "en": "The government in Washington also refused to give up its own position in Berlin.",
+     "look": "historic government office interior with heavy wooden furniture and armchairs",
+     "tag": "5. JANUAR"
+    }
+   ]
+  },
+  {
+   "title": "Wirtschaftskrise in der DDR",
+   "lines": [
+    {
+     "text": "In den Jahren neunzehnhundertneunundfünfzig bis neunzehnhunderteinundsechzig spitzte sich die Lage in der Deutschen Demokratischen Republik zu.",
+     "en": "In the years 1959 to 1961, the situation in the German Democratic Republic came to a head.",
+     "look": "people walking nervously on a city street"
+    },
+    {
+     "text": "Der Staat geriet damals in eine sehr viel tiefere Krise als noch in den Jahren neunzehnhundertzwei und neunzehnhundertdreiundfünfzig.",
+     "en": "The state fell into a much deeper crisis back then than in the years 1952 and 1953.",
+     "look": "an empty factory hall with idle machinery"
+    },
+    {
+     "text": "Diese schwere Krise entstand unter anderem durch eklatante Fehler bei der Kollektivierung der Landwirtschaft im Land.",
+     "en": "This severe crisis arose, among other things, due to blatant errors in the collectivization of agriculture in the country.",
+     "look": "tractors standing on a large cooperative farm field",
+     "tag": "KRISE"
+    },
+    {
+     "text": "Eine dringend benötigte Unterstützung der Sowjetunion durch zusätzliche Lieferungen oder finanzielle Zahlungen blieb dieses Mal komplett aus.",
+     "en": "Urgently needed support from the Soviet Union through additional deliveries or financial payments was completely absent this time.",
+     "look": "a train loaded with empty freight cars at a station"
+    },
+    {
+     "text": "Wichtige Informationen und detaillierte Berichte über die Krise sind durch genaue Meldungen des Ministeriums für Staatssicherheit dokumentiert.",
+     "en": "Important information and detailed reports about the crisis are documented through precise reports by the Ministry for State Security.",
+     "look": "a hand writing notes with a fountain pen on a desk"
+    },
+    {
+     "text": "Diese internen Meldungen gingen damals direkt an die verantwortliche Partei- und Staatsführung der Deutschen Demokratischen Republik.",
+     "en": "These internal reports went directly to the responsible party and state leadership of the German Democratic Republic back then.",
+     "look": "men in suits sitting around a conference table in an office"
+    },
+    {
+     "text": "Die politische Führung wollte unter allen Umständen verhindern, dass das eigene System weiter an wirtschaftlicher Substanz verlor.",
+     "en": "The political leadership wanted to prevent under all circumstances that their own system lost further economic substance.",
+     "look": "a close-up of a worried man looking out a window"
+    },
+    {
+     "text": "Zuvor hatten bereits Millionen Menschen den Staat in Richtung Westen verlassen und dem Land enorme Probleme bereitet.",
+     "en": "Previously, millions of people had already left the state towards the west and caused enormous problems for the country.",
+     "look": "people standing with suitcases at a railway station platform"
+    },
+    {
+     "text": "Überall in den Betrieben, Unternehmen und wichtigen Büros fehlten die dringend benötigten Arbeitskräfte an allen Ecken und Enden.",
+     "en": "Everywhere in the factories, enterprises, and important offices, the urgently needed workers were missing at every turn.",
+     "look": "empty desks in a large office room with papers lying around"
+    },
+    {
+     "text": "Die politischen Verantwortlichen sahen durch diesen dramatischen Mwndungsstrom eine extreme und akute Bedrohung ihrer gesamten gesellschaftlichen Ordnung.",
+     "en": "The political decision-makers saw an extreme and acute threat to their entire social order due to this dramatic stream of emigration.",
+     "look": "a banner hanging on a building facade with political slogans"
+    }
+   ]
+  },
+  {
+   "title": "Der Weg zum Mauerbau",
+   "lines": [
+    {
+     "text": "Bereits seit neunzehnhundertzweiundfünfzig gab es Überlegungen der SED-Führung, die Grenze zu den Westsektoren vollständig abzuriegeln.",
+     "en": "As early as 1952, there were considerations by the SED leadership to completely seal off the border to the western sectors.",
+     "look": "black and white archival footage of a border line with wooden posts"
+    },
+    {
+     "text": "Zunächst fehlten damals jedoch sowohl die Zustimmung der Sowjetunion als auch die günstigen verkehrstechnischen Voraussetzungen im Land.",
+     "en": "Initially, however, both the consent of the Soviet Union and favorable transport conditions in the country were lacking back then.",
+     "look": "empty documents on a wooden desk with a vintage fountain pen"
+    },
+    {
+     "text": "Ein wichtiger Schritt für die spätere Abriegelung war die vollständige Fertigstellung des Berliner Außenrings als Eisenbahnring im Mai neunzehnhunderteinundsechzig.",
+     "en": "An important step for the later sealing off was the complete completion of the Berlin outer ring as a railway ring in May 1961.",
+     "look": "steam locomotive driving on a railway track through a rural landscape"
+    },
+    {
+     "text": "Zusätzlich entstand in beachtlicher Leistung von neunzehnhundertfünfzig bis neunzehnhundertzweiundfünfzig der Havelkanal als völlig unabhängiges Verkehrsprojekt.",
+     "en": "Additionally, the Havel canal was created in a remarkable achievement from 1950 to 1952 as a completely independent transport project.",
+     "look": "cargo ship navigating a calm artificial canal surrounded by trees"
+    },
+    {
+     "text": "Diese baulichen Maßnahmen veränderten die Infrastruktur rund um die geteilte Stadt in den Jahren vor dem Mauerbau grundlegend.",
+     "en": "These construction measures fundamentally changed the infrastructure around the divided city in the years before the construction of the wall.",
+     "look": "large construction site with heavy machinery and workers in the distance"
+    },
+    {
+     "text": "Die politische Führung der Sowjetunion fasste schließlich Anfang August neunzehnhunderteinundsechzig den entscheidenden Beschluss zur Errichtung der Mauer.",
+     "en": "The political leadership of the Soviet Union finally made the decisive decision at the beginning of August 1961 to erect the wall.",
+     "look": "soviet and east german officials sitting around a large conference table"
+    },
+    {
+     "text": "Wenige Tage später erging dann auch die konkrete Weisung der DDR-Regierung zur endgültigen Absperrung der Sektorengrenze.",
+     "en": "A few days later, the concrete directive of the GDR government for the final cordoning off of the sector border was issued.",
+     "look": "official government document with stamps and signatures lying on a table"
+    },
+    {
+     "text": "Die Berliner Mauer sollte als letzte Aktion der Teilung Berlins den anhaltenden Flüchtlingsstrom wirksam stoppen.",
+     "en": "The Berlin Wall was intended to effectively stop the ongoing stream of refugees as the final action of Berlin's division.",
+     "look": "group of people walking along a city street carrying small suitcases"
+    },
+    {
+     "text": "Damals ergänzte die neue Grenzbefestigung im August neunzehnhunderteinundsechzig diese bereits bestehenden Anlagen an der Zonengrenze.",
+     "en": "Back then, the new border fortification in August 1961 supplemented these already existing installations at the zone border.",
+     "look": "rolls of barbed wire stacked on the ground near a checkpoint"
+    },
+    {
+     "text": "Der sowjetische Sektor und die drei Westsektoren wurden durch diese Maßnahmen voneinander getrennt und hermetisch abgeriegelt.",
+     "en": "The Soviet sector and the three western sectors were separated from each other and hermetically sealed off by these measures.",
+     "look": "street blocked by wooden barriers and guards in uniform"
+    },
+    {
+     "text": "Zwischen neunzehnhunderteinundsechzig und neunzehnhundertneunundachtzig bestand dieses Grenzbefestigungssystem mitten durch die deutsche Hauptstadt.",
+     "en": "Between 1961 and 1989, this border fortification system existed right through the middle of the German capital.",
+     "look": "panoramic view of a city divided by barriers and watchtowers"
+    }
+   ]
+  },
+  {
+   "title": "Die Abriegelung im August 1961",
+   "lines": [
+    {
+     "text": "Die politische Führung beschließt die Errichtung der Berliner Mauer.",
+     "en": "The political leadership decides to erect the Berlin Wall.",
+     "look": "a large map of Berlin on a wall with pins and markers"
+    },
+    {
+     "text": "Eine wenige Tage später ergehende Weisung der Regierung der Deutschen Demokratischen Republik setzt diesen Beschluss um.",
+     "en": "A directive issued by the government of the German Democratic Republic a few days later implements this decision.",
+     "look": "typewriters clacking on a desk with official documents stacked nearby"
+    },
+    {
+     "text": "Am dreizehnten August neunzehnhunderthunderteinundsechzig wird West-Berlin vom Gebiet der Deutschen Demokratischen Republik hermetisch abgeriegelt.",
+     "en": "On 13 August 1961, West Berlin is hermetically sealed off from the territory of the German Democratic Republic.",
+     "look": "empty streets with barricades and barbed wire blocking an intersection",
+     "tag": "13. AUG 1961"
+    },
+    {
+     "text": "Dieser Tag markiert die letzte Aktion der Teilung Berlins als Viersektorenstadt.",
+     "en": "This day marks the final action of the division of Berlin as a four-sector city.",
+     "look": "a street sign reading a Berlin district name near a concrete barrier"
+    },
+    {
+     "text": "Die Abriegelung trennt alle Verbindungen im Gebiet Groß-Berlins zwischen dem Ostteil und dem Westteil der Stadt.",
+     "en": "The cordoning off separates all connections in the Greater Berlin area between the eastern part and the western part of the city.",
+     "look": "people standing at a metal fence looking across to the other side of the street"
+    },
+    {
+     "text": "Zusätzlich umschließt die Mauer alle drei Sektoren des Westteils vollständig.",
+     "en": "Additionally, the wall completely encloses all three sectors of the western part.",
+     "look": "an aerial view of a city sector border marked by fences and open strips"
+    },
+    {
+     "text": "Dadurch werden auch die Verbindungen zum sonstigen Umland im Bezirk Potsdam unterbrochen.",
+     "en": "As a result, connections to the surrounding countryside in the Potsdam district are also interrupted.",
+     "look": "empty rural fields and country roads blocked by wooden barriers and guards"
+    },
+    {
+     "text": "Die Mauer ergänzt die bereits mehr als neun Jahre vorher befestigte innerdeutsche Grenze zwischen Westdeutschland und dem Staat im Osten.",
+     "en": "The wall complements the inner-German border between West Germany and the eastern state, which was fortified more than nine years earlier.",
+     "look": "a long strip of land with wooden poles and wire stretching across open country"
+    },
+    {
+     "text": "Damit reagieren die Verantwortlichen auf den anhaltenden Flüchtlingsstrom aus dem Osten.",
+     "en": "With this, those responsible react to the ongoing stream of refugees from the east.",
+     "look": "people carrying suitcases walking along a sidewalk in an urban neighborhood"
+    }
+   ]
+  },
+  {
+   "title": "Grenztruppen und Schießbefehl",
+   "lines": [
+    {
+     "text": "Die Grenzanlagen in Richtung West-Berlin waren einhundertfünfundfünfzig Kilometer lang und wurden von den Grenztruppen schwer bewacht.",
+     "en": "The border fortifications towards West Berlin were 155 kilometers long and heavily guarded by the border troops.",
+     "look": "a long concrete wall with watchtowers and guards patrolling behind a fence"
+    },
+    {
+     "text": "Für diese Grenztruppen der Deutschen Demokratischen Republik galt seit neunzehnhundertsechzig in Fällen des ungesetzlichen Grenzübertritts der Schießbefehl.",
+     "en": "For these border troops of the German Democratic Republic, the shoot-to-kill order applied in cases of illegal border crossing since 1960.",
+     "look": "armed border guards standing together near a barrier and looking closely",
+     "tag": "SCHIEBBEFEHL"
+    },
+    {
+     "text": "Dieser Schießbefehl wurde jahrelang vor Gericht bestritten und erst neunzehnhundertundzweiundachtzig formell in ein Gesetz gefasst.",
+     "en": "This shoot-to-kill order was denied in court for decades and only formally enacted into a law in 1982.",
+     "look": "old court documents and papers lying on a wooden table in an office"
+    },
+    {
+     "text": "Zwischen Fliehenden und den strengen Bewachern kam es an den Sperranlagen immer wieder zu dramatischen Auseinandersetzungen im geteilten Deutschland.",
+     "en": "Between those fleeing and the strict guards, dramatic confrontations repeatedly occurred at the barrier facilities in divided Germany.",
+     "look": "a barbed wire fence spanning across a street with empty pavement on one side"
+    },
+    {
+     "text": "Menschen versuchten unter Einsatz ihres Lebens, die trennenden Hindernisse in Richtung des westlichen Teils der Stadt zu überwinden.",
+     "en": "People tried at the risk of their lives to overcome the separating obstacles towards the western part of the city.",
+     "look": "empty street behind a high wall with distant buildings under a gray sky"
+    },
+    {
+     "text": "Bei diesen gefährlichen Versuchen gab es nach dem derzeitigen Forschungsstand zahlreiche Todesopfer an der Berliner Mauer.",
+     "en": "During these dangerous attempts, there were numerous fatalities at the Berlin Wall according to the current state of research.",
+     "look": "a wreath of flowers placed on the ground near a concrete barrier in the city"
+    },
+    {
+     "text": "Zwischen einhundertsechsunddreißig und zweihundertfünfundvierzig Menschen wurden bei Fluchtversuchen an den Anlagen getötet.",
+     "en": "Between 136 and 245 people were killed during escape attempts at the facilities.",
+     "look": "a memorial cross standing on a pavement near a gray stone wall"
+    },
+    {
+     "text": "Die genaue Zahl der Todesopfer an den Grenzbefestigungen ist bis heute nicht vollständig bekannt.",
+     "en": "The exact number of fatalities at the border fortifications is not completely known to this day.",
+     "look": "archivists turning pages of thick historical books in a quiet room"
+    },
+    {
+     "text": "Diese tödlichen Vorfälle machten die innerdeutsche Grenze zu einem der gefährlichsten Orte im Kalten Krieg zwischen Ost und West.",
+     "en": "These fatal incidents turned the inner-German border into one of the most dangerous places in the Cold War between East and West.",
+     "look": "metal watchtowers rising behind concrete slabs under an overcast sky"
+    }
+   ]
+  },
+  {
+   "title": "Propaganda und Bezeichnungen",
+   "lines": [
+    {
+     "text": "Der Bau der Grenzanlagen im August neunzehnhunderteinundsechzig führte zu heftigen Reaktionen in der westlichen Öffentlichkeit und in den Medien.",
+     "en": "The construction of the border facilities in August 1961 led to fierce reactions in the western public and in the media.",
+     "look": "newspapers with bold headlines on a newsstand"
+    },
+    {
+     "text": "Die westlichen Medien verwendeten damals Ausdrücke wie rotes KZ und Ulbricht-KZ für die Deutsche Demokratische Republik.",
+     "en": "The western media back then used expressions like red KZ and Ulbricht-KZ for the German Democratic Republic.",
+     "look": "people reading newspapers on a Berlin street corner",
+     "tag": "ROTES KZ"
+    },
+    {
+     "text": "Noch im August neunzehnhunderteinundsechzig prägte der Regierende Bürgermeister Willy Brandt den Begriff Schandmauer.",
+     "en": "Still in August 1961, the Governing Mayor Willy Brandt coined the term Schandmauer.",
+     "look": "Willy Brandt speaking into multiple microphones at a podium"
+    },
+    {
+     "text": "Dieser Begriff wurde daraufhin in der westlichen Welt allgemein gebräuchlich für die neuen Grenzanlagen.",
+     "en": "This term subsequently became commonly used in the western world for the new border fortifications.",
+     "look": "crowd of people looking across a newly built wall"
+    },
+    {
+     "text": "Auf der östlichen Seite gab das Politbüro der Partei Horst Sindermann im Herbst neunzehnhunderteinundsechzig einen speziellen Auftrag.",
+     "en": "On the eastern side, the Politburo of the party gave Horst Sindermann a special assignment in autumn 1961.",
+     "look": "politicians sitting around a large conference table in a meeting room"
+    },
+    {
+     "text": "Er sollte als Leiter der Abteilung Agitation eine passende ideologische Begründung für den Mauerbau erarbeiten.",
+     "en": "As head of the agitation department, he was supposed to develop a suitable ideological justification for the wall construction.",
+     "look": "man writing notes with a fountain pen at a desk"
+    },
+    {
+     "text": "Horst Sindermann fand schließlich im Auftrag des Politbüros die Bezeichnung antifaschistischer Schutzwall.",
+     "en": "Horst Sindermann finally found the designation antifascist protection rampart on behalf of the Politburo.",
+     "look": "large banner with political slogans hanging on a building facade"
+    },
+    {
+     "text": "Das Politbüro legte im Juli neunzehnhundertzweiundsechzig Sindermanns Worte als verbindliche Bezeichnung in der Öffentlichkeit fest.",
+     "en": "In July 1962, the Politburo established Sindermann's words as the binding designation in public.",
+     "look": "official state newspaper with a prominent headline on the front page"
+    },
+    {
+     "text": "Bis in die Endzeit der DDR blieb diese offizielle Bezeichnung in den Medien und Lehrbüchern unverändert bestehen.",
+     "en": "Until the final days of the GDR, this official designation remained unchanged in the media and textbooks.",
+     "look": "schoolchildren sitting in a classroom looking at a textbook"
+    }
+   ]
+  },
+  {
+   "title": "Das Ende der Mauer",
+   "lines": [
+    {
+     "text": "Am Abend des neunten November neunzehnhundertneunundachtzig wird die Berliner Mauer im Zuge der politischen Wende geöffnet.",
+     "en": "On the evening of 9 November 1989, the Berlin Wall was opened in the course of the political turning point.",
+     "look": "people standing on top of a concrete wall in front of a gate",
+     "tag": "9. NOV 1989"
+    },
+    {
+     "text": "Diese Öffnung geschieht unter dem wachsenden Druck der mehr Freiheit fordernden Bevölkerung der Deutschen Demokratischen Republik.",
+     "en": "This opening happens under the growing pressure of the population of the German Democratic Republic demanding more freedom.",
+     "look": "crowd of people gathered at a border crossing with raised arms"
+    },
+    {
+     "text": "Der Mauerfall ebnet den Weg für weitreichende Veränderungen und Ereignisse im ganzen Land.",
+     "en": "The fall of the wall paves the way for far-reaching changes and events throughout the country.",
+     "look": "people walking through an open concrete barrier into a lit street"
+    },
+    {
+     "text": "Innerhalb von nur einem Jahr führt dieser historische Schritt zu konkreten Folgen.",
+     "en": "Within just one year, this historical step leads to concrete consequences.",
+     "look": "calendar pages flipping or a cityscape at night with illuminated buildings"
+    },
+    {
+     "text": "Dazu gehört der Zusammenbruch der SED-Diktatur und die Auflösung der Deutschen Demokratischen Republik.",
+     "en": "This includes the collapse of the SED dictatorship and the dissolution of the German Democratic Republic.",
+     "look": "empty government building interior with closed doors and stairs"
+    },
+    {
+     "text": "Auch die deutsche Wiedervereinigung wird durch diese Entwicklung ermöglicht.",
+     "en": "German reunification is also made possible by this development.",
+     "look": "crowd waving flags in front of a large illuminated building at night"
+    },
+    {
+     "text": "Mit der deutschen Wiedervereinigung endet gleichzeitig auch die Existenz des gesamten Ostblocks.",
+     "en": "With German reunification, the existence of the entire Eastern Bloc also ends at the same time.",
+     "look": "wide shot of a large square with many people celebrating peacefully"
+    },
+    {
+     "text": "Damit ist die Teilung der Stadt nach jahrzehntelangem Bestehen endgültig vorüber.",
+     "en": "Thus, the division of the city is finally over after existing for decades.",
+     "look": "close-up of hands touching a broken piece of a concrete wall"
+    },
+    {
+     "text": "Die historischen Ereignisse stützen sich auf präzise Dokumente und den aktuellen Forschungsstand.",
+     "en": "The historical events are based on precise documents and the current state of research.",
+     "look": "hands turning pages of old documents in an archive room"
+    },
+    {
+     "text": "Dazu zählen offizielle Berichte und Akten aus den Archiven der damaligen Zeit.",
+     "en": "These include official reports and files from the archives of that era.",
+     "look": "stacks of paper files lying on a wooden table in an office"
+    },
+    {
+     "text": "Auch zeitgenössische Aufzeichnungen und wissenschaftliche Darstellungen dokumentieren diesen Abschnitt.",
+     "en": "Contemporary records and scholarly presentations also document this section.",
+     "look": "open books with historical text and black-and-white photographs"
+    }
+   ]
+  }
+ ]
+}
