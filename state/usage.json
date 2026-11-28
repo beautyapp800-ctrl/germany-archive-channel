@@ -86,6 +86,10 @@
   }
  },
  "photos": {
+  "File:\"Šajtrga\" (ročni voz), pri Bezlaj, Bičje 1948.jpg": {
+   "date": "2026-11-28",
+   "slug": "waehrungsreform"
+  },
   "File:100Mark1948b.jpg": {
    "date": "2026-11-28",
    "slug": "waehrungsreform"
@@ -146,6 +150,10 @@
    "date": "2026-11-22",
    "slug": "luftbruecke"
   },
+  "File:Aerial view of Tegel Airstrip, Berlin, 29 September 1948 - 1 - USACE-p15141coll5-385.jpeg": {
+   "date": "2026-11-28",
+   "slug": "waehrungsreform"
+  },
   "File:Aerial view of Tegel Airstrip, Berlin, 29 September 1948 - 2 - USACE-p15141coll5-389.jpeg": {
    "date": "2026-11-22",
    "slug": "luftbruecke"
@@ -201,6 +209,10 @@
   "File:American engineer equipment maintenance & repair shop at Tegel - USACE-p15141coll5-387.jpeg": {
    "date": "2026-11-22",
    "slug": "luftbruecke"
+  },
+  "File:American rock crusher at work at Tegel, Berlin, 3 May 1949 - USACE-p15141coll5-311.jpeg": {
+   "date": "2026-11-28",
+   "slug": "waehrungsreform"
   },
   "File:Amerikaanse bezettingsautoriteiten in Duitsland brachten voor miljoenen aan door, Bestanddeelnr 902-3282.jpg": {
    "date": "2026-11-28",
@@ -438,9 +450,17 @@
    "date": "2026-11-28",
    "slug": "waehrungsreform"
   },
+  "File:German roller at Tempelhof, Berlin, 23 July 1948 - USACE-p15141coll5-128.jpeg": {
+   "date": "2026-11-28",
+   "slug": "waehrungsreform"
+  },
   "File:German roller crushing bricks used as foundation of runway - USACE-p15141coll5-308.jpeg": {
    "date": "2026-11-22",
    "slug": "luftbruecke"
+  },
+  "File:German steam type roller at Tempelhof, Berlin, 5 August 1948 - USACE-p15141coll5-122.jpeg": {
+   "date": "2026-11-28",
+   "slug": "waehrungsreform"
   },
   "File:German steam type rollers rolling gravel course at Tempelhof - USACE-p15141coll5-141.jpeg": {
    "date": "2026-11-22",
@@ -563,6 +583,10 @@
    "slug": "waehrungsreform"
   },
   "File:Kinderen uit Duitsland, Bestanddeelnr 902-4738.jpg": {
+   "date": "2026-11-28",
+   "slug": "waehrungsreform"
+  },
+  "File:Kinderen uit Duitsland, Bestanddeelnr 902-4748.jpg": {
    "date": "2026-11-28",
    "slug": "waehrungsreform"
   },
@@ -742,6 +766,10 @@
    "date": "2026-11-28",
    "slug": "waehrungsreform"
   },
+  "File:Serie grenscorrectie Duitsland, Bestanddeelnr 934-6807.jpg": {
+   "date": "2026-11-28",
+   "slug": "waehrungsreform"
+  },
   "File:Serie grenscorrectie Duitsland. Chauffeur, Bestanddeelnr 902-6951.jpg": {
    "date": "2026-11-28",
    "slug": "waehrungsreform"
@@ -782,7 +810,15 @@
    "date": "2026-11-28",
    "slug": "waehrungsreform"
   },
+  "File:Serie grenscorrectie Duitsland. Vrouw met koeien, Bestanddeelnr 902-6968.jpg": {
+   "date": "2026-11-28",
+   "slug": "waehrungsreform"
+  },
   "File:Serie grenscorrectie Duitsland. Weg met meisje, Bestanddeelnr 902-6958.jpg": {
+   "date": "2026-11-28",
+   "slug": "waehrungsreform"
+  },
+  "File:Serie grenscorrectie Duitsland. Weg met meisje, Bestanddeelnr 902-6959.jpg": {
    "date": "2026-11-28",
    "slug": "waehrungsreform"
   },
@@ -797,6 +833,10 @@
   "File:Wiesbaden Air Base during Berlin Airlift 1949.jpg": {
    "date": "2026-11-22",
    "slug": "luftbruecke"
+  },
+  "File:Zuilen van de Dorische orde Dorica .I. (titel op object) Fünf Ordnungen der Architektur (serietitel), BI-1947-276-33.jpg": {
+   "date": "2026-11-28",
+   "slug": "waehrungsreform"
   }
  }
 }
