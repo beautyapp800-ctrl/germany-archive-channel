@@ -7,9 +7,16 @@
   ],
   "waehrungsreform": [
    "2026-11-22T18:11:07Z"
+  ],
+  "schwarzmarkt": [
+   "2026-11-28T22:57:46Z"
   ]
  },
  "noted": [
-  "stop-45053612112"
- ]
+  "stop-45053612112",
+  "run-46191263468-1"
+ ],
+ "topic_fails": {
+  "waehrungsreform": 1
+ }
 }

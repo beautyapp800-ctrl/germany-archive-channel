@@ -1,6 +1,6 @@
 {
  "date": "2026-11-28",
- "checked_at": "2026-11-28T22:27:37Z",
+ "checked_at": "2026-11-28T22:57:46Z",
  "waiting": [
   [
    "waehrungsreform",
@@ -10,6 +10,7 @@
  ],
  "reserve": [],
  "actions": [
-  "2 scripts ready, 2 videos missing; writing the next script"
+  "waehrungsreform: build failed (run 46191263468); the next topic goes first",
+  "stock 1 waiting + 0 reserve; build of schwarzmarkt started"
  ]
 }
