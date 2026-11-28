@@ -1,11 +1,10 @@
 {
  "date": "2026-11-28",
- "checked_at": "2026-11-28T21:42:27Z",
+ "checked_at": "2026-11-28T21:57:30Z",
  "waiting": [],
  "reserve": [],
  "actions": [
   "EMPTY SLOT 2026-11-29T16:00:00Z and no reserve video; nothing to post",
-  "2 scripts ready, 3 videos missing; writing the next script",
   "WARNING: nothing scheduled yet for 2026-11-29T16:00:00Z"
  ]
 }
