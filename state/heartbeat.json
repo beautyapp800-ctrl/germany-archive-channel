@@ -1,10 +1,15 @@
 {
  "date": "2026-11-28",
- "checked_at": "2026-11-28T21:57:30Z",
- "waiting": [],
+ "checked_at": "2026-11-28T22:27:37Z",
+ "waiting": [
+  [
+   "waehrungsreform",
+   "scheduled",
+   "2026-11-29T16:00:00Z"
+  ]
+ ],
  "reserve": [],
  "actions": [
-  "EMPTY SLOT 2026-11-29T16:00:00Z and no reserve video; nothing to post",
-  "WARNING: nothing scheduled yet for 2026-11-29T16:00:00Z"
+  "2 scripts ready, 2 videos missing; writing the next script"
  ]
 }
