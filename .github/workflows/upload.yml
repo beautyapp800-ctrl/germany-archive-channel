@@ -13,6 +13,9 @@ on:
       run_id:
         description: the episode-de run whose out-<slug> artifact holds the files
         required: true
+      replace:
+        description: "true = the slug's scheduled video is taken back first (private, no date, kept) and this one goes up"
+        default: "false"
 permissions:
   contents: write
   actions: read
@@ -43,4 +46,7 @@ jobs:
           path: episodes/${{ inputs.slug }}/out
           run-id: ${{ inputs.run_id }}
           github-token: ${{ github.token }}
+      - name: Take the old video back
+        if: inputs.replace == 'true' && github.ref == 'refs/heads/main'
+        run: python automation/withdraw.py "$SLUG"
       - run: python automation/release.py record "$SLUG"

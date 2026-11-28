@@ -82,8 +82,18 @@ def description(script, timeline, used_films, used_photos, slug):
               "Schwarz-Weiß.", "", " ".join(script["hashtags"]), "",
               f"[ref: {CFG['ref']}/{slug}]"]
     text = clean("\n".join(parts))
+    if len(text.encode("utf-8")) > 4900:
+        # 28.11: a description over the limit was cut off at the end (hashtags and marker lost). Film lines shorten:
+        # a short title, no creator (every film is a US government work, said in the heading)
+        for i, line in enumerate(parts):
+            if " – archive.org/details/" in line:
+                head, page = line[2:].split(" – archive.org/details/", 1)
+                title = head.split(" (")[0]
+                title = title if len(title) <= 48 else title[:48].rsplit(" ", 1)[0] + " …"
+                parts[i] = f"- {title} – archive.org/details/{page.split(' – ')[0]}"
+        text = clean("\n".join(parts))
     while len(text.encode("utf-8")) > 4900:
-        # too long: the photo lines with one picture go first, never the films or sources
+        # still too long: the photo lines with one picture go, never the films, sources or CC BY credits
         ones = [i for i, l in enumerate(parts) if l.startswith("- ") and l.endswith(": 1 Foto")]
         if not ones:
             break

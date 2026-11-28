@@ -39,7 +39,8 @@ NAZI = re.compile(r"nazi|hitler|swastika|hakenkreuz|nsdap|reichsparteitag|wehrma
 # never on this channel (owner 21.11, 28.11): wartime / Nazi newsreels, war-crimes and camp footage, trials, combat
 BANNED = re.compile(r"wochenschau|newsreel|war crimes?|\btrials?\b|tribunal|einsatzgrupp|atrocit|execution|massacre|"
                     r"concentration|death camp|prisoners? of war|\bPOWs?\b|yamashita|holocaust|nazi|hitler|swastika|"
-                    r"wehrmacht|waffen|gestapo|goering|göring|himmler|goebbels|combat bulletin|bombing raid", re.I)
+                    r"wehrmacht|waffen|gestapo|goering|göring|himmler|goebbels|combat bulletin|bombing raid|"
+                    r"stoffelijke resten|mortal remains|corpse|leichen", re.I)
 GERMAN = re.compile(r"german|deutsch|berlin|frankfurt|munich|münchen|bremen|bremerhaven|hamburg|cologne|köln|stuttgart|"
                     r"nuremberg|nürnberg|heidelberg|wiesbaden|rhein|rhine|ruhr|hanover|hannover|mannheim|kassel|"
                     r"würzburg|wurzburg|darmstadt|helmstedt|tempelhof|bavaria|west berlin|bonn", re.I)
