@@ -244,7 +244,8 @@ def stage_render(slug):
         i = plan["shots"].index(s)
         jpg = work / f"cover_src_{i}.png"
         subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-ss", "1.2", "-i", str(shots[i]), "-frames:v", "1", str(jpg)])
-        return Image.open(jpg).convert("RGB")
+        im = Image.open(jpg).convert("RGB")
+        return im.crop((0, 0, im.width, int(im.height * 0.9)))      # without the picture's small year (28.11)
     a_base = None
     if hero_shot is base_shot or hero_shot["id"] == base_shot["id"]:
         alt = next((plan["shots"][k] for k in order if plan["shots"][k]["id"] != base_shot["id"]), None)
