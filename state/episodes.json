@@ -36,5 +36,10 @@
    "en": "ok"
   },
   "thumbnail": "pending: channel not verified (episodes/waehrungsreform/thumbnail.jpg)"
+ },
+ {
+  "slug": "schwarzmarkt",
+  "state": "built",
+  "run_id": "46199228371"
  }
 ]
