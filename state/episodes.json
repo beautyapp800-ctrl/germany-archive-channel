@@ -13,12 +13,11 @@
   "thumbnail": "failed: <HttpError 403 when requesting https://youtube.googleapis.com/upload/youtube/v3/thumbnails/set?videoId=WI_-oFeAcEY&alt=j"
  },
  {
-  "slug": "waehrungsreform",
-  "state": "scheduled",
+  "slug": "waehrungsreform-alt",
+  "state": "withdrawn",
   "run_id": "46191263468",
   "youtube_id": "MGwhaaZnV30",
-  "title": "Währungsreform 1948: Als jeder 40 D-Mark in Westdeutschland bekam",
-  "publish_at": "2026-11-29T16:00:00Z",
+  "title": "[alt] Währungsreform 1948: Als jeder 40 D-Mark in Westdeutschland bekam",
   "captions": {
    "de": "ok",
    "en": "ok"
