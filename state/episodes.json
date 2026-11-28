@@ -39,7 +39,10 @@
  },
  {
   "slug": "schwarzmarkt",
-  "state": "built",
-  "run_id": "46199228371"
+  "state": "scheduled",
+  "run_id": "46199228371",
+  "youtube_id": "hIjjzQvq3Zk",
+  "title": "Schwarzmarkt 1946: Als Zigaretten das echte Geld waren",
+  "publish_at": "2026-12-06T16:00:00Z"
  }
 ]

@@ -1,5 +1,9 @@
 {
  "films": {
+  "111-adc-6118": {
+   "date": "2026-11-28",
+   "slug": "schwarzmarkt"
+  },
   "111-adc-7164": {
    "date": "2026-11-22",
    "slug": "luftbruecke"
@@ -35,6 +39,10 @@
   "111-adc-7749": {
    "date": "2026-11-22",
    "slug": "luftbruecke"
+  },
+  "ADC-5441b": {
+   "date": "2026-11-28",
+   "slug": "schwarzmarkt"
   },
   "ADC-7056": {
    "date": "2026-11-28",
@@ -80,9 +88,21 @@
    "date": "2026-11-28",
    "slug": "waehrungsreform"
   },
+  "HR-B-29": {
+   "date": "2026-11-28",
+   "slug": "schwarzmarkt"
+  },
   "InMemoriamBerlinAirlift": {
    "date": "2026-11-28",
    "slug": "waehrungsreform"
+  },
+  "LC-44724": {
+   "date": "2026-11-28",
+   "slug": "schwarzmarkt"
+  },
+  "gov.archives.arc.68514": {
+   "date": "2026-11-28",
+   "slug": "schwarzmarkt"
   }
  },
  "photos": {
@@ -242,6 +262,10 @@
    "date": "2026-11-22",
    "slug": "luftbruecke"
   },
+  "File:Anordnung zur Bewirtschaftung von Rauchwaren, Württemberg-Baden 1946.jpg": {
+   "date": "2026-11-28",
+   "slug": "schwarzmarkt"
+  },
   "File:Asphalt heating plant near runway at Tegel, Berlin - USACE-p15141coll5-372.jpeg": {
    "date": "2026-11-22",
    "slug": "luftbruecke"
@@ -269,6 +293,14 @@
   "File:Berlin Blockade and Airlift, June 1948.jpg": {
    "date": "2026-11-22",
    "slug": "luftbruecke"
+  },
+  "File:Bewirtschaftung von Rauchwaren und Pelzen, Wiesbaden, Anordnung vom 1. Mai 1946 (1).jpg": {
+   "date": "2026-11-28",
+   "slug": "schwarzmarkt"
+  },
+  "File:Bijschrift foto Vuurwerk (17). Ten slotte nog wat vuurwerk voor de jeugd ongev, Bestanddeelnr 033-0935.jpg": {
+   "date": "2026-11-28",
+   "slug": "schwarzmarkt"
   },
   "File:Bodemtransport uit Duitsland Beel, Bestanddeelnr 902-7724.jpg": {
    "date": "2026-11-28",
@@ -366,6 +398,14 @@
    "date": "2026-11-28",
    "slug": "waehrungsreform"
   },
+  "File:Dankzij het ijverig nasporingswerk van he Commissariaat-Generaal voor Nederlands…, Bestanddeelnr 120-0988.jpg": {
+   "date": "2026-11-28",
+   "slug": "schwarzmarkt"
+  },
+  "File:Dankzij het ijverig nasporingswerk van het Commissariaat-Generaal voor Nederland, Bestanddeelnr 901-9041.jpg": {
+   "date": "2026-11-28",
+   "slug": "schwarzmarkt"
+  },
   "File:Deutsche Handwerksmess 1951 in München 1951 HB22229.jpg": {
    "date": "2026-11-28",
    "slug": "waehrungsreform"
@@ -406,9 +446,29 @@
    "date": "2026-11-22",
    "slug": "luftbruecke"
   },
+  "File:Ex-German ships in the North Sea, to be scuttled with poison gas, 2 July 1946 (SC 250114).jpg": {
+   "date": "2026-11-28",
+   "slug": "schwarzmarkt"
+  },
   "File:Excavation of new runway no. 2 at Tempelhof, Berlin, August 1948 - USACE-p15141coll5-239.jpeg": {
    "date": "2026-11-28",
    "slug": "waehrungsreform"
+  },
+  "File:Export bloemkool naar Duitsland, Bestanddeelnr 901-9428.jpg": {
+   "date": "2026-11-28",
+   "slug": "schwarzmarkt"
+  },
+  "File:Face detail, from- Tehuis in Duitsland voor Joodse mensen, die ontslagen zijn uit concentratiekampe, Bestanddeelnr 901-5582 (cropped).jpg": {
+   "date": "2026-11-28",
+   "slug": "schwarzmarkt"
+  },
+  "File:Fellag, Rohfellgroßhandlung, Sulzbach-Murr, Preisliste 2, 1946 (2).jpg": {
+   "date": "2026-11-28",
+   "slug": "schwarzmarkt"
+  },
+  "File:Fellag, Rohfellgroßhandlung, Sulzbach-Murr, Preisliste 2, 1946 (5).jpg": {
+   "date": "2026-11-28",
+   "slug": "schwarzmarkt"
   },
   "File:Finished runway, crews making final adjustments at Tempelhof - USACE-p15141coll5-186.jpeg": {
    "date": "2026-11-22",
@@ -425,6 +485,10 @@
   "File:Four foundation posts for the new control tower - USACE-p15141coll5-407.jpeg": {
    "date": "2026-11-22",
    "slug": "luftbruecke"
+  },
+  "File:French Proposal 11 March 1946.jpg": {
+   "date": "2026-11-28",
+   "slug": "schwarzmarkt"
   },
   "File:Fähranleger \"Köhlbrand\" in Hamburg-Elbe 1951 HB23984.jpg": {
    "date": "2026-11-28",
@@ -542,6 +606,10 @@
    "date": "2026-11-28",
    "slug": "waehrungsreform"
   },
+  "File:HUA-163492-Afbeelding van na de oorlog uit Duitsland teruggevoerde gereedschappen van de N.S. in de centrale werkplaats te Zwolle.jpg": {
+   "date": "2026-11-28",
+   "slug": "schwarzmarkt"
+  },
   "File:HUA-163618-Afbeelding van stapels uit Duitsland teruggevorderd koperdraad in de centrale werkplaats van de N.S. te Zwolle.jpg": {
    "date": "2026-11-28",
    "slug": "waehrungsreform"
@@ -594,6 +662,10 @@
    "date": "2026-11-22",
    "slug": "luftbruecke"
   },
+  "File:Krijgsgevangene die zijn been verloren heeft achter prikkeldraad in Kamp Moosburg in de Amerikaanse zone van Duitsland, Bestanddeelnr 29051 102.tif": {
+   "date": "2026-11-28",
+   "slug": "schwarzmarkt"
+  },
   "File:Laying asphalt on runway at Tegel, Berlin - USACE-p15141coll5-367.jpeg": {
    "date": "2026-11-22",
    "slug": "luftbruecke"
@@ -610,6 +682,10 @@
    "date": "2026-11-22",
    "slug": "luftbruecke"
   },
+  "File:Loaded baggage cars at Arnulfstraße, München, Germany, in August 1946 (ppmsca.69062).jpg": {
+   "date": "2026-11-28",
+   "slug": "schwarzmarkt"
+  },
   "File:Looking down at the row of tar-mixing machines at Tegel - USACE-p15141coll5-318.jpeg": {
    "date": "2026-11-22",
    "slug": "luftbruecke"
@@ -621,6 +697,10 @@
   "File:Maj. Gen. Herbert and Gen. Diamantopoulos at Tegel, Berlin - USACE-p15141coll5-360.jpeg": {
    "date": "2026-11-22",
    "slug": "luftbruecke"
+  },
+  "File:Markt in het vernielde Neurenberg, Bestanddeelnr 901-9446.jpg": {
+   "date": "2026-11-28",
+   "slug": "schwarzmarkt"
   },
   "File:Men spreading asphalt and roller packing it at Tempelhof, Berlin - USACE-p15141coll5-205.jpeg": {
    "date": "2026-11-22",
@@ -682,6 +762,10 @@
    "date": "2026-11-28",
    "slug": "waehrungsreform"
   },
+  "File:Newsmap for the Armed Forces - Code for the Conquered.jpg": {
+   "date": "2026-11-28",
+   "slug": "schwarzmarkt"
+  },
   "File:Nieuwjaarsreceptie Koninklijk Paar te Amsterdam. Duitsland, Bestanddeelnr 905-4879.jpg": {
    "date": "2026-11-28",
    "slug": "waehrungsreform"
@@ -693,6 +777,18 @@
   "File:One of the two pre-heat asphalt plants in operation, Tempelhof - USACE-p15141coll5-219.jpeg": {
    "date": "2026-11-22",
    "slug": "luftbruecke"
+  },
+  "File:Otto Grotewohl 1946.jpg": {
+   "date": "2026-11-28",
+   "slug": "schwarzmarkt"
+  },
+  "File:Paarden komen terug uit Duitsland, Bestanddeelnr 901-6904.jpg": {
+   "date": "2026-11-28",
+   "slug": "schwarzmarkt"
+  },
+  "File:Painting of Stalin on the Unter-den-Linden.jpg": {
+   "date": "2026-11-28",
+   "slug": "schwarzmarkt"
   },
   "File:Perimeter taxiway showing rolling of finished fine grading - USACE-p15141coll5-196.jpeg": {
    "date": "2026-11-22",
@@ -766,6 +862,14 @@
    "date": "2026-11-28",
    "slug": "waehrungsreform"
   },
+  "File:Russian DPs at Trier-Petrisberg 1945.jpg": {
+   "date": "2026-11-28",
+   "slug": "schwarzmarkt"
+  },
+  "File:Search for black market goods Germany.jpg": {
+   "date": "2026-11-28",
+   "slug": "schwarzmarkt"
+  },
   "File:Serie grenscorrectie Duitsland, Bestanddeelnr 934-6807.jpg": {
    "date": "2026-11-28",
    "slug": "waehrungsreform"
@@ -830,9 +934,89 @@
    "date": "2026-11-22",
    "slug": "luftbruecke"
   },
+  "File:Surrogaat fietsbanden in Oostenrijk, Bestanddeelnr 901-6117.jpg": {
+   "date": "2026-11-28",
+   "slug": "schwarzmarkt"
+  },
+  "File:Swedish-Red-Cross-and-Save-the-Children-expedition-to-Germany-142364594390.jpg": {
+   "date": "2026-11-28",
+   "slug": "schwarzmarkt"
+  },
+  "File:Tehuis in Duitsland voor Joodse mensen, die ontslagen zijn uit concentratiekampe, Bestanddeelnr 901-5572.jpg": {
+   "date": "2026-11-28",
+   "slug": "schwarzmarkt"
+  },
+  "File:Tehuis in Duitsland voor Joodse mensen, die ontslagen zijn uit concentratiekampe, Bestanddeelnr 901-5575.jpg": {
+   "date": "2026-11-28",
+   "slug": "schwarzmarkt"
+  },
+  "File:Tehuis in Duitsland voor Joodse mensen, die ontslagen zijn uit concentratiekampe, Bestanddeelnr 901-5576.jpg": {
+   "date": "2026-11-28",
+   "slug": "schwarzmarkt"
+  },
+  "File:Tehuis in Duitsland voor Joodse mensen, die ontslagen zijn uit concentratiekampe, Bestanddeelnr 901-5577.jpg": {
+   "date": "2026-11-28",
+   "slug": "schwarzmarkt"
+  },
+  "File:Tehuis in Duitsland voor Joodse mensen, die ontslagen zijn uit concentratiekampe, Bestanddeelnr 901-5578.jpg": {
+   "date": "2026-11-28",
+   "slug": "schwarzmarkt"
+  },
+  "File:Tehuis in Duitsland voor Joodse mensen, die ontslagen zijn uit concentratiekampe, Bestanddeelnr 901-5579.jpg": {
+   "date": "2026-11-28",
+   "slug": "schwarzmarkt"
+  },
+  "File:Tehuis in Duitsland voor Joodse mensen, die ontslagen zijn uit concentratiekampe, Bestanddeelnr 901-5580.jpg": {
+   "date": "2026-11-28",
+   "slug": "schwarzmarkt"
+  },
+  "File:Tehuis in Duitsland voor Joodse mensen, die ontslagen zijn uit concentratiekampe, Bestanddeelnr 901-5581.jpg": {
+   "date": "2026-11-28",
+   "slug": "schwarzmarkt"
+  },
+  "File:Tehuis in Duitsland voor Joodse mensen, die ontslagen zijn uit concentratiekampe, Bestanddeelnr 901-5582 (cropped).jpg": {
+   "date": "2026-11-28",
+   "slug": "schwarzmarkt"
+  },
+  "File:Tehuis in Duitsland voor Joodse mensen, die ontslagen zijn uit concentratiekampe, Bestanddeelnr 901-5582.jpg": {
+   "date": "2026-11-28",
+   "slug": "schwarzmarkt"
+  },
+  "File:Tehuis in Duitsland voor Joodse mensen, die ontslagen zijn uit concentratiekampe, Bestanddeelnr 901-5583.jpg": {
+   "date": "2026-11-28",
+   "slug": "schwarzmarkt"
+  },
+  "File:Tehuis in Duitsland voor Joodse mensen, die ontslagen zijn uit concentratiekampe, Bestanddeelnr 901-5584.jpg": {
+   "date": "2026-11-28",
+   "slug": "schwarzmarkt"
+  },
+  "File:Tehuis in Duitsland voor Joodse mensen, die ontslagen zijn uit concentratiekampe, Bestanddeelnr 901-5585.jpg": {
+   "date": "2026-11-28",
+   "slug": "schwarzmarkt"
+  },
+  "File:Uit Duitsland teruggevoerde goederen van de AKU, Bestanddeelnr 901-6842.jpg": {
+   "date": "2026-11-28",
+   "slug": "schwarzmarkt"
+  },
+  "File:Uit Duitsland teruggevoerde goederen van de AKU, Bestanddeelnr 901-6843.jpg": {
+   "date": "2026-11-28",
+   "slug": "schwarzmarkt"
+  },
+  "File:United Nations Scheinfeld Germany $1 Dollar UNRRA Currency Banknote 1946 CU - Bisco5 01.jpg": {
+   "date": "2026-11-28",
+   "slug": "schwarzmarkt"
+  },
+  "File:United Nations Scheinfeld Germany $1 Dollar UNRRA Currency Banknote 1946 CU - Bisco5 02.jpg": {
+   "date": "2026-11-28",
+   "slug": "schwarzmarkt"
+  },
   "File:Wiesbaden Air Base during Berlin Airlift 1949.jpg": {
    "date": "2026-11-22",
    "slug": "luftbruecke"
+  },
+  "File:Wilhelm Pieck 1946.jpg": {
+   "date": "2026-11-28",
+   "slug": "schwarzmarkt"
   },
   "File:Zuilen van de Dorische orde Dorica .I. (titel op object) Fünf Ordnungen der Architektur (serietitel), BI-1947-276-33.jpg": {
    "date": "2026-11-28",
