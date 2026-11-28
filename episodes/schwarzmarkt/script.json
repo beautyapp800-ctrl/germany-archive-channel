@@ -1,0 +1,741 @@
+{
+ "slug": "schwarzmarkt",
+ "title": "Schwarzmarkt 1946: Als Zigaretten das echte Geld waren",
+ "year_label": "1946",
+ "place": "Deutschland",
+ "hook_question": "Was tun, wenn das Geld wertlos ist und man nur mit Zigaretten bezahlen kann?",
+ "intro": "Im Nachkriegsdeutschland des Jahres 1946 bricht das reguläre Geldsystem zusammen. Auf dem illegalen Schwarzmarkt wird die Zigarette zur begehrten Ersatzwährung.",
+ "hashtags": [
+  "#Schwarzmarkt",
+  "#Nachkriegszeit",
+  "#Zigarettenwährung",
+  "#Geschichte"
+ ],
+ "tags": [
+  "Schwarzmarkt 1946",
+  "Zigarettenwährung",
+  "Nachkriegsdeutschland",
+  "Tauschhandel",
+  "Reichsmark",
+  "Schleichhandel",
+  "Alltag 1946",
+  "Wirtschaftsgeschichte"
+ ],
+ "cover": {
+  "hero": "A person trading cigarettes for goods on a dark street corner",
+  "hooks": [
+   "GELD IST WERTLOS",
+   "BEZAHLEN MIT RAUCH",
+   "DER SCHWARZMARKT"
+  ],
+  "tag": "6-8 RM",
+  "stamp": "VERBOTEN!"
+ },
+ "sources": [
+  {
+   "what": "Schwarzmarkt",
+   "where": "de.wikipedia.org/wiki/Schwarzmarkt",
+   "revision": 269269246
+  },
+  {
+   "what": "Nachkriegszeit",
+   "where": "de.wikipedia.org/wiki/Nachkriegszeit",
+   "revision": 271177115
+  },
+  {
+   "what": "Zigarettenwährung",
+   "where": "de.wikipedia.org/wiki/Zigarettenwährung",
+   "revision": 265442450
+  }
+ ],
+ "chapters": [
+  {
+   "title": "Der Zusammenbruch des Geldes",
+   "lines": [
+    {
+     "text": "Nach dem Zweiten Weltkrieg ist die Versorgungslage der Bevölkerung im ganzen Land sehr schlecht.",
+     "en": "After the Second World War, the supply situation of the population throughout the country is very bad.",
+     "look": "people walking through ruins in a destroyed German city"
+    },
+    {
+     "text": "Lebensmittel und wichtige Güter des täglichen Bedarfs sind kaum noch in den Geschäften zu bekommen.",
+     "en": "Food and important everyday goods are hardly available in the stores anymore.",
+     "look": "empty shelves inside a small grocery store"
+    },
+    {
+     "text": "Alles was man zum Leben braucht ist streng rationiert und nur gegen Lebensmittelmarken erhältlich.",
+     "en": "Everything needed for living is strictly rationed and only available with food stamps.",
+     "look": "hands holding out ration coupons over a counter"
+    },
+    {
+     "text": "Zusätzlich zu diesem offiziellen Markt entsteht sofort ein illegaler Schwarzmarkt für alle Waren.",
+     "en": "In addition to this official market, an illegal black market for all goods emerges immediately.",
+     "look": "people trading items secretly in a dark alleyway"
+    },
+    {
+     "text": "Auf diesem Schleichhandel gibt es zwar alles zu kaufen, aber zu stark überhöhten Preisen.",
+     "en": "On this gray market everything can be bought, but at heavily inflated prices.",
+     "look": "a merchant showing goods hidden behind a counter"
+    },
+    {
+     "text": "Gleichzeitig verliert das offizielle Geld seine Funktion als universelles gesetzliches Zahlungsmittel völlig.",
+     "en": "At the same time, official money completely loses its function as a universal legal tender.",
+     "look": "someone holding a handful of worthless paper money"
+    },
+    {
+     "text": "Die Reichsmark büßt durch die anhaltende Inflation im Alltag beständig an tatsächlichem Wert ein.",
+     "en": "The Reichsmark steadily loses actual value in everyday life due to ongoing inflation.",
+     "look": "piles of old paper currency lying unused on a table"
+    },
+    {
+     "text": "Das gesetzliche Zahlungsmittel hat damit seine ureigene Geldfunktion im Handel komplett verloren.",
+     "en": "The legal tender has thus completely lost its core monetary function in trade.",
+     "look": "a cashier refusing to accept paper banknotes"
+    },
+    {
+     "text": "Im Oktober neunzehnhundertsechsundvierzig entspricht eine einzige Zigarette einem Geldwert von bis zu zehn Reichsmark.",
+     "en": "In October 1946, a single cigarette corresponds to a monetary value of up to ten Reichsmark.",
+     "look": "a close-up of a single cigarette being handed over",
+     "tag": "10 REICHSMARK"
+    },
+    {
+     "text": "Damit wird die Zigarettenwährung im Nachkriegsdeutschland zu einem weit verbreiteten und geschätzten Zahlungsmittel.",
+     "en": "Thus, the cigarette currency becomes a widespread and valued means of payment in post-war Germany.",
+     "look": "people using cigarettes to pay for goods"
+    },
+    {
+     "text": "Waren und Dienstleistungen werden nun direkt mit Zigaretten bezahlt, weil die normale Währung versagt.",
+     "en": "Goods and services are now paid directly with cigarettes because normal currency fails.",
+     "look": "a person counting cigarettes like banknotes in a hand"
+    },
+    {
+     "text": "Der direkte Tauschhandel setzt sich durch, da das herkömmliche Geld im Alltag wertlos geworden ist.",
+     "en": "Direct barter prevails because conventional money has become worthless in everyday life.",
+     "look": "two people exchanging small items across a table"
+    }
+   ]
+  },
+  {
+   "title": "Entstehung des Schwarzmarkts",
+   "lines": [
+    {
+     "text": "Nach dem Ende des zweiten Weltkrieges brach das offizielle Wirtschaftsleben im ganzen Land zusammen.",
+     "en": "After the end of the Second World War, official economic life collapsed throughout the country.",
+     "look": "ruined buildings and rubble in a German city street"
+    },
+    {
+     "text": "Staatliche Eingriffe und strenge Regeln behinderten jede freie Preisbildung auf den Märkten.",
+     "en": "State interventions and strict rules hindered any free price formation on the markets.",
+     "look": "people waiting in a long line outside a shuttered shop"
+    },
+    {
+     "text": "Wer etwas kaufen wollte, brauchte zwingend amtliche Lebensmittelmarken für die wenigen zugeteilten Mengen.",
+     "en": "Anyone who wanted to buy something urgently needed official food stamps for the few allocated quantities.",
+     "look": "close-up of printed ration coupons lying on a wooden table"
+    },
+    {
+     "text": "Als Reaktion auf diese tiefe Not entstand sofort ein illegaler Schwarzmarkt für alle erdenklichen Waren.",
+     "en": "As a reaction to this deep distress, an illegal black market for all conceivable goods immediately emerged.",
+     "look": "people standing close together in a covered alley exchanging goods secretly"
+    },
+    {
+     "text": "Auf diesem verbotenen Marktplatz war im Grunde alles erhältlich, allerdings zu stark überhöhten Preisen.",
+     "en": "On this forbidden marketplace basically everything was available, though at heavily inflated prices.",
+     "look": "a man holding up a pair of shoes while whispering to a potential customer"
+    },
+    {
+     "text": "Illegale Händler, sogenannte Schieber, verkauften ihre Waren meist optisch verdeckt im Hinterzimmer.",
+     "en": "Illegal traders, so-called pushers, usually sold their goods visually concealed in the back room.",
+     "look": "dark interior of a room with boxes piled up against the wall"
+    },
+    {
+     "text": "Dabei wurden gleichzeitig fällige Transaktionssteuern und Verkehrssteuern von den Händlern hinterzogen.",
+     "en": "At the same time, transaction taxes and traffic taxes due were evaded by the traders.",
+     "look": "hands exchanging paper goods quickly behind a closed counter"
+    },
+    {
+     "text": "Die gesetzliche Pflicht zur Zahlung mit offiziellen Zahlungsmitteln wurde konsequent durch Naturaltausch umgangen.",
+     "en": "The legal obligation to pay with official means of payment was consistently bypassed by barter.",
+     "look": "two people trading a loaf of bread directly for a woolen blanket"
+    },
+    {
+     "text": "Da das normale Geld seinen Wert komplett verlor, übernahmen andere Gegenstände die Funktion des Bezahlens.",
+     "en": "Since normal money completely lost its value, other items took over the function of paying.",
+     "look": "a handful of paper banknotes lying uselessly on a dusty desk"
+    },
+    {
+     "text": "Vor allem Zigaretten wurden als universelles und wertvolles Zahlungsmittel im täglichen Handel eingesetzt.",
+     "en": "Above all, cigarettes were used as a universal and valuable means of payment in daily trade.",
+     "look": "a person carefully counting individual cigarettes from a pack"
+    }
+   ]
+  },
+  {
+   "title": "Die Zigarette als Währung",
+   "lines": [
+    {
+     "text": "Zigaretten übernahmen damals vollständig die Zahlungsmittelfunktion des normalen Geldes im Handel.",
+     "en": "At that time, cigarettes completely took over the payment function of normal money in trade.",
+     "look": "people handing over small objects across a counter"
+    },
+    {
+     "text": "Diese besonderen Güter waren im Alltag ausgesprochen knapp und wurden von den Menschen besonders gerne gehandelt.",
+     "en": "These special goods were extremely scarce in everyday life and were particularly eagerly traded by people.",
+     "look": "hands exchanging small paper-wrapped items closely"
+    },
+    {
+     "text": "Auch die wichtige Wertvergleichsfunktion des Geldes wurde von Waren übernommen, und zwar hauptsächlich von Zigaretten.",
+     "en": "The important value-comparison function of money was also taken over by goods, mainly by cigarettes.",
+     "look": "a person comparing different small goods on a wooden table"
+    },
+    {
+     "text": "Weil die reguläre Währung ihre Funktion verlor, griffen die Menschen im Handel auf die beliebten Tauschmittel zurück.",
+     "en": "Because the regular currency lost its function, people resorted to the popular exchange media in trade.",
+     "look": "a person holding a few cigarettes carefully in their hand"
+    },
+    {
+     "text": "Die Zigarettenwährung war im Nachkriegsdeutschland weit verbreitet und diente als universeller Ersatz für das wertlose Geld.",
+     "en": "The cigarette currency was widespread in post-war Germany and served as a universal substitute for worthless money.",
+     "look": "people trading on a busy outdoor street market"
+    },
+    {
+     "text": "Waren und Dienstleistungen wurden direkt mit den Rauchwaren bezahlt, da eine geordnete Preisbildung nicht mehr stattfand.",
+     "en": "Goods and services were paid for directly with tobacco products, as orderly price formation no longer took place.",
+     "look": "a customer handing cigarettes to a shopkeeper in a dark room"
+    },
+    {
+     "text": "Die tatsächlichen Preise variierten stark je nach Tauschort und den lokalen Bedingungen in den verschiedenen besetzten Zonen.",
+     "en": "The actual prices varied greatly depending on the exchange location and local conditions in the various occupied zones.",
+     "look": "a sign with changing market prices on a street wall"
+    },
+    {
+     "text": "In der geteilten Hauptstadt Berlin mit ihrem Umland waren die Preise fast doppelt so hoch wie in Süddeutschland.",
+     "en": "In the divided capital Berlin and its surrounding area, prices were almost twice as high as in southern Germany.",
+     "look": "people walking through ruined streets in Berlin"
+    },
+    {
+     "text": "In Süddeutschland sorgte die amerikanische Besatzung für mehr Nachschub, was den Schwarzmarktpreis spürbar senkte.",
+     "en": "In southern Germany, the American occupation provided more supplies, which noticeably lowered the black market price.",
+     "look": "american military trucks driving through a southern german town"
+    },
+    {
+     "text": "Die große Nachfrage nach den amerikanischen Glimmstängeln führte in der Nachkriegszeit auch zu umfangreichem Schmuggel.",
+     "en": "The high demand for American cigarettes also led to extensive smuggling in the post-war period.",
+     "look": "wooden crates being unloaded secretly from a boat on a riverbank"
+    },
+    {
+     "text": "Ein größerer Schmuggelprozess wurde Anfang der fünfziger Jahre vor dem Landgericht Düsseldorf verhandelt.",
+     "en": "A major smuggling trial was heard before the Düsseldorf Regional Court in the early nineteen-fifties.",
+     "look": "lawyers and judges sitting in a courtroom during a trial"
+    }
+   ]
+  },
+  {
+   "title": "Preise im Jahr 1946",
+   "lines": [
+    {
+     "text": "Im Oktober neunzehnhundertsechsundvierzig herrscht auf dem Schwarzmarkt eine ganz eigene Preisgestaltung für die beliebten Tabakwaren.",
+     "en": "In October 1946, a very distinct pricing system for the popular tobacco goods prevails on the black market.",
+     "look": "people standing in a dark backyard trading small items",
+     "tag": "2,50-10 RM"
+    },
+    {
+     "text": "Rechnet man das in die heutige Zeit um, entspricht dies einer Kaufkraft von elf bis zweiundvierzig Euro.",
+     "en": "If one converts this to the present day, this corresponds to a purchasing power of eleven to forty-two euros.",
+     "look": "old coins and paper money lying on a counter"
+    },
+    {
+     "text": "Die konkreten Preise hängen dabei immer stark von dem jeweiligen Tauschort ab, an dem der Handel stattfindet.",
+     "en": "The concrete prices always depend strongly on the respective exchange location where the trade takes place.",
+     "look": "a person looking around cautiously in a narrow alleyway"
+    },
+    {
+     "text": "In den verschiedenen Städten und Regionen fallen die geforderten Mengen für dieselbe Ware spürbar unterschiedlich aus.",
+     "en": "In the various cities and regions, the demanded quantities for the same goods turn out noticeably different.",
+     "look": "merchants showing cigarettes to interested buyers behind a closed door"
+    },
+    {
+     "text": "Solche Preise bestimmen den gesamten Alltag der Menschen, die auf dem illegalen Markt nach dem Nötigsten suchen.",
+     "en": "Such prices determine the entire everyday life of the people who search for the bare necessities on the illegal market.",
+     "look": "people waiting quietly in a row near a brick wall"
+    },
+    {
+     "text": "Da die offizielle Währung ihren Wert im täglichen Tauschverkehr fast völlig verloren hat, bleibt nur dieser Weg.",
+     "en": "Since the official currency has almost completely lost its value in daily exchange traffic, only this path remains.",
+     "look": "worthless paper money lying scattered on a table"
+    },
+    {
+     "text": "Der Handel unterliegt strengen Gesetzen der Schattenwirtschaft, obwohl staatliche Verbote jede freie Preisbildung untersagen.",
+     "en": "The trade is subject to strict laws of the shadow economy, although state bans prohibit any free price formation.",
+     "look": "a hand hiding a pack of cigarettes quickly inside a coat pocket"
+    },
+    {
+     "text": "Schieber und Händler verlangen diese hohen Gegenwerte, um von der großen Not der Bevölkerung zu profitieren.",
+     "en": "Pushers and traders demand these high counter-values to profit from the great distress of the population.",
+     "look": "a trader counting small items in a dimly lit room"
+    },
+    {
+     "text": "Die Beteiligten wickeln ihre Geschäfte im Verborgenen ab, um der Entdeckung durch die Behörden zu entgehen.",
+     "en": "The participants handle their businesses in secret to avoid detection by the authorities.",
+     "look": "shadows of people moving quickly along a house wall at dusk"
+    },
+    {
+     "text": "Trotz dieser enormen Risiken bleibt der illegale Gütertausch für viele Menschen eine bittere Notwendigkeit im Nachkriegsdeutschland.",
+     "en": "Despite these enormous risks, the illegal goods exchange remains a bitter necessity for many people in post-war Germany.",
+     "look": "a person walking away quickly through a ruined street"
+    }
+   ]
+  },
+  {
+   "title": "Berlin im Preisvergleich",
+   "lines": [
+    {
+     "text": "Der illegale Handel in der Nachkriegszeit folgt trotz strenger Verbote den normalen Regeln des Marktes.",
+     "en": "The illegal trade in the post-war period follows the normal rules of the market despite strict prohibitions.",
+     "look": "people standing close together in a narrow alley whispering and trading goods"
+    },
+    {
+     "text": "Auf diesem geheimen Markt agieren illegale Händler als sogenannte Schieber im Verborgenen.",
+     "en": "On this secret market, illegal traders act as so-called pushers in hiding.",
+     "look": "a merchant standing behind a half-open door holding goods wrapped in paper"
+    },
+    {
+     "text": "Ihre Waren verkaufen die Männer und Frauen optisch verdeckt im Hinterzimmer.",
+     "en": "The men and women sell their goods visually concealed in the back room.",
+     "look": "hands exchanging small packages inside a dark room away from the window"
+    },
+    {
+     "text": "Dabei hinterziehen die Beteiligten konsequent alle anfallenden Transaktionssteuern oder Verkehrssteuern.",
+     "en": "In the process, the participants consistently evade all incurred transaction taxes or transport taxes.",
+     "look": "a person quickly putting money and goods into pockets while looking around nervously"
+    },
+    {
+     "text": "Trotz dieser heimlichen Machenschaften zeigt der Blick auf die genauen Beträge enorme regionale Unterschiede.",
+     "en": "Despite these secret machinations, a look at the exact amounts shows enormous regional differences.",
+     "look": "a large old map of Germany spread out on a wooden table with marks on it"
+    },
+    {
+     "text": "Die Preise im geteilten Berlin mit seinem sowjetisch besetzten Umland fallen extrem hoch aus.",
+     "en": "Prices in divided Berlin with its Soviet-occupied surrounding area turn out extremely high.",
+     "look": "ruined buildings and rubble in a large grey metropolis with distant smoke"
+    },
+    {
+     "text": "Dort sind die Kosten für die gehandelten Güter fast doppelt so hoch wie im Süden.",
+     "en": "There, the costs for the traded goods are almost twice as high as in the south.",
+     "look": "a close-up of a hand holding a small scale measuring weight"
+    },
+    {
+     "text": "In Süddeutschland stellt sich die Situation für die Bevölkerung spürbar anders dar.",
+     "en": "In southern Germany, the situation for the population presents itself noticeably differently.",
+     "look": "people walking along a sunny street in a southern German town with less damage"
+    },
+    {
+     "text": "Dieser zusätzliche Nachschub sorgt in den südlichen Regionen für spürbar niedrigere Preise.",
+     "en": "This additional supply ensures noticeably lower prices in the southern regions.",
+     "look": "a wooden market stall with several basic food items laid out neatly"
+    },
+    {
+     "text": "Gleichzeitig bleibt das Leben der Menschen unter diesen harten Bedingungen weiterhin angespannt.",
+     "en": "At the same time, the lives of the people remain tense under these harsh conditions.",
+     "look": "elderly people sitting on wooden chairs looking tired and concerned"
+    },
+    {
+     "text": "Ohne diese Tauschmittel funktioniert der gesamte Warenaustausch auf der Straße überhaupt nicht.",
+     "en": "Without these exchange media, the entire exchange of goods on the street does not work at all.",
+     "look": "two men shaking hands after a quick hidden transaction in a doorway"
+    }
+   ]
+  },
+  {
+   "title": "Schmuggel und Banden",
+   "lines": [
+    {
+     "text": "Auf dem illegalen Schwarzmarkt entstehen neben dem normalen Schleichhandel auch handfeste kriminelle Strukturen und Banden.",
+     "en": "On the illegal black market, tangible criminal structures and gangs emerge alongside normal smuggling.",
+     "look": "shadowy figures trading goods secretly in a dark alley"
+    },
+    {
+     "text": "Schmuggler und Banden nutzen diese starke Begehrlichkeit der Bevölkerung gezielt für ihre illegalen Geschäfte aus.",
+     "en": "Smugglers and gangs deliberately exploit this strong public desire for their illegal businesses.",
+     "look": "men whispering together in a dark corner of a warehouse"
+    },
+    {
+     "text": "Zwischen neunzehnhundertachtundvierzig und neunzehnhundertneunundvierzig gelangen mehrere große Schiffsladungen auf ganz illegalen Wegen.",
+     "en": "Between 1948 and 1949, several large ship cargoes arrive via completely illegal routes.",
+     "look": "an old cargo ship on a wide river under a grey sky"
+    },
+    {
+     "text": "Diese wertvollen ausländischen Tabakwaren werden mit Schiffen direkt über den Rhein nach Westdeutschland transportiert.",
+     "en": "These valuable foreign tobacco goods are transported by ships directly across the Rhine into West Germany.",
+     "look": "small riverboats moving slowly on a wide, misty river"
+    },
+    {
+     "text": "Solche gigantischen Mengen zeigen deutlich, dass der Handel schon lange kein kleiner Tauschhandel unter Nachbarn mehr ist.",
+     "en": "Such gigantic quantities clearly show that trade is long no longer a small barter among neighbors.",
+     "look": "stacks of heavy cardboard boxes piled up in a cellar"
+    },
+    {
+     "text": "Hinter den großen Transporten stecken oft gut organisierte Banden, die im Verborgenen agieren.",
+     "en": "Behind the large transports are often well-organized gangs operating in secret.",
+     "look": "several men standing around a loaded wooden wagon at night"
+    },
+    {
+     "text": "Die Behörden versuchen zwar, dem illegalen Treiben Einhalt zu gebieten, doch die Netze der Schieber sind eng.",
+     "en": "The authorities try to put a stop to the illegal activities, but the smugglers' networks are tight.",
+     "look": "police officers examining documents in an office"
+    },
+    {
+     "text": "Ein größerer Fall von diesem gewerbsmäßigen Schmuggel wird später vor einem Gericht verhandelt.",
+     "en": "A major case of this commercial smuggling is later tried in a court.",
+     "look": "judges sitting behind a high wooden desk in a courtroom"
+    },
+    {
+     "text": "Anfang der neunzehnhundertfünfziger Jahre landet dieser spektakuläre Fall direkt vor dem Landgericht in Düsseldorf.",
+     "en": "In the early nineteen-fifties, this spectacular case lands directly before the regional court in Düsseldorf.",
+     "look": "the facade of an old European courthouse with large windows",
+     "tag": "20,6 MIO. STÜC"
+    }
+   ]
+  },
+  {
+   "title": "Rheinischer Zigarettenschmuggel",
+   "lines": [
+    {
+     "text": "Nach dem Ende des zweiten Weltkriegs bleibt die Versorgung der Menschen im Land extrem schlecht und schwierig.",
+     "en": "After the end of the Second World War, the supply of people in the country remains extremely poor and difficult.",
+     "look": "people walking through ruined streets past destroyed buildings"
+    },
+    {
+     "text": "Wer mehr benötigt, muss sich an den illegalen Schwarzmarkt wenden und dort stark überhöhte Preise bezahlen.",
+     "en": "Whoever needs more must turn to the illegal black market and pay heavily inflated prices there.",
+     "look": "shady figures trading goods secretly in a dark alleyway"
+    },
+    {
+     "text": "Auf diesem Markt werden dringend benötigte Waren wie alkoholische Getränke oder geschmuggelte Güter gehandelt.",
+     "en": "On this market, urgently needed goods such as alcoholic beverages or smuggled goods are traded.",
+     "look": "bottles and various goods hidden behind a wooden crate"
+    },
+    {
+     "text": "Die ankommenden Waren werden auf diesem Weg an verschiedenen Orten weiter transportiert und umgeladen.",
+     "en": "The arriving goods are further transported and reloaded at various locations along this route.",
+     "look": "workers lifting heavy wooden boxes onto the back of a truck"
+    },
+    {
+     "text": "Zu den bekannten Umschlagplätzen gehören unter anderem die Städte Düsseldorf, Zons sowie der Ort Grimlinghausen.",
+     "en": "The known transshipment points include the cities of Dusseldorf, Zons, and the location Grimlinghausen.",
+     "look": "old brick buildings and a riverbank with a small dock"
+    },
+    {
+     "text": "Der anschließende Weitverkauf der illegalen Fracht erfolgt danach über ein weites Netzwerk von verschiedenen Zwischenhändlern.",
+     "en": "The subsequent onward sale of the illegal cargo then takes place via a wide network of various intermediaries.",
+     "look": "men talking quietly while exchanging small packages indoors"
+    },
+    {
+     "text": "Ein größerer Fall von diesem gewerbsmäßigen Schmuggel landet schließlich vor dem Gericht in Düsseldorf.",
+     "en": "A larger case of this commercial smuggling eventually ends up before the court in Dusseldorf.",
+     "look": "the facade of a large historic courthouse building in a city"
+    },
+    {
+     "text": "Dieser spektakuläre Fall wird genau am Anfang der fünfziger Jahre vor dem dortigen Landgericht verhandelt.",
+     "en": "This spectacular case is tried right at the beginning of the fifties before the regional court there.",
+     "look": "judges sitting behind a high wooden desk in a courtroom",
+     "tag": "1950ER JAHRE"
+    }
+   ]
+  },
+  {
+   "title": "Gericht und Urteile",
+   "lines": [
+    {
+     "text": "Auf dem illegalen Markt für den Schmuggel konnten Konflikte niemals über staatliche Gerichte gelöst werden.",
+     "en": "On the illegal market for smuggling, conflicts could never be resolved through state courts.",
+     "look": "two men arguing in a dark alleyway next to crates"
+    },
+    {
+     "text": "Dazu fehlten den beteiligten Händlern und Schiebern ganz einfach die gesetzlichen Grundlagen und die offiziellen Wege.",
+     "en": "For this, the participating traders and pushers simply lacked the legal foundations and official channels.",
+     "look": "a closed wooden door with a rusty padlock hanging on it"
+    },
+    {
+     "text": "Stattdessen basierte die Regelung von Streitigkeiten ausschließlich auf Ansehen, Ehre oder dem persönlichen Vertrauen untereinander.",
+     "en": "Instead, the resolution of disputes was based exclusively on reputation, honor, or personal trust among each other.",
+     "look": "two men shaking hands firmly in a dimly lit room"
+    },
+    {
+     "text": "Die ausgeübte Marktmacht beruhte dabei im alltäglichen Leben letztlich immer auf dem harten Recht des Stärkeren.",
+     "en": "The exercised market power in everyday life ultimately always relied on the hard right of the stronger.",
+     "look": "a large man standing with crossed arms in front of several wooden boxes"
+    },
+    {
+     "text": "Trotz dieser dunklen Strukturen griff der Staat später hart ein und sorgte für juristische Verurteilungen.",
+     "en": "Despite these dark structures, the state later intervened harshly and ensured legal convictions.",
+     "look": "the exterior facade of an old courthouse with large windows"
+    },
+    {
+     "text": "Mehrere Beteiligte wurden im Jahr neunzehnhundertzweiundfünfzig wegen banden- und gewerbsmäßigen Schmuggels vor Gericht gestellt.",
+     "en": "Several participants were put on trial in the year 1952 for gang and commercial smuggling.",
+     "look": "several men in dark coats sitting on wooden benches in a courtroom",
+     "tag": "1952 VOR GERIC"
+    },
+    {
+     "text": "Das zuständige Gericht verhängte daraufhin empfindliche Gefängnisstrafen sowie sehr hohe Geldstrafen gegen die überführten Täter.",
+     "en": "The responsible court then imposed sensitive prison sentences as well as very high fines against the convicted perpetrators.",
+     "look": "a judge sitting behind a high wooden desk looking down at papers"
+    },
+    {
+     "text": "Personen aus dem dortigen Displaced-Persons-Lager Bergen-Belsen waren jedoch zu keinem Zeitpunkt unter den verurteilten Straftätern.",
+     "en": "However, persons from the local Displaced Persons camp Bergen-Belsen were at no time among the convicted criminals.",
+     "look": "barracks behind barbed wire fences under a grey sky"
+    },
+    {
+     "text": "Der gesamte damalige Schmuggel stand in engem Zusammenhang mit den extrem schwierigen Lebensbedingungen der Menschen.",
+     "en": "The entire smuggling at that time was closely connected with the extremely difficult living conditions of the people.",
+     "look": "poorly dressed people walking through a muddy street carrying small bags"
+    },
+    {
+     "text": "Menschen suchten nach Wegen, um in dieser schweren Notlage zu überleben und ihre Familien zu ernähren.",
+     "en": "People looked for ways to survive in this severe emergency and to feed their families.",
+     "look": "a woman looking sadly into an empty metal pot on a small stove"
+    },
+    {
+     "text": "Der illegale Handel blieb deshalb für viele Beteiligte trotz aller großen Risiken eine lebenswichtige Notlösung.",
+     "en": "Illegal trade therefore remained a vital emergency solution for many participants despite all major risks.",
+     "look": "a person quickly hiding a small package under a dark jacket"
+    }
+   ]
+  },
+  {
+   "title": "Versorgungskrise im Mai 1947",
+   "lines": [
+    {
+     "text": "Im Mai neunzehnhundertsiebenundvierzig bricht in Deutschland eine dramatische und schwere Versorgungskrise über die erschöpfte Bevölkerung herein.",
+     "en": "In May 1947, a dramatic and severe supply crisis breaks over the exhausted population in Germany.",
+     "look": "people standing in a long line outside a shuttered food shop"
+    },
+    {
+     "text": "In der amerikanischen Besatzungszone reichen die vorhandenen Lebensmittel für die Menschen nur noch für kurze Zeit.",
+     "en": "In the American occupation zone, the available food for the people lasts only for a short time.",
+     "look": "an empty wooden storage shelf in a pantry"
+    },
+    {
+     "text": "Genau im Mai neunzehnhundertsiebenundvierzig sind in diesem Gebiet Lebensmittel für schätzungsweise dreieinhalb Wochen vorhanden.",
+     "en": "Exactly in May 1947, food for an estimated three and a half weeks is available in this area.",
+     "look": "a close-up of a small handful of flour and dry beans on a scale",
+     "tag": "3EINHALB WOCHE"
+    },
+    {
+     "text": "Die amtlichen Stellen und die Verwaltung stehen vor riesigen Problemen bei der Verteilung der knappen Güter.",
+     "en": "The official authorities and the administration face huge problems in distributing the scarce goods.",
+     "look": "clerks sitting at a desk with large stacks of paperwork in an office"
+    },
+    {
+     "text": "Diese extreme Knappheit und die katastrophale Situation im Mai neunzehnhundertsiebenundvierzig werden offiziell auf die Zigarettenwährung zurückgeführt.",
+     "en": "This extreme scarcity and the catastrophic situation in May 1947 are officially attributed to the cigarette currency.",
+     "look": "several packs of cigarettes stacked on a wooden table"
+    },
+    {
+     "text": "Normales Geld hat in dieser schweren Zeit seinen Wert im täglichen Handel längst vollständig verloren.",
+     "en": "Normal money has long completely lost its value in daily trade during this difficult time.",
+     "look": "dirty banknotes lying scattered on the floor"
+    },
+    {
+     "text": "Stattdessen übernehmen Zigaretten im Alltag komplett die Funktion von echtem Geld und wertvollen Zahlungsmitteln.",
+     "en": "Instead, cigarettes completely take over the function of real money and valuable means of payment in everyday life.",
+     "look": "a person handing over a single cigarette across a counter"
+    },
+    {
+     "text": "Der amerikanische Militärgouverneur meldet sich zu diesen besorgniserregenden Zuständen und den Mängeln zu Wort.",
+     "en": "The American military governor speaks out about these worrying conditions and the shortages.",
+     "look": "an American military officer standing by a large desk talking"
+    },
+    {
+     "text": "Der offizielle Markt funktioniert schon lange nicht mehr und die Menschen weichen auf den illegalen Schwarzmarkt aus.",
+     "en": "The official market has not functioned for a long time, and people resort to the illegal black market.",
+     "look": "people whispering and trading small items in a dark alleyway"
+    },
+    {
+     "text": "Dort bestimmen Schieber und Händler das Geschehen, während die Vorräte in den Regalen immer weiter schrumpfen.",
+     "en": "There, pushers and traders dictate what happens while supplies on the shelves shrink further and further.",
+     "look": "a man holding open his coat to show hidden goods to a customer"
+    },
+    {
+     "text": "Die Bevölkerung leidet schwer unter den Folgen der anhaltenden und drückenden Mangelwirtschaft im ganzen Land.",
+     "en": "The population suffers severely from the consequences of the ongoing and oppressive shortage economy throughout the country.",
+     "look": "elderly people walking slowly along a destroyed street with empty bags"
+    },
+    {
+     "text": "Ohne die Tabakwaren läuft im täglichen Austausch gar nichts mehr, obwohl der Handel streng verboten ist.",
+     "en": "Without tobacco products, nothing works at all in daily exchange, even though trade is strictly forbidden.",
+     "look": "two men exchanging a pack of cigarettes for a loaf of bread"
+    }
+   ]
+  },
+  {
+   "title": "Ursprung der Währung",
+   "lines": [
+    {
+     "text": "Schon während des Zweiten Weltkriegs war neunzehnhunderteinundvierzig in Deutschland in den besetzten Gebieten und in England die Zigarettenwährung entstanden.",
+     "en": "Already during the Second World War, the cigarette currency had emerged in Germany in the occupied territories and in England in 1941.",
+     "look": "old black and white footage showing people on a street"
+    },
+    {
+     "text": "Sie befriedigte das unabweisbare Bedürfnis der Besatzungstruppen nach einem universell verwendbaren und einheitlichen Wertübertragungsmittel für den Handelsverkehr mit der Bevölkerung.",
+     "en": "It satisfied the undeniable need of the occupying forces for a universally usable and uniform means of transferring value for trade with the population.",
+     "look": "soldiers and civilians talking outdoors near a building"
+    },
+    {
+     "text": "Der Wert einer Zigarette stieg von null Komma null vier Reichsmark im August neunzehnhundertneununddreißig kontinuierlich an.",
+     "en": "The value of a cigarette rose continuously from 0.04 Reichsmark in August 1939.",
+     "look": "close up of old paper money and coins on a wooden table"
+    },
+    {
+     "text": "Bis zum Monat April neunzehnhundertfünfundvierzig kletterte dieser Preis spürbar bis auf sechs bis acht Reichsmark nach oben.",
+     "en": "Until the month of April 1945, this price climbed noticeably up to six to eight Reichsmark.",
+     "look": "a person holding a pack of cigarettes in their hands"
+    },
+    {
+     "text": "Diese deutliche Preiserhöhung lag keineswegs an einer gesteigerten Verbrauchsintensität von Zigaretten bei den Rauchern.",
+     "en": "This clear price increase was by no means due to an increased consumption intensity of cigarettes among smokers.",
+     "look": "empty cigarette boxes lying on a dusty surface"
+    },
+    {
+     "text": "Vielmehr zeigte sich hier ganz klar ihre neue Funktion als praktischer und stabiler Ersatz für das Geld.",
+     "en": "Rather, their new function as a practical and stable substitute for money was very clearly evident here.",
+     "look": "hands exchanging a small package across a counter"
+    },
+    {
+     "text": "Die regulären Preise in den Vereinigten Staaten blieben in diesem gesamten Zeitraum erstaunlicherweise völlig stabil.",
+     "en": "The regular prices in the United States remained surprisingly completely stable throughout this entire period.",
+     "look": "archive photo showing a quiet street corner in a foreign city"
+    },
+    {
+     "text": "Das galt jedoch nicht für die Gebiete, in denen die Währung ihren Zweck als universelles Tauschmittel erfüllte.",
+     "en": "However, this did not apply to the areas where the currency fulfilled its purpose as a universal exchange medium.",
+     "look": "people standing in a queue outside a small shop"
+    },
+    {
+     "text": "Die Menschen im Alltag mussten auf diesen umstrittenen Schleichhandel ausweichen, weil die offizielle Währung versagte.",
+     "en": "People in everyday life had to resort to this controversial illicit trade because the official currency failed.",
+     "look": "a person looking into an empty purse in their hands",
+     "tag": "6 BIS 8 RM"
+    }
+   ]
+  },
+  {
+   "title": "Wirtschaftliche Folgen",
+   "lines": [
+    {
+     "text": "Der Handel auf dem illegalen Markt konnte in der Regel nicht zur allgemeinen Wohlstandsbildung beitragen.",
+     "en": "Trade on the illegal market generally could not contribute to general wealth creation.",
+     "look": "people walking through ruined streets past empty shop windows"
+    },
+    {
+     "text": "Jeder Marktteilnehmer musste stets damit rechnen, dass ihm der Staat die Vorteile des Geschäfts nimmt.",
+     "en": "Every market participant always had to reckon with the state taking away the advantages of the business.",
+     "look": "police officers and officials checking goods in a dark room"
+    },
+    {
+     "text": "Erworbene Waren konnten zu jeder Zeit von den Behörden eingezogen werden.",
+     "en": "Acquired goods could be confiscated by the authorities at any time.",
+     "look": "officials loading crates of seized goods onto a truck"
+    },
+    {
+     "text": "Trotz dieser großen Risiken blieben die verbotenen Geschäfte für viele Menschen ein fester Bestandteil des Alltags.",
+     "en": "Despite these great risks, the forbidden business remained an integral part of everyday life for many people.",
+     "look": "a woman whispering to a merchant behind a closed door"
+    },
+    {
+     "text": "Die staatlichen Verbote und die ständige Knappheit prägten das Leben der Bevölkerung in der Nachkriegszeit massiv.",
+     "en": "State bans and constant scarcity massively shaped the lives of the population in the post-war period.",
+     "look": "people standing in a long line on a street in front of a closed store"
+    },
+    {
+     "text": "Regulierung und Preiskontrollen setzten die freie Preisbildung auf den offiziellen Märkten vollständig außer Kraft.",
+     "en": "Regulation and price controls completely suspended free price formation on official markets.",
+     "look": "an empty store counter with a sign and no goods available"
+    },
+    {
+     "text": "Wer auf dem Schwarzmarkt handelte, umging gezielt die gesetzlichen Pflichten und entzog sich den Kontrollen.",
+     "en": "Those who traded on the black market deliberately circumvented legal obligations and evaded controls.",
+     "look": "a man quickly hiding items in a bag under the counter"
+    },
+    {
+     "text": "Zigaretten und andere Mangelwaren wechselten unter der Hand den Besitzer, während die offizielle Währung versagte.",
+     "en": "Cigarettes and other scarce goods changed hands under the counter while the official currency failed.",
+     "look": "a hand passing a small pack of cigarettes across a wooden table"
+    },
+    {
+     "text": "Der Schleichhandel bot zwar kurzfristig Hilfe bei der Versorgung, brachte aber keine dauerhafte wirtschaftliche Sicherheit.",
+     "en": "While the illicit trade offered short-term help with supplies, it brought no lasting economic security.",
+     "look": "a worried man looking at empty shelves in a small back room"
+    },
+    {
+     "text": "Das Risiko des plötzlichen Verlusts von erworbenen Gütern begleitete jeden einzelnen Handelsschritt auf der Straße.",
+     "en": "The risk of sudden loss of acquired goods accompanied every single trading step on the street.",
+     "look": "people quickly packing their goods into baskets and looking around nervously"
+    },
+    {
+     "text": "So blieb die Schattenwirtschaft eine Notlösung unter strengen staatlichen Restriktionen.",
+     "en": "Thus, the shadow economy remained an emergency solution under strict state restrictions.",
+     "look": "a view of dark alleys and quiet houses in a war-damaged city at dusk"
+    }
+   ]
+  },
+  {
+   "title": "Das Ende der Zigarettenwährung",
+   "lines": [
+    {
+     "text": "Mit der Währungsreform am zwanzigsten Juni neunzehnhundertachtundvierzig normalisierten sich die Verhältnisse in den Westzonen wieder deutlich.",
+     "en": "With the currency reform on 20 June 1948, conditions in the western zones normalized significantly again.",
+     "look": "a calendar page showing the twentieth of June",
+     "tag": "20. JUNI 1948"
+    },
+    {
+     "text": "Kurz darauf folgte am dreiundzwanzigsten Juni neunzehnhundertachtundvierzig auch die Sowjetische Besatzungszone mit einer eigenen Währungsreform.",
+     "en": "Shortly afterwards, on 23 June 1948, the Soviet occupation zone also followed with its own currency reform.",
+     "look": "a close-up of a new banknote being printed in a factory"
+    },
+    {
+     "text": "Die neu eingeführte Deutsche Mark ersetzte von diesem Moment an als gesetzliches Zahlungsmittel die bisherige Zigarettenwährung.",
+     "en": "From this moment on, the newly introduced Deutsche Mark replaced the previous cigarette currency as legal tender.",
+     "look": "people handing over new bank notes across a counter in a shop"
+    },
+    {
+     "text": "Damit endete die Zeit, in der Zigaretten als Tauschmittel und Ersatzgeld im täglichen Leben dienen mussten.",
+     "en": "This ended the era in which cigarettes had to serve as a medium of exchange and replacement money in daily life.",
+     "look": "an open pack of cigarettes lying empty on a wooden table"
+    },
+    {
+     "text": "Schon nach dem Ersten Weltkrieg hatte es bei Mangelversorgung den Schleichhandel mit Grundnahrungsmitteln gegeben.",
+     "en": "Already after the First World War, there had been illicit trade in basic foodstuffs during shortages.",
+     "look": "historic black and white photographs of people standing in a line outdoors"
+    },
+    {
+     "text": "Auch im Nachkriegsdeutschland blieben Güter des täglichen Bedarfs zunächst nur gegen Lebensmittelmarken in geringen Mengen legal erhältlich.",
+     "en": "Also in post-war Germany, daily necessities initially remained legally available only in small quantities against food stamps.",
+     "look": "a person holding small printed ration coupons in their hand"
+    },
+    {
+     "text": "Wer mehr brauchte, wich auf den illegalen Schwarzmarkt aus und zahlte dort überhöhte Preise.",
+     "en": "Whoever needed more turned to the illegal black market and paid excessive prices there.",
+     "look": "two people exchanging goods secretly behind a curtain in a room"
+    },
+    {
+     "text": "Alkoholische Getränke, Schmuggel oder Waffen bildeten dabei wesentliche Handelsobjekte der Schattenwirtschaft.",
+     "en": "Alcoholic beverages, smuggling, or weapons formed essential trade objects of the shadow economy in the process.",
+     "look": "wooden crates and bottles stacked closely together in a dark cellar"
+    },
+    {
+     "text": "Die Händler agierten als Schieber und versuchten stets, sämtliche Verkehrssteuern oder Transaktionssteuern zu hinterziehen.",
+     "en": "The traders acted as pushers and always tried to evade all transport taxes or transaction taxes.",
+     "look": "a man quickly hiding a box under a counter when footsteps approach"
+    },
+    {
+     "text": "Konflikte auf diesem Markt wurden niemals über ordentliche Gerichte gelöst, sondern allein durch Ansehen, Ehre oder Vertrauen.",
+     "en": "Conflicts in this market were never resolved through regular courts, but solely through reputation, honor, or trust.",
+     "look": "two men standing face to face in a narrow alley having a serious discussion"
+    }
+   ]
+  }
+ ]
+}
