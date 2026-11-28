@@ -1,0 +1,758 @@
+{
+ "slug": "hungerwinter",
+ "title": "Hungerwinter 1946/47: Wie Deutschland in der Eiseskälte überlebte",
+ "year_label": "1946",
+ "place": "Deutschland",
+ "hook_question": "Wie überlebte man den kältesten Winter des Jahrhunderts, wenn die Lebensmittelversorgung zusammenbricht?",
+ "intro": "Der Hungerwinter 1946/47 traf ein bereits durch den Krieg geschwächtes Deutschland hart. Die Dokumentation zeigt, wie die Menschen trotz Eiseskälte, Kohlenmangel und Hungersnot versuchten zu überleben.",
+ "hashtags": [
+  "#Hungerwinter",
+  "#Nachkriegszeit",
+  "#Geschichte",
+  "#1946"
+ ],
+ "tags": [
+  "Hungerwinter 1946",
+  "Deutschland 1946",
+  "Nachkriegszeit",
+  "Lebensmittelkarten",
+  "Kältewelle 1947",
+  "Fringsen",
+  "Schwarzmarkt",
+  "Geschichte"
+ ],
+ "cover": {
+  "hero": "A frozen river with thick ice floes in winter",
+  "hooks": [
+   "DER KÄLTESTE WINTER",
+   "HUNDERTAUSEND TOTE",
+   "KEINE HEIZUNG"
+  ],
+  "tag": "1550 KCAL",
+  "stamp": "FROst?"
+ },
+ "sources": [
+  {
+   "what": "Hungerwinter 1946/47",
+   "where": "de.wikipedia.org/wiki/Hungerwinter_1946/47",
+   "revision": 272203173
+  },
+  {
+   "what": "Nachkriegszeit",
+   "where": "de.wikipedia.org/wiki/Nachkriegszeit",
+   "revision": 271177115
+  },
+  {
+   "what": "Lebensmittelkarte",
+   "where": "de.wikipedia.org/wiki/Lebensmittelkarte",
+   "revision": 269271193
+  }
+ ],
+ "chapters": [
+  {
+   "title": "Der strengste Winter",
+   "lines": [
+    {
+     "text": "Anfang Januar neunzehnhundertsiebenundvierzig brach eine extreme Kältewelle über Westeuropa herein und traf auf völlig erschöpfte Menschen.",
+     "en": "In early January 1947, an extreme cold wave hit Western Europe and encountered completely exhausted people.",
+     "look": "people walking through heavy snow in a ruined city",
+     "tag": "JANUAR 1947"
+    },
+    {
+     "text": "Der Hungerwinter zwischen November neunzehnhundertsechsundvierzig und März neunzehnhundertsiebenundvierzig wurde zu einem der kältesten Winter in Deutschland seit Jahrzehnten.",
+     "en": "The hunger winter between November 1946 and March 1947 became one of the coldest winters in Germany for decades.",
+     "look": "snow covered streets and damaged buildings in winter"
+    },
+    {
+     "text": "Statistisch gesehen war es der viertkälteste Winter im Zeitraum von achtzehnhunderteinundachtzig bis zweitausendzwanzig und im Nordseeraum sogar der strengste des zwanzigsten Jahrhunderts.",
+     "en": "Statistically, it was the fourth coldest winter in the period from 1881 to 2020 and in the North Sea region even the harshest of the 20th century.",
+     "look": "frozen water surface of a large river with ice floes"
+    },
+    {
+     "text": "Millionen Wohnungen und Häuser waren durch Luftangriffe beschädigt oder zerstört worden, viele Produktionsstätten noch nicht wiederhergestellt.",
+     "en": "Millions of apartments and houses had been damaged or destroyed by air raids, and many production facilities had not yet been restored.",
+     "look": "ruined facades of residential buildings covered in snow"
+    },
+    {
+     "text": "Heizstoffe und andere Kraftstoffe waren im gesamten Land äußerst knapp.",
+     "en": "Heating fuels and other fuels were extremely scarce throughout the country.",
+     "look": "an empty metal bucket standing next to a cold stove"
+    },
+    {
+     "text": "Die Lebensmittelversorgung brach vielerorts zusammen, vor allem in den städtischen Ballungszentren der Nachkriegszeit.",
+     "en": "The food supply collapsed in many places, especially in the urban centers of the post-war period.",
+     "look": "people standing in a long queue outside a closed shop"
+    },
+    {
+     "text": "Viele Waren wurden mit Bezugsscheinen wie Lebensmittelmarken bewirtschaftet, und viele Preise waren festgesetzt.",
+     "en": "Many goods were rationed with vouchers such as food stamps, and many prices were fixed.",
+     "look": "close-up of printed paper ration stamps on a wooden table"
+    },
+    {
+     "text": "Die Reichsmark verlor dadurch an Bedeutung, und die Menschen machten die Erfahrung, dass Geld kaum noch Wert besaß.",
+     "en": "The Reichsmark thus lost importance, and people experienced that money hardly had any value left.",
+     "look": "old paper banknotes lying on a table"
+    },
+    {
+     "text": "Wer Sachwerte besaß, hatte kein Interesse daran, sie gegen Reichsmark zu verkaufen, weshalb Tauschhandel weit verbreitet war.",
+     "en": "Anyone who owned material assets had no interest in selling them for Reichsmark, which is why barter trade was widespread.",
+     "look": "two people exchanging a sack of potatoes for a blanket"
+    },
+    {
+     "text": "Flüsse in Westeuropa froren zu, weil Niederschläge in diesem Winter als Schnee statt als Regen gefallen waren.",
+     "en": "Rivers in Western Europe froze over because precipitation fell as snow instead of rain that winter.",
+     "look": "snow falling over a wide, frozen river landscape"
+    },
+    {
+     "text": "Der Rhein hatte auf ganzer Länge Niedrigwasser, und in Koblenz wurde im Januar neunzehnhundertsiebenundvierzig ein Wasserstand von dreiundvierzig Zentimetern gemessen.",
+     "en": "The Rhine had low water levels along its entire length, and a water level of 43 centimeters was measured in Koblenz in January 1947.",
+     "look": "a stone river gauge showing low water levels in winter"
+    }
+   ]
+  },
+  {
+   "title": "Zusammenbruch der Versorgung",
+   "lines": [
+    {
+     "text": "Die Not auf den Straßen hatte schon lange vor dem Frost begonnen.",
+     "en": "The hardship on the streets had begun long before the frost.",
+     "look": "people walking slowly along a damaged city street"
+    },
+    {
+     "text": "Schon Anfang neunzehnhundertsechsundvierzig hatte die schwere Lebensmittelkrise in den Städten ihren Lauf genommen.",
+     "en": "Already at the beginning of 1946, the severe food crisis in the cities had taken its course.",
+     "look": "empty market stalls in a destroyed urban shopping district"
+    },
+    {
+     "text": "Jahrelange kriegerische Ereignisse hatten tiefe Spuren hinterlassen und die Substanz des täglichen Lebens stark erschöpft.",
+     "en": "Years of wartime events had left deep traces and severely exhausted the substance of daily life.",
+     "look": "ruined apartment buildings with broken windows and rubble on the sidewalk"
+    },
+    {
+     "text": "Zusätzlich zehrte der alltägliche Mangel der unmittelbaren Nachkriegsjahre an den letzten körperlichen Reserven der Menschen.",
+     "en": "In addition, the everyday scarcity of the immediate post-war years drained the people's last physical reserves.",
+     "look": "a close-up of a pale and exhausted woman sitting on a wooden chair"
+    },
+    {
+     "text": "Durch die Folgen des Krieges und diese Entbehrungen waren unzählige Frauen und Männer stark geschwächt.",
+     "en": "Due to the consequences of the war and these deprivations, countless women and men were severely weakened.",
+     "look": "emaciated hands holding an empty metal bowl indoors"
+    },
+    {
+     "text": "Niemand besał noch die Kraft, den anhaltenden Strapazen mühelos zu trotzen.",
+     "en": "No one possessed the strength anymore to easily defy the ongoing hardships.",
+     "look": "an elderly man wrapped in a thick blanket shivering near a cold window"
+    },
+    {
+     "text": "Die verheerenden Luftangriffe auf das Deutsche Reich hatten Millionen Wohnungen und Häuser beschädigt oder dem Erdboden gleichgemacht.",
+     "en": "The devastating air raids on the German Reich had damaged or leveled millions of apartments and houses.",
+     "look": "piles of bricks and collapsed walls where houses once stood"
+    },
+    {
+     "text": "Überall fehlten dringend benötigte Heizstoffe, während viele Produktionsstätten noch immer zerstört oder betriebsunfähig waren.",
+     "en": "Urgent heating fuels were missing everywhere, while many production facilities were still destroyed or inoperable.",
+     "look": "dark and cold industrial halls with broken machinery covered in dust"
+    },
+    {
+     "text": "Viele wichtige Güter wurden streng rationiert und konnten nur mit entsprechenden Bezugsscheinen erworben werden.",
+     "en": "Many important goods were strictly rationed and could only be acquired with corresponding vouchers.",
+     "look": "paper food stamps lying on a wooden table next to a pair of hands"
+    },
+    {
+     "text": "Feste Preise bestimmten den Handel, doch das Geld verlor rasch jede wirkliche Bedeutung im Alltag.",
+     "en": "Fixed prices determined trade, but money quickly lost all real significance in everyday life.",
+     "look": "old banknotes scattered on a dusty floor inside a room"
+    }
+   ]
+  },
+  {
+   "title": "Zerstörte Städte und Wohnungen",
+   "lines": [
+    {
+     "text": "Die großen Städte und Wohnungen in Deutschland boten im Winter neunzehnhundertsechsundvierzig ein Bild der Zerstörung.",
+     "en": "The large cities and homes in Germany presented a picture of destruction in the winter of 1946.",
+     "look": "ruined apartment buildings with collapsed walls and empty window openings"
+    },
+    {
+     "text": "Luftangriffe hatten während des Krieges Millionen Wohnungen und Häuser im ganzen Land schwer beschädigt oder völlig zerstört.",
+     "en": "Air raids during the war had severely damaged or completely destroyed millions of apartments and houses across the country.",
+     "look": "piles of rubble where residential buildings once stood"
+    },
+    {
+     "text": "Zahllose Menschen mussten in den Trümmern und Ruinen ihrer ehemaligen Heime oder in Notquartieren hausen.",
+     "en": "Countless people had to live in the rubble and ruins of their former homes or in emergency quarters.",
+     "look": "people walking past ruined facades carrying simple bundles"
+    },
+    {
+     "text": "Zusätzlich fehlten elementare Dinge wie Heizstoffe und andere Kraftstoffe für das tägliche Überleben bei der Eiseskälte.",
+     "en": "In addition, elementary things like heating materials and other fuels for daily survival in the freezing cold were missing.",
+     "look": "empty coal cellars and people searching for pieces of wood in the snow"
+    },
+    {
+     "text": "Die Versorgung der Bevölkerung mit lebenswichtigen Gütern brach in den städtischen Ballungszentren vollständig zusammen.",
+     "en": "The supply of vital goods to the population completely broke down in the urban agglomerations.",
+     "look": "empty market stalls and people waiting in front of closed shops"
+    },
+    {
+     "text": "Menschen starben zu Hunderttausenden in Deutschland, weil sie durch die Folgen des Krieges und den Mangel extrem geschwächt waren.",
+     "en": "People died by the hundreds of thousands in Germany because they were extremely weakened by the consequences of the war and the shortage.",
+     "look": "simple wooden coffins stacked on a cart in a cemetery"
+    },
+    {
+     "text": "Gleichzeitig wüteten in weiten Teilen Europas heftige Schneefälle und meterhohe Verwehungen in den Straßen.",
+     "en": "At the same time, heavy snowfalls and drifts meters high raged in the streets across large parts of Europe.",
+     "look": "snow-covered streets with houses buried under deep snowdrifts"
+    },
+    {
+     "text": "Zahlreiche Menschen verloren während dieser extremen Winterwochen in den Schneemassen ihr Leben.",
+     "en": "Numerous people lost their lives in the masses of snow during these extreme winter weeks.",
+     "look": "people shoveling snow from the entrance of a damaged house"
+    },
+    {
+     "text": "Andere starben direkt an den grausamen Folgen der extremen Wetterbedingungen dieses harten Winters.",
+     "en": "Others died directly from the cruel consequences of the extreme weather conditions of this hard winter.",
+     "look": "frost-covered windows of a dilapidated apartment with no heat inside"
+    }
+   ]
+  },
+  {
+   "title": "Mangel und Reichsmark",
+   "lines": [
+    {
+     "text": "Viele Bereiche des täglichen Bedarfs wurden mit amtlichen Bezugsscheinen und Lebensmittelmarken streng bewirtschaftet.",
+     "en": "Many areas of daily need were strictly managed with official vouchers and food stamps.",
+     "look": "close-up of ration coupons and food stamps lying on a wooden table"
+    },
+    {
+     "text": "Staatlich festgesetzte Preise bestimmten den Handel in den Städten während der harten Nachkriegszeit.",
+     "en": "State-fixed prices determined trade in the cities during the hard post-war period.",
+     "look": "a small grocery store counter with empty shelves and price tags"
+    },
+    {
+     "text": "Diese staatlichen Preisfestsetzungen minderten die praktische Bedeutung der Reichsmark im Alltag ganz massiv.",
+     "en": "These state price fixings massively reduced the practical importance of the Reichsmark in everyday life.",
+     "look": "someone holding a handful of paper money and looking at it hopelessly"
+    },
+    {
+     "text": "Zusätzlich war die Reichsmark im Zahlungsverkehr nicht konvertibel und konnte außerhalb des Landes nicht eingesetzt werden.",
+     "en": "In addition, the Reichsmark was not convertible in payment transactions and could not be used outside the country.",
+     "look": "a border sign with a deserted road and barbed wire in the distance"
+    },
+    {
+     "text": "Bewohner von Grenzgebieten waren dadurch abgeschnitten und konnten nicht im nahen Ausland einkaufen gehen.",
+     "en": "Residents of border regions were cut off as a result and could not shop in the nearby foreign country.",
+     "look": "people standing at a closed country border looking across"
+    },
+    {
+     "text": "Wer im Land noch über wertvolle Sachwerte verfügte, zeigte kein Interesse an einer Bezahlung mit Reichsmark.",
+     "en": "Anyone in the country who still had valuable material assets showed no interest in payment with Reichsmark.",
+     "look": "a person holding up a silver pocket watch and shaking their head"
+    },
+    {
+     "text": "Niemand wollte seine Güter gegen das wertlose Papiergeld abgeben, weshalb andere Wege gesucht werden mussten.",
+     "en": "No one wanted to give away their goods for the worthless paper money, which is why other ways had to be found.",
+     "look": "two people shaking hands over a counter during a private exchange"
+    },
+    {
+     "text": "Der private Tauschhandel breitete sich im ganzen Land rasch aus, um dringend benötigte Dinge zu beschaffen.",
+     "en": "Private barter trade spread rapidly across the country to acquire urgently needed things.",
+     "look": "people exchanging bundles of clothing and potatoes on a street"
+    },
+    {
+     "text": "Gegen Ende des Jahres neunzehnhundertsechsundvierzig suchten die Menschen nach neuen Wegen zur eigenen Versorgung.",
+     "en": "Towards the end of the year 1946, people looked for new ways to provide for themselves.",
+     "look": "people walking through a ruined city street with bags in their hands"
+    },
+    {
+     "text": "Am Silvesterabend neunzehnhundertsechsundvierzig hielt der Kölner Erzbischof Joseph Kardinal Frings eine sehr beachtete Predigt.",
+     "en": "On New Year's Eve 1946, the Archbishop of Cologne, Joseph Cardinal Frings, gave a widely noticed sermon.",
+     "look": "the exterior of a damaged cathedral in winter with snow on the ground"
+    },
+    {
+     "text": "Darin rechtfertigte er ausdrücklich den Mundraub für den dringend notwendigen Eigenbedarf der hungernden Bevölkerung.",
+     "en": "In it, he explicitly justified petty theft for the urgently needed personal use of the starving population.",
+     "look": "people listening closely inside a cold, unheated church room"
+    },
+    {
+     "text": "Das illegale Organisieren von Nahrung und Kohle wurde von den Menschen daraufhin bald als fringsen bezeichnet.",
+     "en": "The illegal organization of food and coal was soon called fringsen by the people.",
+     "look": "a person carrying a small piece of coal wrapped in paper through the snow",
+     "tag": "FRINGSEN"
+    }
+   ]
+  },
+  {
+   "title": "Tauschhandel und Werte",
+   "lines": [
+    {
+     "text": "Wer damals Sachwerte besaß, dachte gar nicht daran, sie gegen die wertlose Reichsmark zu verkaufen.",
+     "en": "Anyone who owned material assets back then did not even think about selling them for the worthless Reichsmark.",
+     "look": "a person holding old paper money in a room"
+    },
+    {
+     "text": "Deshalb war der Tauschhandel im ganzen Land weit verbreitet und prägte den Alltag der Menschen.",
+     "en": "Therefore, barter trade was widespread throughout the country and shaped the daily life of the people.",
+     "look": "two people exchanging items on a street table"
+    },
+    {
+     "text": "Die ausgegebenen Lebensmittelkarten brachten den Hungernden oft wenig wirkliche Hilfe.",
+     "en": "The issued food stamps often brought the starving people little actual help.",
+     "look": "a person holding printed paper vouchers in a kitchen"
+    },
+    {
+     "text": "Eine solche Bescheinigung berechtigte nämlich nur dann zum Einkauf, wenn die Ware im Geschäft überhaupt vorrätig war.",
+     "en": "Such a certificate only entitled the holder to make a purchase if the goods were actually available in the shop.",
+     "look": "empty shelves inside a small grocery store"
+    },
+    {
+     "text": "Meistens waren die Regale jedoch leer und die ersehnten Lebensmittel überhaupt nicht zu bekommen.",
+     "en": "Most of the time, however, the shelves were empty and the longed-for food could not be obtained at all.",
+     "look": "a shopkeeper shaking their head behind a counter"
+    },
+    {
+     "text": "Der offizielle Handel funktionierte nicht mehr, während der illegale Tausch blühte.",
+     "en": "Official trade no longer functioned, while illegal exchange flourished.",
+     "look": "people trading small packages secretly in a doorway"
+    },
+    {
+     "text": "Stücke von Kleidung oder andere Gegenstände wurden gegen ein wenig Brot oder Kartoffeln eingetauscht.",
+     "en": "Pieces of clothing or other items were exchanged for a little bread or potatoes.",
+     "look": "a winter coat being laid on a table in exchange for food"
+    },
+    {
+     "text": "Niemand wollte mehr das Papiergeld annehmen, das jegliche Kaufkraft verloren hatte.",
+     "en": "No one wanted to accept the paper money anymore, which had lost all purchasing power.",
+     "look": "paper bank notes lying uselessly on a wooden table"
+    },
+    {
+     "text": "So versorgten sich die Familien auf eigene Faust mit dem Nötigsten zum Überleben.",
+     "en": "Thus, families provided themselves with the bare necessities for survival on their own authority.",
+     "look": "a family sitting together in a dimly lit room"
+    },
+    {
+     "text": "Die Not in den Städten blieb groß und verlangte den Menschen im harten Nachkriegsalltag alles ab.",
+     "en": "The hardship in the cities remained great and demanded everything from the people in the hard post-war everyday life.",
+     "look": "people walking through a cold snowy street"
+    },
+    {
+     "text": "Ohne diese privaten Tauschgeschäfte hätten viele Einwohner die extremen Monate kaum überstehen können.",
+     "en": "Without these private barter transactions, many residents could hardly have survived the extreme months.",
+     "look": "smoke rising from a chimney in a cold landscape"
+    }
+   ]
+  },
+  {
+   "title": "Das Phänomen Fringsen",
+   "lines": [
+    {
+     "text": "Karten und Bezugsscheine bedeuteten lediglich eine Berechtigung zum Kauf, aber sie boten keine Pflicht zum Angebot durch Händler.",
+     "en": "Cards and purchase vouchers merely meant authorization to buy, but offered no obligation to offer goods by merchants.",
+     "look": "a person holding food ration cards in front of empty store shelves"
+    },
+    {
+     "text": "Wer Lebensmittel oder Kohle brauchte, musste diese Waren selbst beschaffen, wenn die Regale der Geschäfte leer blieben.",
+     "en": "Whoever needed food or coal had to procure these goods themselves when the store shelves remained empty.",
+     "look": "people searching through empty wooden crates in a backyard"
+    },
+    {
+     "text": "In dieser bitteren Notzeit trat der Kölner Erzbischof Joseph Kardinal Frings an die Öffentlichkeit und hielt eine denkwürdige Predigt.",
+     "en": "In this bitter time of need, Cologne Archbishop Joseph Cardinal Frings stepped into the public and gave a memorable sermon.",
+     "look": "a large stone cathedral exterior viewed from the street"
+    },
+    {
+     "text": "Am Silvesterabend neunzehnhundertsechsundvierzig sprach der Geistliche über das dringende Überleben in den zerstörten Städten der Region.",
+     "en": "On New Year's Eve 1946, the clergyman spoke about the urgent survival in the destroyed cities of the region.",
+     "look": "people sitting closely together in a cold and dark room"
+    },
+    {
+     "text": "Er rechtfertigte damals den Mundraub ausdrücklich für den ganz persönlichen Eigenbedarf der hungernden und frierenden Menschen.",
+     "en": "At that time, he explicitly justified petty theft for the very personal private use of the starving and freezing people.",
+     "look": "a close-up of hands opening a small coal stove"
+    },
+    {
+     "text": "Die Bevölkerung sollte sich das Notwendige zum Leben einfach selbst organisieren, wenn keine legalen Wege mehr offen standen.",
+     "en": "The population should simply organize what was necessary for life themselves when no legal paths were left open.",
+     "look": "people walking along a snowy street pulling a small handcart"
+    },
+    {
+     "text": "Nahrungsmittel und Kohle wurden in diesen extremen Monaten zu den wichtigsten und gleichzeitig am schwersten erreichbaren Gütern.",
+     "en": "Food and coal became the most important and at the same time hardest to reach goods in these extreme months.",
+     "look": "piles of grey coal dust on a snow-covered sidewalk"
+    },
+    {
+     "text": "Das illegale Beschaffen von lebenswichtigen Dingen erhielt nach diesen bekannten Worten sofort einen ganz eigenen neuen Begriff.",
+     "en": "The illegal procurement of vital things immediately got its own new term after these well-known words.",
+     "look": "two people talking quietly together in a narrow alley"
+    },
+    {
+     "text": "Das Organisieren von Nahrung und Kohle wurde von den Menschen daraufhin im alltäglichen Sprachgebrauch als fringsen bezeichnet.",
+     "en": "The organizing of food and coal was subsequently called fringsen by the people in everyday language use.",
+     "look": "a man carrying a heavy sack on his shoulder through the snow"
+    },
+    {
+     "text": "Der Name des Kölner Kirchenmannes prägte sich tief in das Gedächtnis der Bevölkerung in dieser schweren Krise ein.",
+     "en": "The name of the Cologne clergyman was deeply imprinted in the memory of the population during this severe crisis.",
+     "look": "a weathered wooden street sign covered in light snow"
+    },
+    {
+     "text": "Dieser Begriff stand fortan als Symbol für den harten Kampf jedes einzelnen Menschen um das pure Überleben im Winter.",
+     "en": "This term henceforth stood as a symbol for the hard fight of every single person for pure survival in winter.",
+     "look": "people walking through a bleak and destroyed city landscape"
+    }
+   ]
+  },
+  {
+   "title": "Zugefrorene Flüsse",
+   "lines": [
+    {
+     "text": "Die eisigen Temperaturen im Winter neunzehnhundertsechsundvierzig bis neunzehnhundertsiebenundvierzig hatten noch eine weitere schwere Folge für das Land.",
+     "en": "The icy temperatures in the winter of 1946 to 1947 had another severe consequence for the country.",
+     "look": "frozen river landscape with thick ice floes under a grey sky"
+    },
+    {
+     "text": "Viele Flüsse in ganz Westeuropa froren in diesen Wochen komplett zu und legten den Schiffsverkehr lahm.",
+     "en": "Many rivers across Western Europe froze completely during these weeks and paralyzed shipping.",
+     "look": "ice-bound river banks with snow-covered ground and bare trees"
+    },
+    {
+     "text": "Die Gewässer führten in dieser Zeit überall sehr niedrige Wasserstände.",
+     "en": "The waters carried very low water levels everywhere during this time.",
+     "look": "shallow river bed with exposed dry mud and large ice chunks"
+    },
+    {
+     "text": "Der Grund dafür lag in den meteorologischen Bedingungen der vorherigen Wochen.",
+     "en": "The reason for this lay in the meteorological conditions of the previous weeks.",
+     "look": "snow falling heavily over a wide frozen river landscape"
+    },
+    {
+     "text": "Sämtliche Niederschläge waren in diesem harten Winter als Schnee gefallen statt wie sonst als Regen.",
+     "en": "All precipitation had fallen as snow in this hard winter instead of rain as usual.",
+     "look": "close-up of heavy snowflakes falling onto a frozen water surface"
+    },
+    {
+     "text": "Normalerweise bringen die Regenfälle dem Wasserlauf ausreichend Füllung und treiben die Strömung an.",
+     "en": "Normally, rainfall brings the watercourse sufficient filling and drives the current.",
+     "look": "archival style shot of a grey river flowing slowly past gray banks"
+    },
+    {
+     "text": "Dies blieb jedoch aus und verstärkte die Notlage auf den Wasserstraßen massiv.",
+     "en": "However, this failed to happen and massively intensified the emergency on the waterways.",
+     "look": "pan over a completely frozen river with thick layers of ice"
+    },
+    {
+     "text": "Besonders deutlich zeigte sich diese dramatische Entwicklung am Lauf des Rheins.",
+     "en": "This dramatic development was particularly evident along the course of the Rhine.",
+     "look": "wide shot of the Rhine river with ice floes near city banks"
+    },
+    {
+     "text": "Der Strom wies auf seiner gesamten Länge ein besorgniserregendes Niedrigwasser auf.",
+     "en": "The river showed a worrying low water level along its entire length.",
+     "look": "low water line visible on a stone bridge pier in a river"
+    },
+    {
+     "text": "An einer wichtigen Messstelle in Koblenz wurde im Januar neunzehnhundertsiebenundvierzig ein genauer Stand registriert.",
+     "en": "At an important measuring point in Koblenz, an exact level was registered in January 1947.",
+     "look": "historical water gauge scale mounted on a dark stone wall by the water",
+     "tag": "43 ZENTIMETER"
+    },
+    {
+     "text": "Die Messung ergab einen extremen Wasserstand von nur dreiundvierzig Zentimetern.",
+     "en": "The measurement showed an extreme water level of only 43 centimeters.",
+     "look": "close-up of the water surface showing the low level against a concrete quay"
+    }
+   ]
+  },
+  {
+   "title": "Eisgang und Brücken",
+   "lines": [
+    {
+     "text": "Im Frühjahr neunzehnhundertsiebenundvierzig stiegen die Temperaturen nach der extremen Kälte endlich wieder an.",
+     "en": "In the spring of 1947, temperatures finally rose again after the extreme cold.",
+     "look": "melting snow on a muddy street with water puddles"
+    },
+    {
+     "text": "Doch mit dem einsetzenden Tauwetter begann eine neue, gefährliche Phase auf den Flüssen des Landes.",
+     "en": "However, with the onset of the thaw, a new, dangerous phase began on the country's rivers.",
+     "look": "swollen river flowing rapidly through a landscape"
+    },
+    {
+     "text": "Überall auf den Wasserläufen kam es in diesen Wochen zu starkem Eisgang.",
+     "en": "Strong ice drifts occurred everywhere on the watercourses during these weeks.",
+     "look": "large chunks of ice floating down a wide river"
+    },
+    {
+     "text": "Besonders verheerend waren die Folgen dieser Naturkatastrophe im Bereich der Weser.",
+     "en": "The consequences of this natural disaster were particularly devastating in the area of the Weser.",
+     "look": "frozen banks of a river with broken ice sheets"
+    },
+    {
+     "text": "Dort trieben riesige Eisschollen und rissen bei der Bremer Eiskatastrophe gleich mehrere Brücken mit sich.",
+     "en": "Huge ice floes drifted there and tore down several bridges during the Bremen ice disaster.",
+     "look": "collapsed bridge structure leaning into a freezing river"
+    },
+    {
+     "text": "Die Zerstörungskraft dieser riesigen Eismassen traf die ohnehin stark geschriebene Infrastruktur hart.",
+     "en": "The destructive power of these huge ice masses hit the already severely damaged infrastructure hard.",
+     "look": "broken wooden beams and metal parts in icy water"
+    },
+    {
+     "text": "Schon kurz vor dem Ende des Krieges hatten Soldaten zahlreiche Übergänge im ganzen Land gesprengt.",
+     "en": "Shortly before the end of the war, soldiers had blown up numerous crossings across the country.",
+     "look": "ruins of a bombed stone bridge over a river"
+    },
+    {
+     "text": "Viele dieser wichtigen Verkehrswege waren danach nur sehr provisorisch wieder repariert worden.",
+     "en": "Many of these important transport routes were subsequently repaired only very provisionally.",
+     "look": "makeshift wooden planks on a damaged bridge structure"
+    },
+    {
+     "text": "Durch den massiven Eisgang hielten diese dünnen Notbauten dem Druck des Wassers nicht stand.",
+     "en": "Due to the massive ice drift, these flimsy emergency structures could not withstand the pressure of the water.",
+     "look": "workers standing on a riverbank looking at debris"
+    },
+    {
+     "text": "Die ohnehin mühsame Fortbewegung und der ohnehin schwere Transport von Gütern wurden dadurch weiter behindert.",
+     "en": "The already tedious movement and the difficult transport of goods were further hindered as a result.",
+     "look": "horse-drawn wagon stopped in front of a destroyed bridge"
+    },
+    {
+     "text": "Überall in den betroffenen Regionen zeigten sich die dramatischen Spuren des harten Winters.",
+     "en": "The dramatic traces of the hard winter were visible everywhere in the affected regions.",
+     "look": "people walking past damaged buildings and frozen puddles"
+    }
+   ]
+  },
+  {
+   "title": "Kalorien in den Westzonen",
+   "lines": [
+    {
+     "text": "Ende neunzehnhundertsechsundvierzig blickten die Menschen in den westlichen Zonen auf die staatlich festgelegten Nahrungszahlen.",
+     "en": "At the end of 1946, people in the western zones looked at the officially fixed food figures.",
+     "look": "people standing in front of a closed grocery store window",
+     "tag": "1550 KCAL"
+    },
+    {
+     "text": "Damals entsprach die vorgesehene Tagesration für erwachsene Normalverbraucher genau eintausendfünfhundertfünfzig Kilokalorien.",
+     "en": "At that time, the intended daily ration for normal adult consumers corresponded to exactly 1550 kilocalories.",
+     "look": "a close-up of a ration card with stamps and numbers"
+    },
+    {
+     "text": "Diese karge Energiemenge reichte im harten Alltag kaum aus, um den Körper bei eisigen Temperaturen zu ernähren.",
+     "en": "This meager amount of energy was hardly enough in the harsh everyday life to nourish the body at freezing temperatures.",
+     "look": "a thin person wrapped in a wool blanket sitting indoors"
+    },
+    {
+     "text": "In den darauffolgenden Jahren kam es dann zu schrittweisen Erhöhungen der zugeteilten Mengen.",
+     "en": "In the following years, there were then gradual increases in the allocated quantities.",
+     "look": "hands sorting through stacks of official paperwork on a wooden table"
+    },
+    {
+     "text": "Sowohl in neunzehnhundertachtundvierzig als auch in neunzehnhundertneunundvierzig hoben die Behörden die Rationen allmählich an.",
+     "en": "Both in 1948 and in 1949, the authorities gradually raised the rations.",
+     "look": "a public notice on a brick wall with official stamps"
+    },
+    {
+     "text": "Trotz dieser kleinen Verbesserungen blieben die vergangenen Monate eine extreme Belastungsprobe für die Bevölkerung.",
+     "en": "Despite these small improvements, the past months remained an extreme test of endurance for the population.",
+     "look": "a long queue of people waiting patiently in the snow"
+    },
+    {
+     "text": "Besonders die Jüngsten im Land litten schwer unter dem andauernden Mangel an lebenswichtigen Nährstoffen.",
+     "en": "Especially the youngest in the country suffered severely from the ongoing shortage of vital nutrients.",
+     "look": "children sitting at a wooden bench looking tired and thin"
+    },
+    {
+     "text": "Kleinkinder und Jugendliche wurden in dieser schweren Notlage jedoch zeitweilig vor der drohenden Unterernährung bewahrt.",
+     "en": "Small children and adolescents were, however, temporarily saved from threatening malnutrition in this severe emergency.",
+     "look": "large metal pots filled with warm soup in a communal hall"
+    },
+    {
+     "text": "Dazu trugen vor allem gezielte Hilfsmaßnahmen und organisierte Programme in den Städten und Gemeinden bei.",
+     "en": "Targeted relief measures and organized programs in cities and communities contributed primarily to this.",
+     "look": "children holding bowls and spoons waiting to be served food"
+    },
+    {
+     "text": "Zu diesen wichtigen Rettungsankern gehörte damals die breit angelegte Schulspeisung für die heranwachsende Generation.",
+     "en": "At that time, the broad school feeding program for the growing generation belonged to these important lifelines.",
+     "look": "schoolchildren eating soup together from simple ceramic bowls"
+    },
+    {
+     "text": "Darüber hinaus halfen internationale Hilfen wie die bekannte Schwedenspeisung den Menschen in den Notzeiten weiter.",
+     "en": "In addition, international aid such as the well-known Swedish feeding program helped the people further in times of need.",
+     "look": "relief workers unloading crates of food from a truck"
+    },
+    {
+     "text": "Auch die sogenannte Hoover-Speisung unterstützte die hungernde Bevölkerung und schützte viele Kinder vor dem Schlimmsten.",
+     "en": "Also the so-called Hoover feeding supported the starving population and protected many children from the worst.",
+     "look": "volunteers handing out food portions behind a wooden counter"
+    }
+   ]
+  },
+  {
+   "title": "Klassifizierte Rationen",
+   "lines": [
+    {
+     "text": "Ab dem Monat Mai neunzehnhundertfünfundvierzig gaben die alliierten Besatzungsmächte in ihren Zonen neue Lebensmittelkarten aus.",
+     "en": "From May 1945, the Allied occupying powers issued new ration cards in their zones.",
+     "look": "piles of printed paper ration cards on a wooden table"
+    },
+    {
+     "text": "Diese Nährmittelkarten wurden entsprechend der jeweiligen Schwere der Arbeit in bestimmte Gruppen eingestuft.",
+     "en": "These food cards were classified into specific groups according to the severity of the work.",
+     "look": "close-up of official stamps and markings on paper ration documents"
+    },
+    {
+     "text": "Die Behörden teilten die Bevölkerung dafür in insgesamt fünf verschiedene Verbrauchergruppen ein.",
+     "en": "For this purpose, the authorities divided the population into a total of five different consumer groups.",
+     "look": "people waiting in a queue with ration documents in their hands"
+    },
+    {
+     "text": "Dabei reichte die Einteilung auf den amtlichen Ausweisen von der Gruppe eins bis zu der Gruppe fünf.",
+     "en": "The classification on the official IDs ranged from group one to group five.",
+     "look": "fingers pointing at different printed categories on a ration card"
+    },
+    {
+     "text": "In der sowjetischen Besatzungszone galt ab dem zwölften Juni neunzehnhundertfünfundvierzig ein davon abweichendes System.",
+     "en": "In the Soviet occupation zone, a different system applied from 12 June 1945.",
+     "look": "a large official notice posted on a brick wall in a city"
+    },
+    {
+     "text": "Dort unterteilten die zuständigen Stellen die Karten in insgesamt sechs unterschiedliche Verbrauchergruppen.",
+     "en": "There, the responsible agencies subdivided the cards into a total of six different consumer groups.",
+     "look": "stacked documents and bureaucratic stamps on an office desk"
+    },
+    {
+     "text": "Dieses System umfasste in der östlichen Zone die Stufen von der Gruppe eins bis zur Gruppe sechs.",
+     "en": "This system in the eastern zone included the levels from group one to group six.",
+     "look": "a clerk writing entries into a registration book with a pen"
+    },
+    {
+     "text": "Mit diesen amtlichen Zuteilungen sollten die Menschen in den Städten durch die schweren Nachkriegsmonate kommen.",
+     "en": "With these official allocations, people in the cities were supposed to get through the hard post-war months.",
+     "look": "hungry citizens sitting at a sparse wooden table in a ruined room"
+    },
+    {
+     "text": "Die strengen Einteilungen bestimmten den täglichen Kampf um das Überleben in den zerstörten Ortschaften.",
+     "en": "The strict classifications determined the daily struggle for survival in the destroyed towns.",
+     "look": "people walking through rubble-filled streets carrying empty baskets"
+    },
+    {
+     "text": "Trotz dieser Karten blieben die Regale in den Geschäften oft leer und die Not groß.",
+     "en": "Despite these cards, the shelves in the shops often remained empty and the hardship was great.",
+     "look": "empty wooden shelves inside a barren grocery store"
+    }
+   ]
+  },
+  {
+   "title": "Opfer der Katastrophe",
+   "lines": [
+    {
+     "text": "Die Not in diesem strengsten Winter des zwanzigsten Jahrhunderts forderte unzählige Menschenleben in den betroffenen Regionen des Landes.",
+     "en": "The hardship in this harshest winter of the twentieth century claimed countless lives in the affected regions of the country.",
+     "look": "snow-covered desolate streets in a ruined city with freezing people"
+    },
+    {
+     "text": "Historiker schätzen, dass in Deutschland nach Schätzungen mehrere hunderttausend Menschen während dieser extremen Monate ihr Leben verloren haben.",
+     "en": "Historicians estimate that several hundred thousand people lost their lives in Germany during these extreme months.",
+     "look": "historical black and white photograph of a makeshift graveyard"
+    },
+    {
+     "text": "Zahlreiche Menschen starben in den betroffenen Regionen damals auch elendig in meterhohen Schneeverwehungen auf den Wegen.",
+     "en": "Numerous people in the affected regions also died miserably in meters-high snowdrifts on the paths back then.",
+     "look": "deep snowdrifts blocking rural roads with abandoned carts"
+    },
+    {
+     "text": "Etwa gleichzeitig verhungerten in den Jahren neunzehnhundertsechsundvierzig und neunzehnhundertsiebenundvierzig ein bis zwei Millionen Menschen in der Sowjetunion.",
+     "en": "At the same time, one to two million people starved to death in the Soviet Union in the years 1946 and 1947.",
+     "look": "group of poorly dressed hungry people waiting in a line outdoors"
+    },
+    {
+     "text": "Viele dieser Menschen starben dort auch unmittelbar an den Folgen der extremen Wetterbedingungen in jener Zeit.",
+     "en": "Many of these people also died there directly from the consequences of the extreme weather conditions at that time.",
+     "look": "frozen bleak landscape under a grey winter sky"
+    },
+    {
+     "text": "Durch die furchtbaren Folgen des Krieges und den anhaltenden Mangel waren die Menschen in diesen Jahren stark geschwächt.",
+     "en": "Due to the terrible consequences of the war and the ongoing shortage, people were greatly weakened in these years.",
+     "look": "thin and exhausted people sitting inside a cold unheated room"
+    },
+    {
+     "text": "Zahlreiche Betriebe hatten zu jener Zeit noch nicht wieder ihre normale Vorkriegskapazität in der Produktion erreicht.",
+     "en": "Numerous businesses had not yet reached their normal pre-war production capacity at that time.",
+     "look": "dark and empty factory halls with broken windows and machinery"
+    },
+    {
+     "text": "Die Reichsmark war damals nicht konvertibel und die Bewohner von Grenzgebieten konnten nicht im nahen Ausland einkaufen.",
+     "en": "The Reichsmark was not convertible at the time and residents of border areas could not shop in nearby foreign countries.",
+     "look": "closed wooden border barrier in a snowy landscape"
+    },
+    {
+     "text": "Deshalb war der private Tauschhandel in jenen bitteren Monaten unter der Bevölkerung weit verbreitet.",
+     "en": "Therefore, private barter trade was widespread among the population in those bitter months.",
+     "look": "two people exchanging items directly on a snowy street"
+    }
+   ]
+  },
+  {
+   "title": "Das Ende der Karten",
+   "lines": [
+    {
+     "text": "Der extremste Winter des zwanzigsten Jahrhunderts ging im Frühjahr neunzehnhundertsiebenundvierzig zu Ende.",
+     "en": "The most extreme winter of the 20th century came to an end in the spring of 1947.",
+     "look": "melting snow on a muddy village street with bare trees"
+    },
+    {
+     "text": "Die Spuren dieser schweren Wochen blieben im ganzen Land noch lange sichtbar und spürbar.",
+     "en": "The traces of these hard weeks remained visible and noticeable throughout the country for a long time.",
+     "look": "ruined buildings standing next to snow-covered rubble"
+    },
+    {
+     "text": "Trotzdem dauerte es noch Jahre, bis sich die alltägliche Situation der Menschen nachhaltig verbesserte.",
+     "en": "Nevertheless, it took years for the everyday situation of the people to improve sustainably.",
+     "look": "people walking through a desolate street carrying empty baskets"
+    },
+    {
+     "text": "Im westdeutschen Raum blieben die amtlichen Lebensmittelkarten für die Bevölkerung weiter ein ständiger Begleiter.",
+     "en": "In the West German area, official food cards for the population remained a constant companion.",
+     "look": "a hand holding a printed ration card with stamps"
+    },
+    {
+     "text": "Erst zu Beginn der fünfziger Jahre änderte sich diese strenge staatliche Bewirtschaftung der Grundnahrungsmittel grundlegend.",
+     "en": "Only at the beginning of the nineteen-fifties did this strict state management of staple foods fundamentally change.",
+     "look": "a calendar page showing the year nineteen fifty"
+    },
+    {
+     "text": "In der Bundesrepublik Deutschland wurden die Lebensmittelkarten im Jahr neunzehnhundertfünfzig schließlich abgeschafft.",
+     "en": "In the Federal Republic of Germany, the food cards were finally abolished in the year 1950.",
+     "look": "a pile of old ration cards lying on a wooden table",
+     "tag": "1950 KARTEN"
+    },
+    {
+     "text": "Am zweiundzwanzigsten Januar neunzehnhundertfünfzig wurde die Aufhebung der Rationierungen offiziell bekannt gegeben.",
+     "en": "On 22 January 1950, the lifting of rationing was officially announced.",
+     "look": "a newspaper lying on a table with a bold headline"
+    },
+    {
+     "text": "Lediglich für den Artikel Zucker blieb die staatliche Bewirtschaftung zu diesem Zeitpunkt zunächst noch bestehen.",
+     "en": "Only for the item sugar did state management initially remain in place at this time.",
+     "look": "a close-up of a small paper bag filled with white sugar"
+    },
+    {
+     "text": "Die vollständige Aufhebung der Maßnahmen erfolgte damals mit Wirkung vom ersten März an.",
+     "en": "The complete lifting of the measures took place back then with effect from the first of March.",
+     "look": "a large clock hanging on a wall showing daytime"
+    },
+    {
+     "text": "Damit endete eine lange Ära der staatlich verordneten Zuteilungen in der harten Nachkriegszeit.",
+     "en": "Thus ended a long era of state-mandated allocations in the hard post-war period.",
+     "look": "empty shelves in a small grocery store viewed from inside"
+    },
+    {
+     "text": "Als historische Grundlage für diese Dokumentation diente unter anderem das Buch von Justus Rohrbach.",
+     "en": "The book by Justus Rohrbach served, among other things, as the historical basis for this documentation.",
+     "look": "an old book lying open on a dark wooden desk"
+    }
+   ]
+  }
+ ]
+}
