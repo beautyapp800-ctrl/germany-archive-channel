@@ -8,6 +8,10 @@
    "date": "2026-11-22",
    "slug": "luftbruecke"
   },
+  "111-adc-7204": {
+   "date": "2026-11-28",
+   "slug": "waehrungsreform"
+  },
   "111-adc-7248": {
    "date": "2026-11-22",
    "slug": "luftbruecke"
@@ -16,6 +20,14 @@
    "date": "2026-11-22",
    "slug": "luftbruecke"
   },
+  "111-adc-7366": {
+   "date": "2026-11-28",
+   "slug": "waehrungsreform"
+  },
+  "111-adc-7367": {
+   "date": "2026-11-28",
+   "slug": "waehrungsreform"
+  },
   "111-adc-7654": {
    "date": "2026-11-22",
    "slug": "luftbruecke"
@@ -23,6 +35,22 @@
   "111-adc-7749": {
    "date": "2026-11-22",
    "slug": "luftbruecke"
+  },
+  "ADC-7056": {
+   "date": "2026-11-28",
+   "slug": "waehrungsreform"
+  },
+  "ADC-7188": {
+   "date": "2026-11-28",
+   "slug": "waehrungsreform"
+  },
+  "ADC-7268a": {
+   "date": "2026-11-28",
+   "slug": "waehrungsreform"
+  },
+  "ADC-7355": {
+   "date": "2026-11-28",
+   "slug": "waehrungsreform"
   },
   "ADC-7366": {
    "date": "2026-11-22",
@@ -39,12 +67,64 @@
   "ADC-7658a": {
    "date": "2026-11-22",
    "slug": "luftbruecke"
+  },
+  "ADC-7658b": {
+   "date": "2026-11-28",
+   "slug": "waehrungsreform"
+  },
+  "ADC-7680a": {
+   "date": "2026-11-28",
+   "slug": "waehrungsreform"
+  },
+  "ADC-7749": {
+   "date": "2026-11-28",
+   "slug": "waehrungsreform"
+  },
+  "InMemoriamBerlinAirlift": {
+   "date": "2026-11-28",
+   "slug": "waehrungsreform"
   }
  },
  "photos": {
+  "File:100Mark1948b.jpg": {
+   "date": "2026-11-28",
+   "slug": "waehrungsreform"
+  },
+  "File:10Mark1948a.jpg": {
+   "date": "2026-11-28",
+   "slug": "waehrungsreform"
+  },
+  "File:10Mark1948b.jpg": {
+   "date": "2026-11-28",
+   "slug": "waehrungsreform"
+  },
+  "File:1948-01-24 Deutsche Volkszeitung, Seite 1, Polen verlangt Kopfs Auslieferung, Bevin für Vereinigtes Westeuropa.jpg": {
+   "date": "2026-11-28",
+   "slug": "waehrungsreform"
+  },
+  "File:1948-01-24 Deutsche Volkszeitung, Seite 1, Polen verlangt Kopfs Auslieferung, Schlagzeilen.jpg": {
+   "date": "2026-11-28",
+   "slug": "waehrungsreform"
+  },
   "File:20111110-OC-AMW-0016 - Flickr - USDAgov.jpg": {
    "date": "2026-11-22",
    "slug": "luftbruecke"
+  },
+  "File:20Mark1948a.jpg": {
+   "date": "2026-11-28",
+   "slug": "waehrungsreform"
+  },
+  "File:20Mark1948b.jpg": {
+   "date": "2026-11-28",
+   "slug": "waehrungsreform"
+  },
+  "File:50Mark1948b.jpg": {
+   "date": "2026-11-28",
+   "slug": "waehrungsreform"
+  },
+  "File:5mark1948b.jpg": {
+   "date": "2026-11-28",
+   "slug": "waehrungsreform"
   },
   "File:Administration building and control tower near completion, Tegel - USACE-p15141coll5-424.jpeg": {
    "date": "2026-11-22",
@@ -122,6 +202,26 @@
    "date": "2026-11-22",
    "slug": "luftbruecke"
   },
+  "File:Amerikaanse bezettingsautoriteiten in Duitsland brachten voor miljoenen aan door, Bestanddeelnr 902-3282.jpg": {
+   "date": "2026-11-28",
+   "slug": "waehrungsreform"
+  },
+  "File:Amerikaanse bezettingsautoriteiten in Duitsland brachten voor miljoenen aan door, Bestanddeelnr 902-3285.jpg": {
+   "date": "2026-11-28",
+   "slug": "waehrungsreform"
+  },
+  "File:Amtlicher Messeausweis, Leipzig 1948 (02).jpg": {
+   "date": "2026-11-28",
+   "slug": "waehrungsreform"
+  },
+  "File:Amtlicher Messeausweis, Leipzig 1948 (08).jpg": {
+   "date": "2026-11-28",
+   "slug": "waehrungsreform"
+  },
+  "File:Amtlicher Messeausweis, Leipzig 1948 (09).jpg": {
+   "date": "2026-11-28",
+   "slug": "waehrungsreform"
+  },
   "File:An itinerant is hired to do the wiring, fire prevention demo - USACE-p15141coll5-455.jpeg": {
    "date": "2026-11-22",
    "slug": "luftbruecke"
@@ -158,6 +258,22 @@
    "date": "2026-11-22",
    "slug": "luftbruecke"
   },
+  "File:Bodemtransport uit Duitsland Beel, Bestanddeelnr 902-7724.jpg": {
+   "date": "2026-11-28",
+   "slug": "waehrungsreform"
+  },
+  "File:Bodemtransport uit Duitsland Beel, Bestanddeelnr 902-7725.jpg": {
+   "date": "2026-11-28",
+   "slug": "waehrungsreform"
+  },
+  "File:Border Protection Forces, 1948 44.jpg": {
+   "date": "2026-11-28",
+   "slug": "waehrungsreform"
+  },
+  "File:Border Protection Forces, 1948 45.jpg": {
+   "date": "2026-11-28",
+   "slug": "waehrungsreform"
+  },
   "File:Brig. Gen. Benson and Air Commodore Waite at Tegel, Berlin - USACE-p15141coll5-363.jpeg": {
    "date": "2026-11-22",
    "slug": "luftbruecke"
@@ -165,6 +281,14 @@
   "File:British officers arriving at Tegel, Berlin, 28 Sep 1948 - USACE-p15141coll5-364.jpeg": {
    "date": "2026-11-22",
    "slug": "luftbruecke"
+  },
+  "File:Bundesrepublik Deutschland- 1950 - Münzkabinett, Berlin - 5481182.jpg": {
+   "date": "2026-11-28",
+   "slug": "waehrungsreform"
+  },
+  "File:Bus france-germany.jpg": {
+   "date": "2026-11-28",
+   "slug": "waehrungsreform"
   },
   "File:C-47s at Tempelhof Airport Berlin 1948.jpg": {
    "date": "2026-11-22",
@@ -214,6 +338,10 @@
    "date": "2026-11-22",
    "slug": "luftbruecke"
   },
+  "File:Conferentie Ministerie van Buitenlandse Zaken Polen, Joegoslavië en Slowakije, Bestanddeelnr 902-5945.jpg": {
+   "date": "2026-11-28",
+   "slug": "waehrungsreform"
+  },
   "File:Course number 3 being rolled at Tegel, Berlin - USACE-p15141coll5-371.jpeg": {
    "date": "2026-11-22",
    "slug": "luftbruecke"
@@ -222,13 +350,33 @@
    "date": "2026-11-22",
    "slug": "luftbruecke"
   },
+  "File:DPSBZ 1948 GP MiNr0190 B002a.jpg": {
+   "date": "2026-11-28",
+   "slug": "waehrungsreform"
+  },
+  "File:Deutsche Handwerksmess 1951 in München 1951 HB22229.jpg": {
+   "date": "2026-11-28",
+   "slug": "waehrungsreform"
+  },
   "File:Display board posted in 10 HQ buildings, fire prevention, Berlin - USACE-p15141coll5-460.jpeg": {
    "date": "2026-11-22",
    "slug": "luftbruecke"
   },
+  "File:Door de Nederlandse autoriteiten, die belast zijn met de opsporing van door de D, Bestanddeelnr 120-0985.jpg": {
+   "date": "2026-11-28",
+   "slug": "waehrungsreform"
+  },
+  "File:Door de Nederlandse autoriteiten, die belast zijn met de opsporing van door de D, Bestanddeelnr 902-0981.jpg": {
+   "date": "2026-11-28",
+   "slug": "waehrungsreform"
+  },
   "File:Douglas DC-3 - Lübeck - D 044287 Berlin Airlift (cropped).jpg": {
    "date": "2026-11-22",
    "slug": "luftbruecke"
+  },
+  "File:Dumping asphalt for spreading at Tempelhof, Berlin, 5 Aug 1948 - USACE-p15141coll5-127.jpeg": {
+   "date": "2026-11-28",
+   "slug": "waehrungsreform"
   },
   "File:Duties of individual firemen explained, fire prevention demo - USACE-p15141coll5-445.jpeg": {
    "date": "2026-11-22",
@@ -246,6 +394,10 @@
    "date": "2026-11-22",
    "slug": "luftbruecke"
   },
+  "File:Excavation of new runway no. 2 at Tempelhof, Berlin, August 1948 - USACE-p15141coll5-239.jpeg": {
+   "date": "2026-11-28",
+   "slug": "waehrungsreform"
+  },
   "File:Finished runway, crews making final adjustments at Tempelhof - USACE-p15141coll5-186.jpeg": {
    "date": "2026-11-22",
    "slug": "luftbruecke"
@@ -262,6 +414,10 @@
    "date": "2026-11-22",
    "slug": "luftbruecke"
   },
+  "File:Fähranleger \"Köhlbrand\" in Hamburg-Elbe 1951 HB23984.jpg": {
+   "date": "2026-11-28",
+   "slug": "waehrungsreform"
+  },
   "File:General Ganeval, host at the inauguration of Tegel Airbase - USACE-p15141coll5-303.jpeg": {
    "date": "2026-11-22",
    "slug": "luftbruecke"
@@ -270,9 +426,17 @@
    "date": "2026-11-22",
    "slug": "luftbruecke"
   },
+  "File:German asphalt mixer, Tempelhof Airbase, Berlin, 23 August 1948 - USACE-p15141coll5-126.jpeg": {
+   "date": "2026-11-28",
+   "slug": "waehrungsreform"
+  },
   "File:German laborers unloading bricks from ruins at Tegel 1 - USACE-p15141coll5-313.jpeg": {
    "date": "2026-11-22",
    "slug": "luftbruecke"
+  },
+  "File:German mixer at Tempelhof, Berlin, 5 August 1948 - USACE-p15141coll5-229.jpeg": {
+   "date": "2026-11-28",
+   "slug": "waehrungsreform"
   },
   "File:German roller crushing bricks used as foundation of runway - USACE-p15141coll5-308.jpeg": {
    "date": "2026-11-22",
@@ -330,6 +494,10 @@
    "date": "2026-11-22",
    "slug": "luftbruecke"
   },
+  "File:Gestolen diamanten uit Duitsland terug. Amerikaanse bezettingsautoriteiten in Du, Bestanddeelnr 120-0983.jpg": {
+   "date": "2026-11-28",
+   "slug": "waehrungsreform"
+  },
   "File:Graded earth prior to application of crushed brick - USACE-p15141coll5-253.jpeg": {
    "date": "2026-11-22",
    "slug": "luftbruecke"
@@ -338,9 +506,41 @@
    "date": "2026-11-22",
    "slug": "luftbruecke"
   },
+  "File:Grading operations at Tempelhof, Berlin, 23 July 1948 - USACE-p15141coll5-117.jpeg": {
+   "date": "2026-11-28",
+   "slug": "waehrungsreform"
+  },
+  "File:HUA-157329-Afbeelding van een gedeelte van een tijdens de oorlog vernield en uit Duitsland teruggekeerd rijtuig mat 1924 Blokkendozen van de NS.jpg": {
+   "date": "2026-11-28",
+   "slug": "waehrungsreform"
+  },
+  "File:HUA-157330-Afbeelding van een koersbord aan een uit Duitsland na de oorlog teruggekeerd rijtuig mat. 1924 (\"Blokkendoos\") van de N.S. (\"Rückgabefahrzeug der RBD München\").jpg": {
+   "date": "2026-11-28",
+   "slug": "waehrungsreform"
+  },
+  "File:HUA-157331-Interieur van een tijdens de oorlog vernield en uit Duitsland teruggekeerd rijtuig mat. 1924 (\"Blokkendozen\") van de N.S.jpg": {
+   "date": "2026-11-28",
+   "slug": "waehrungsreform"
+  },
+  "File:HUA-163618-Afbeelding van stapels uit Duitsland teruggevorderd koperdraad in de centrale werkplaats van de N.S. te Zwolle.jpg": {
+   "date": "2026-11-28",
+   "slug": "waehrungsreform"
+  },
+  "File:HUA-163619-Afbeelding van stapels uit Duitsland teruggevorderd koperdraad in de centrale werkplaats van de N.S. te Zwolle.jpg": {
+   "date": "2026-11-28",
+   "slug": "waehrungsreform"
+  },
+  "File:HUA-163620-Afbeelding van stapels uit Duitsland teruggevorderd koperdraad in de centrale werkplaats van de N.S. te Zwolle.jpg": {
+   "date": "2026-11-28",
+   "slug": "waehrungsreform"
+  },
   "File:Half of new airstrip and changing shifts at Tegel, Berlin - USACE-p15141coll5-391.jpeg": {
    "date": "2026-11-22",
    "slug": "luftbruecke"
+  },
+  "File:Harbor of Anchor Service Club in Wannsee, Berlin, Aug 1949 - USACE-p15141coll5-467.jpeg": {
+   "date": "2026-11-28",
+   "slug": "waehrungsreform"
   },
   "File:Hasting op vliegveld bij Kiel. Luchtbrug, Bestanddeelnr 903-0856.jpg": {
    "date": "2026-11-22",
@@ -350,9 +550,21 @@
    "date": "2026-11-22",
    "slug": "luftbruecke"
   },
+  "File:Hochwasser am Niederrhein, Frühjahr 1952 1952-04-02 HB12080.jpg": {
+   "date": "2026-11-28",
+   "slug": "waehrungsreform"
+  },
   "File:How the 'Berlin Airlift' - an 'around the clock' Combined Operation of the Air Force, Navy, and Army - functions in keeping the 'Island City' of Berlin supplied with the necessities of life.jpg": {
    "date": "2026-11-22",
    "slug": "luftbruecke"
+  },
+  "File:Hutprospekt Haus der Pelze Ferdinand Goertz Hamburg 3.jpg": {
+   "date": "2026-11-28",
+   "slug": "waehrungsreform"
+  },
+  "File:Kinderen uit Duitsland, Bestanddeelnr 902-4738.jpg": {
+   "date": "2026-11-28",
+   "slug": "waehrungsreform"
   },
   "File:Korte plechtigheid bij het laatste vliegtuig van de luchtbrug van Frankfurt naar Berlijn, SFA001006922.jpg": {
    "date": "2026-11-22",
@@ -438,6 +650,18 @@
    "date": "2026-11-22",
    "slug": "luftbruecke"
   },
+  "File:New runway at Tempelho Air Base, Berlin, 23 July 1948 - USACE-p15141coll5-118.jpeg": {
+   "date": "2026-11-28",
+   "slug": "waehrungsreform"
+  },
+  "File:New runway completed, Berlin, 24 August 1948 - USACE-p15141coll5-144.jpeg": {
+   "date": "2026-11-28",
+   "slug": "waehrungsreform"
+  },
+  "File:Nieuwjaarsreceptie Koninklijk Paar te Amsterdam. Duitsland, Bestanddeelnr 905-4879.jpg": {
+   "date": "2026-11-28",
+   "slug": "waehrungsreform"
+  },
   "File:OCAMA commander Maj. Gen. Fred S. \"Fritz\" Borum with military and civilian managers, October 1948.jpg": {
    "date": "2026-11-22",
    "slug": "luftbruecke"
@@ -513,6 +737,58 @@
   "File:RAF C-47s at Berlin-Tegel 1948.jpg": {
    "date": "2026-11-22",
    "slug": "luftbruecke"
+  },
+  "File:Riders on Berlin S-Bahn train in French Sector (1948 ACME press photo).jpg": {
+   "date": "2026-11-28",
+   "slug": "waehrungsreform"
+  },
+  "File:Serie grenscorrectie Duitsland. Chauffeur, Bestanddeelnr 902-6951.jpg": {
+   "date": "2026-11-28",
+   "slug": "waehrungsreform"
+  },
+  "File:Serie grenscorrectie Duitsland. Chauffeur, Bestanddeelnr 902-6952.jpg": {
+   "date": "2026-11-28",
+   "slug": "waehrungsreform"
+  },
+  "File:Serie grenscorrectie Duitsland. Gebroeders Reerink, Bestanddeelnr 902-6961.jpg": {
+   "date": "2026-11-28",
+   "slug": "waehrungsreform"
+  },
+  "File:Serie grenscorrectie Duitsland. Gebroeders Reerink, Bestanddeelnr 902-6962.jpg": {
+   "date": "2026-11-28",
+   "slug": "waehrungsreform"
+  },
+  "File:Serie grenscorrectie Duitsland. Gebroeders Reerink, Bestanddeelnr 902-6963.jpg": {
+   "date": "2026-11-28",
+   "slug": "waehrungsreform"
+  },
+  "File:Serie grenscorrectie Duitsland. Kop met pet, Bestanddeelnr 902-6965.jpg": {
+   "date": "2026-11-28",
+   "slug": "waehrungsreform"
+  },
+  "File:Serie grenscorrectie Duitsland. Molkerei, Bestanddeelnr 902-6960.jpg": {
+   "date": "2026-11-28",
+   "slug": "waehrungsreform"
+  },
+  "File:Serie grenscorrectie Duitsland. Veenderij, Bestanddeelnr 902-6947.jpg": {
+   "date": "2026-11-28",
+   "slug": "waehrungsreform"
+  },
+  "File:Serie grenscorrectie Duitsland. Vernielde huizen, Bestanddeelnr 902-6978.jpg": {
+   "date": "2026-11-28",
+   "slug": "waehrungsreform"
+  },
+  "File:Serie grenscorrectie Duitsland. Vernielde huizen, Bestanddeelnr 902-6981.jpg": {
+   "date": "2026-11-28",
+   "slug": "waehrungsreform"
+  },
+  "File:Serie grenscorrectie Duitsland. Weg met meisje, Bestanddeelnr 902-6958.jpg": {
+   "date": "2026-11-28",
+   "slug": "waehrungsreform"
+  },
+  "File:Stoffelijke resten uit Russische zone te Beek, Bestanddeelnr 903-1285.jpg": {
+   "date": "2026-11-28",
+   "slug": "waehrungsreform"
   },
   "File:Sunderland 201 Sqn on Havel during Berlin Airlift 1948.jpg": {
    "date": "2026-11-22",

@@ -14,7 +14,10 @@
  },
  {
   "slug": "waehrungsreform",
-  "state": "built",
-  "run_id": "46191263468"
+  "state": "scheduled",
+  "run_id": "46191263468",
+  "youtube_id": "MGwhaaZnV30",
+  "title": "Währungsreform 1948: Als jeder 40 D-Mark in Westdeutschland bekam",
+  "publish_at": "2026-11-29T16:00:00Z"
  }
 ]
