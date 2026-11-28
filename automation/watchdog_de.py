@@ -15,6 +15,7 @@ No mail is ever sent (owner 21.11): what needs a person stays in state/watchdog.
 """
 import json
 import os
+import re
 import subprocess
 import sys
 from datetime import datetime, timedelta, timezone
@@ -32,6 +33,7 @@ MEM, BEAT = ROOT / "state" / "watchdog.json", ROOT / "state" / "heartbeat.json"
 AHEAD = CFG["schedule"]["ahead"]
 RESERVE_MIN, RESERVE_MAX = CFG["schedule"]["emergency_reserve"]
 TOPIC_FAILS = 2
+SCRIPTS_PER_DAY = 8
 
 
 def now():
@@ -91,21 +93,31 @@ def set_topic(slug, **kw):
 
 
 def handle_failed_run(last, mem, actions):
-    """True when this run is dealt with (a rerun was started or the topic left)."""
+    """True ONLY when this pass started a rerun. A failed or stopped run never blocks the other topics
+    (28.11: a "429" found anywhere in a log was read as a quota stop and nothing was started for six days)."""
     slug = run_slug(last)
+    key = f"run-{last['id']}-{last.get('run_attempt', 1)}"
+    if key in mem.setdefault("noted", []):
+        return False
+    if last["conclusion"] == "cancelled":
+        mem["noted"].append(key)
+        actions.append(f"{slug}: run {last['id']} was cancelled on purpose; not retried")
+        return False
     text = log_of(last["id"])
     if "NOT_ENOUGH_PICTURES" in text:
-        set_topic(slug, status="skipped", skipped_why="not enough fresh pictures after the frame check")
+        mem["noted"].append(key)
+        set_topic(slug, status="skipped", skipped_why="not enough fresh pictures for its length")
         actions.append(f"{slug} skipped: not enough fresh pictures; the next topic follows")
         return False
-    if any(m in text for m in ("429", "VISION_QUOTA_SPENT", "TEXT_DAY_SPENT", "was cancelled", "deliberate stop")):
-        key = f"stop-{last['id']}"
-        if key not in mem.setdefault("noted", []):
-            mem["noted"].append(key)
-            actions.append(f"{slug}: run {last['id']} stopped on a quota/429/cancel; not retried")
-        return True
-    fails = mem.setdefault("topic_fails", {})
-    if last.get("run_attempt", 1) < 2 and attempt_allowed(mem, slug):
+    if re.search(r"HTTP Error 429|HTTP 429|TEXT_DAY_SPENT", text):
+        mem["noted"].append(key)
+        record_attempt(mem, slug)
+        actions.append(f"{slug}: run {last['id']} stopped on a 429/quota; not retried today")
+        return False
+    # a rerun keeps the run's OLD commit: only for a hiccup of the machine minutes ago, never for a fault of our own
+    fresh = now() - datetime.fromisoformat(last["updated_at"].replace("Z", "+00:00")) < timedelta(hours=2)
+    ours = re.search(r"Traceback|RuntimeError|QA FAILED", text)
+    if fresh and not ours and last.get("run_attempt", 1) < 2 and attempt_allowed(mem, slug):
         try:
             gh("run", "rerun", str(last["id"]), "-R", REPO, "--failed", parse=False)
         except RuntimeError:
@@ -113,15 +125,14 @@ def handle_failed_run(last, mem, actions):
         record_attempt(mem, slug)
         actions.append(f"{slug}: failed jobs of run {last['id']} rerun")
         return True
-    key = f"run-{last['id']}"
-    if key not in mem.setdefault("noted", []):
-        mem["noted"].append(key)
-        fails[slug] = fails.get(slug, 0) + 1
-        if fails[slug] >= TOPIC_FAILS:
-            set_topic(slug, status="skipped", skipped_why=f"its build failed {fails[slug]} times, last run {last['id']}")
-            actions.append(f"{slug} skipped after {fails[slug]} failed builds")
-        else:
-            actions.append(f"{slug}: build failed (run {last['id']}); one new attempt tomorrow")
+    mem["noted"].append(key)
+    fails = mem.setdefault("topic_fails", {})
+    fails[slug] = fails.get(slug, 0) + 1
+    if fails[slug] >= TOPIC_FAILS:
+        set_topic(slug, status="skipped", skipped_why=f"its build failed {fails[slug]} times, last run {last['id']}")
+        actions.append(f"{slug} skipped after {fails[slug]} failed builds")
+    else:
+        actions.append(f"{slug}: build failed (run {last['id']}); the next topic goes first")
     return False
 
 
@@ -178,8 +189,8 @@ def emergency(rows, actions):
 
 def thumbnails(rows, mem, actions):
     """A cover YouTube refused (new channel, not verified yet) is tried again once a day."""
-    if not os.environ.get("YT_TOKEN_JSON"):
-        return
+    if not os.environ.get("YT_TOKEN_JSON") or not CFG["upload"].get("custom_covers"):
+        return                              # owner 28.11: covers wait until the channel is verified
     for r in rows:
         f = ROOT / "episodes" / r["slug"] / "thumbnail.jpg"
         if r["slug"] in CFG["upload"].get("keep_auto_thumbnail", []):
@@ -207,10 +218,11 @@ def main():
     keys = os.environ.get("KEYS_READY") == "true"
     ep = runs("episode-de.yml")
     sc = runs("scripts-de.yml")
-    busy = any(r["status"] != "completed" for r in ep + sc)
-    last = next((r for r in ep if r["status"] == "completed"), None)
-    if not busy and last and last["conclusion"] in ("failure", "timed_out"):
-        busy = handle_failed_run(last, mem, actions) or busy
+    building = any(r["status"] != "completed" for r in ep)
+    writing = any(r["status"] != "completed" for r in sc)
+    last = next((r for r in ep if r["status"] == "completed" and r.get("head_branch") == "main"), None)
+    if not building and last and last["conclusion"] in ("failure", "timed_out", "cancelled"):
+        building = handle_failed_run(last, mem, actions)
     emergency(rows, actions)
     # uploads that did not happen in the release job
     if os.environ.get("YT_TOKEN_JSON"):
@@ -220,27 +232,32 @@ def main():
                    parse=False)
                 record_attempt(mem, "up-" + r["slug"])
                 actions.append(f"{r['slug']}: built but not on YouTube; upload started again")
-                busy = True
+                building = True
     thumbnails(rows, mem, actions)
     waiting, reserve = stock(rows)
-    want = len(waiting) < AHEAD or len(reserve) < RESERVE_MIN
-    if want and len(waiting) + len(reserve) < AHEAD + RESERVE_MAX and not busy:
-        if not keys:
-            actions.append("waiting for GROQ_API_KEY_AR and GEMINI_API_KEY_AR; no build started")
-        elif quota_hold.active(now()):
-            actions.append("the text providers' day is held; nothing started")
-        else:
-            q = load(QUEUE, {"topics": []})
-            ready = next((t for t in q["topics"] if t.get("status") == "ready"
-                          and (ROOT / "episodes" / t["slug"] / "script.json").exists()), None)
-            if ready and attempt_allowed(mem, ready["slug"]):
-                gh("workflow", "run", "episode-de.yml", "-R", REPO, "--ref", "main", "-f", f"slug={ready['slug']}", parse=False)
-                record_attempt(mem, ready["slug"])
-                actions.append(f"stock {len(waiting)} waiting + {len(reserve)} reserve; {ready['slug']} started")
-            elif not ready and sum(a.startswith(f"{now():%Y-%m-%d}") for a in mem.get("attempts", {}).get("scripts", [])) < 4:
-                record_attempt(mem, "scripts")
-                gh("workflow", "run", "scripts-de.yml", "-R", REPO, "--ref", "main", parse=False)
-                actions.append(f"stock {len(waiting)} waiting + {len(reserve)} reserve; no script ready, writing one")
+    missing = max(0, AHEAD - len(waiting)) + max(0, RESERVE_MIN - len(reserve))
+    q = load(QUEUE, {"topics": []})
+    done = {r["slug"] for r in rows if r.get("youtube_id") or r.get("state") in ("built", "scheduled", "reserve")}
+    ready = [t for t in q["topics"] if t.get("status") == "ready" and t["slug"] not in done
+             and (ROOT / "episodes" / t["slug"] / "script.json").exists()]
+    if missing and not keys:
+        actions.append("waiting for GROQ_API_KEY_AR and GEMINI_API_KEY_AR; no build started")
+    elif missing:
+        buildable = next((t for t in ready if attempt_allowed(mem, t["slug"])), None)
+        if buildable and not building:
+            gh("workflow", "run", "episode-de.yml", "-R", REPO, "--ref", "main", "-f", f"slug={buildable['slug']}", parse=False)
+            record_attempt(mem, buildable["slug"])
+            actions.append(f"stock {len(waiting)} waiting + {len(reserve)} reserve; build of {buildable['slug']} started")
+        # scripts are written ahead, whether or not a build runs: as many ready topics as videos are missing, plus one
+        today = sum(a.startswith(f"{now():%Y-%m-%d}") for a in mem.get("attempts", {}).get("scripts", []))
+        if not writing and len(ready) < missing + 1 and today < SCRIPTS_PER_DAY and not quota_hold.active(now()):
+            record_attempt(mem, "scripts")
+            gh("workflow", "run", "scripts-de.yml", "-R", REPO, "--ref", "main", parse=False)
+            actions.append(f"{len(ready)} scripts ready, {missing} videos missing; writing the next script")
+    soon = next_sunday_slot()
+    if soon - now() < timedelta(hours=72) and not any(
+            r.get("state") == "scheduled" and (r.get("publish_at") or "")[:10] == f"{soon:%Y-%m-%d}" for r in rows):
+        actions.append(f"WARNING: nothing scheduled yet for {z(soon)}")
     old = load(BEAT, {})
     beat = {"date": f"{now():%Y-%m-%d}", "checked_at": z(now()),
             "waiting": [[r["slug"], r.get("state"), r.get("publish_at")] for r in waiting],

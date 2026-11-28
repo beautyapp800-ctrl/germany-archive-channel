@@ -119,6 +119,13 @@ def licences():
     check("forbidden word matches", bool(material_de.FORBIDDEN.search("Welt im Film 1952")))
     check("a harmless word does not", not material_de.FORBIDDEN.search("map of the capital"))
     check("Nazi title refused", bool(material_de.NAZI.search("Berlin 1938 parade")))
+    for meta, name in (({"title": "Die Deutsche Wochenschau #NR 740-741", "date": "1944-11-16"}, "wartime newsreel"),
+                       ({"title": "War Crimes Trials, Nuremberg, Germany", "date": "1947-12-16"}, "war crimes trial"),
+                       ({"title": "Germany: troops cross the river", "date": "1944-03-01"}, "wartime year"),
+                       ({"title": "Training sentry dogs, Florida", "date": "1948-01-01"}, "not Germany"),
+                       ({"title": "Berlin Airlift outtakes"}, "undated")):
+        check(f"film refused: {name}", bool(material_de.banned(meta)))
+    check("a 1948 Berlin film passes", material_de.banned({"title": "Food into Berlin, Tempelhof", "date": "07/02/48"}) is None)
 
 
 def channel():

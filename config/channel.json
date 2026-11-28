@@ -120,6 +120,7 @@
   "keep_auto_thumbnail": [
    "luftbruecke"
   ],
-  "_note": "owner 22.11: phone not verified, so no custom covers yet; the pilot keeps YouTube's automatic frame for good"
+  "_note": "owner 22.11/28.11: channel not phone-verified, covers are kept in episodes/<slug>/ and set all at once (covers.yml) after the owner confirms; then custom_covers=true. The pilot keeps YouTube's automatic frame.",
+  "custom_covers": false
  }
 }

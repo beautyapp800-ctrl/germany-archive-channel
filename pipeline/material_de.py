@@ -36,6 +36,55 @@ FORBIDDEN = re.compile(r"\b(?:" + "|".join(re.escape(w) for w in CFG["forbidden"
 NAZI = re.compile(r"nazi|hitler|swastika|hakenkreuz|nsdap|reichsparteitag|wehrmacht|\bSS\b|gestapo|führer|fuehrer|"
                   r"concentration camp|konzentrationslager|holocaust|1933|1934|1935|1936|1937|1938|1939|1940|1941|1942|"
                   r"1943|1944", re.I)
+# never on this channel (owner 21.11, 28.11): wartime / Nazi newsreels, war-crimes and camp footage, trials, combat
+BANNED = re.compile(r"wochenschau|newsreel|war crimes?|\btrials?\b|tribunal|einsatzgrupp|atrocit|execution|massacre|"
+                    r"concentration|death camp|prisoners? of war|\bPOWs?\b|yamashita|holocaust|nazi|hitler|swastika|"
+                    r"wehrmacht|waffen|gestapo|goering|göring|himmler|goebbels|combat bulletin|bombing raid", re.I)
+GERMAN = re.compile(r"german|deutsch|berlin|frankfurt|munich|münchen|bremen|bremerhaven|hamburg|cologne|köln|stuttgart|"
+                    r"nuremberg|nürnberg|heidelberg|wiesbaden|rhein|rhine|ruhr|hanover|hannover|mannheim|kassel|"
+                    r"würzburg|wurzburg|darmstadt|helmstedt|tempelhof|bavaria|west berlin|bonn", re.I)
+FIRST_YEAR, LAST_YEAR = 1945, 1971
+
+
+def film_year(meta):
+    """The year the film was shot: from its date, else from its title; None when neither names one."""
+    for value in (meta.get("date"), meta.get("year"), meta.get("title")):
+        text = str(value or "")
+        y = re.search(r"\b(19\d\d|20\d\d)\b", text)
+        if y:
+            return int(y.group(1))
+        short = re.search(r"\b\d{1,2}/\d{1,2}/(\d\d)\b", text)
+        if short:
+            return 1900 + int(short.group(1))
+    return None
+
+
+def photo_year(date, title):
+    """The year a photo was taken: its date field, else a year in its file name; None when neither names one."""
+    for text in (date, title):
+        y = re.search(r"(?<!\d)(18\d\d|19\d\d|20\d\d)(?!\d)", str(text or ""))
+        if y:
+            return int(y.group(1))
+    return None
+
+
+def banned(meta):
+    """Why this film may not be shown at all, or None."""
+    title = str(meta.get("title", ""))
+    about = " ".join(str(meta.get(k, "")) for k in ("title", "description", "subject", "creator"))
+    hit = BANNED.search(title) or re.search(r"wochenschau|war crimes?|einsatzgrupp|concentration camp|holocaust", about, re.I)
+    if hit:
+        return f"banned subject ({hit.group(0)})"
+    y = film_year(meta)
+    if y is None:
+        return "no year known: it could be wartime footage"
+    if not FIRST_YEAR <= y <= LAST_YEAR:
+        return f"shot in {y}, outside {FIRST_YEAR}-{LAST_YEAR}"
+    if not GERMAN.search(" ".join(str(meta.get(k, "")) for k in ("title", "subject"))):
+        return "not about Germany (title and subject)"
+    return None
+
+
 FREE_URL = ("publicdomain/mark", "publicdomain/zero", "licenses/publicdomain", "licenses/by/")
 VIDEO_EXT = (".mp4", ".mov", ".mpeg", ".mpg", ".ogv", ".avi", ".m4v", ".mkv")
 _last = [0.0]
@@ -150,6 +199,9 @@ def film(identifier):
     if FORBIDDEN.search(text):
         out["why"] = f"forbidden source in the metadata ({FORBIDDEN.search(text).group(0)})"
         return out
+    if banned(m):
+        out["why"] = banned(m)
+        return out
     if NAZI.search(str(m.get("title", ""))):
         out["why"] = "Nazi period / symbols in the title"
         return out
@@ -214,10 +266,17 @@ def photos(files):
                    "url": ii.get("url"), "thumb": ii.get("thumburl"), "size": [ii.get("width"), ii.get("height")]}
             if not _free(lic):
                 row["why"] = f"licence {lic!r}"
+            elif BANNED.search(pg.get("title", "") + " " + desc):
+                row["why"] = "banned subject (war, camps, trials, Nazi era)"
             elif NAZI.search(pg.get("title", "") + " " + desc):
                 row["why"] = "Nazi period / symbols in title or description"
             elif FORBIDDEN.search(pg.get("title", "") + " " + g("Credit") + " " + g("Artist")):
                 row["why"] = "forbidden source"
+            elif not FIRST_YEAR <= (photo_year(g("DateTimeOriginal"), pg.get("title", "")) or 0) <= LAST_YEAR:
+                row["why"] = "not dated 1945-1971"
+            elif not GERMAN.search(" ".join((pg.get("title", ""), desc, g("Categories")))) and \
+                    not re.search(r"duitsland|allemagne|westduits|oost-?berlijn", pg.get("title", "") + desc + g("Categories"), re.I):
+                row["why"] = "not about Germany"
             elif (ii.get("width") or 0) < 900:
                 row["why"] = "under 900 px"
             row["ok"] = "why" not in row
@@ -244,7 +303,11 @@ def check(slug, today=None):
             f.update(ok=False, why="used by another episode in the last 4 weeks")
         (films if f["ok"] else refused).append(f)
         log.info("film %s: %s", i, f.get("basis") or f.get("why"))
+    script = ROOT / "episodes" / slug / "script.json"
+    year = re.search(r"19\d\d", str(json.loads(script.read_text(encoding="utf-8")).get("year_label", "")) if script.exists() else "")
     for p in photos(want.get("photos", [])):
+        if p["ok"] and year and not -4 <= photo_year(p.get("date"), p["file"]) - int(year.group()) <= 6:
+            p.update(ok=False, why=f"too far from the episode's year {year.group()}")
         if p["ok"] and p["file"] in blacklisted().get("photos", {}):
             p.update(ok=False, why="blacklisted after a Content ID claim")
         if p["ok"] and resting("photos", p["file"], slug, today):

@@ -74,9 +74,9 @@ def persist(message):
     git("config", "user.email", "41898282+github-actions[bot]@users.noreply.github.com")
     import glob
     for f in ["state/episodes.json", "topics/queue.json", "state/usage.json",
-              *[Path(x).relative_to(ROOT).as_posix() for x in glob.glob(str(ROOT / "episodes" / "*" / "thumbnail.jpg"))]]:
+              *[Path(x).relative_to(ROOT).as_posix() for x in glob.glob(str(ROOT / "episodes" / "*" / "*.jpg"))]]:
         if (ROOT / f).exists():
-            git("add", f)
+            git("add", "-f", f)
     if git("diff", "--cached", "--quiet", check=False).returncode == 0:
         return
     git("commit", "-q", "-m", message)
@@ -156,16 +156,22 @@ def _upload(slug, r):
     row["captions"] = youtube.set_captions(vid, caps, yt=yt)
     save(r)
     persist(f"state: {slug} captions {row['captions']}")
-    try:
-        youtube.set_thumbnail(vid, out / "thumbnail.jpg")
-    except Exception as e:                                           # noqa: BLE001
-        row["thumbnail"] = f"failed: {str(e)[:120]}"
-        # a new channel must be phone-verified before custom thumbnails work: keep the cover in git,
-        # the watchdog sets it once YouTube accepts it
-        import shutil
-        shutil.copyfile(out / "thumbnail.jpg", ROOT / "episodes" / slug / "thumbnail.jpg")
-        save(r)
-        persist(f"state: {slug} thumbnail failed")
+    import shutil
+    keep = ROOT / "episodes" / slug
+    keep.mkdir(parents=True, exist_ok=True)
+    for f in [out / "thumbnail.jpg", *out.glob("cover_*.jpg")]:      # owner 28.11: every finished cover is kept in git
+        if f.exists():
+            shutil.copyfile(f, keep / f.name)
+    if not CFG["upload"].get("custom_covers"):
+        row["thumbnail"] = f"pending: channel not verified (episodes/{slug}/thumbnail.jpg)"
+    else:
+        try:
+            youtube.set_thumbnail(vid, out / "thumbnail.jpg")
+            row["thumbnail"] = "ok"
+        except Exception as e:                                       # noqa: BLE001
+            row["thumbnail"] = f"failed: {str(e)[:120]}"
+    save(r)
+    persist(f"state: {slug} cover {row['thumbnail'][:40]}")
     return row
 
 

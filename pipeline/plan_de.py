@@ -16,6 +16,7 @@ is set, pipeline/vision.py).
 import json
 import math
 import re
+from collections import Counter
 from pathlib import Path
 
 import numpy as np
@@ -32,6 +33,9 @@ NEUTRAL_TEXTS = ["an old photograph", "a black and white film frame", "people in
 # production leftovers in raw army footage (pilot 22.11): slates and chalk cards are not pictures
 CARD_TEXTS = ["a film slate clapperboard with chalk writing", "a handwritten sign held up in front of the camera",
               "a title card with text", "white letters on a black screen"]
+
+
+MAX_REUSE = 0.18
 
 
 def segments(timeline):
@@ -109,7 +113,7 @@ def plan(timeline, cands, year="1948", hook_s=30.0):
         c["vivid"] = vivid(c["kf"])
         c["left"] = c.get("uses", 1)
     max_photo = EDIT.get("photo_share_max", 0.75)
-    shots, recent, photos_used = [], [], 0
+    shots, recent, photos_used, reused = [], [], 0, 0
     for n, (a, b, i) in enumerate(segs):
         d = b - a
         s = S[row[looks[n]]].copy()
@@ -129,7 +133,17 @@ def plan(timeline, cands, year="1948", hook_s=30.0):
             if v > best_v:
                 best, best_v = k, v
         if best is None:
-            raise RuntimeError(f"no picture left for the shot at {a:.1f} s")
+            # last resort: a picture shown long ago comes back (another stretch / another move of the camera)
+            recent_ids = {x["id"] for x in shots[-40:]}
+            far = [k for k, c in enumerate(cands) if c["id"] not in recent_ids
+                   and (c["kind"] == "photo" or c["end"] - c["start"] >= d + 0.3)]
+            if not far:
+                raise RuntimeError(f"NOT_ENOUGH_PICTURES: no picture left for the shot at {a:.1f} s")
+            count = Counter(x["id"] for x in shots)
+            best = max(far, key=lambda k: s[k] - 0.05 * count[cands[k]["id"]])
+            reused += 1
+            if reused > MAX_REUSE * len(segs):
+                raise RuntimeError(f"NOT_ENOUGH_PICTURES: more than {MAX_REUSE:.0%} of the shots would repeat")
         c = cands[best]
         c["left"] -= 1
         shot = {"start": a, "end": b, "line": i, "chapter": timeline[i]["chapter"], "score": round(float(s[best]), 4),
@@ -160,7 +174,8 @@ def plan(timeline, cands, year="1948", hook_s=30.0):
     scores = [s["score"] for s in shots]
     log.info("plan: %d shots, %d photos, %d film stretches, median match %.3f, %d dropped for symbols",
              len(shots), photos_used, len(shots) - photos_used, float(np.median(scores)), len(dropped))
-    return {"shots": shots, "dropped_symbols": [c.get("id") for c in dropped]}
+    log.info("%d shots reuse an earlier picture", reused)
+    return {"shots": shots, "reused": reused, "dropped_symbols": [c.get("id") for c in dropped]}
 
 
 def year_of(text):

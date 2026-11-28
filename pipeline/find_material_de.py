@@ -99,7 +99,13 @@ def photos(categories, queries, cap=450):
 def find(topic):
     q = topic.get("film_queries") or []
     cq = topic.get("commons_queries") or [topic["name"].split(":")[0], *(topic.get("wikipedia") or [])[:2]]
-    m = {"films": films(q), "photos": photos(topic.get("commons_categories") or [], cq)}
+    year, place = str(topic.get("year_label", "")), topic.get("place", "")
+    # a wide net as well (28.11: a topic's own words found too little): the country and the place in those years;
+    # Dutch Nationaal Archief photos on Commons are CC0
+    q = list(dict.fromkeys(q + [f"germany {year}", "germany rebuilding", "berlin germany"]))
+    cq = list(dict.fromkeys(cq + [f"{place} {year}", f"Germany {year}", f"Duitsland {year}", f"Deutschland {year}"]))
+    m = {"films": films(q, want=18, scan=60),
+         "photos": photos(topic.get("commons_categories") or [], cq, cap=700)}
     d = ROOT / "episodes" / topic["slug"]
     d.mkdir(parents=True, exist_ok=True)
     (d / "material.json").write_text(json.dumps(m, indent=1, ensure_ascii=False) + "\n", encoding="utf-8")

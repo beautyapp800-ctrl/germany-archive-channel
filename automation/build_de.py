@@ -62,7 +62,7 @@ def stage_prepare(slug):
             proxy = material_de.download(f["proxy"], scan / "proxy.mp4")
             ok = _clean_seconds(proxy, scan / "sec")
             for a, z, kf in _clean_pieces(clips.shots(proxy, scan, max_shots=60), ok, scan / "sec", refused):
-                uses = max(1, int((z - a) // 4.4))
+                uses = max(1, int((z - a) // 3.4))
                 cands.append({"kind": "film", "id": f"{f['id']}@{a:.1f}", "film_id": f["id"], "src": f["best"],
                               "start": a, "end": z, "kf": str(kf), "uses": uses,
                               "year": plan_de.year_of(f.get("date")) or plan_de.year_of(f.get("title"))})
@@ -88,7 +88,7 @@ def stage_prepare(slug):
                       "year": plan_de.year_of(p.get("date")) or plan_de.year_of(p.get("file")),
                       "size": p.get("size")})
     log.info("pictures refused by the frame check: %s", refused)
-    need = CFG_MATERIAL["min_fresh_shots_per_minute"] * secs / 60
+    need = 0.88 * len(plan_de.segments(tl))             # the planner may repeat at most 18 % of the shots
     have = sum(c.get("uses", 1) for c in cands)
     if have < need:
         # owner 22.11: a topic without enough fresh pictures is skipped in the queue (the watchdog does it on exit 3)

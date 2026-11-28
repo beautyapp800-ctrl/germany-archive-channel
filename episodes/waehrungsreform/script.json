@@ -3,7 +3,7 @@
  "title": "Währungsreform 1948: Als jeder 40 D-Mark in Westdeutschland bekam",
  "year_label": "1948",
  "place": "Westdeutschland",
- "hook_question": "Was machten Sie, als Sie plötzlich 40 D-Mark in der Hand hielten?",
+ "hook_question": "Was würden Sie tun, wenn Ihr Geld über Nacht fast wertlos wäre?",
  "intro": "Die Währungsreform im Juni 1948 brachte die Deutsche Mark nach Westdeutschland. Erleben Sie die dramatischen Tage des Umtauschs, der Verteilung und das Ende des Schwarzmarkts.",
  "hashtags": [
   "#DMark",
@@ -50,8 +50,24 @@
  ],
  "chapters": [
   {
-   "title": "Das Ende der Reichsmark",
+   "title": "Vierzig D-Mark",
    "lines": [
+    {
+     "text": "Sonntag, zwanzigster Juni neunzehnhundertachtundvierzig. Jeder bekommt vierzig D-Mark auf die Hand.",
+     "en": "Sunday, 20 June 1948. Everyone gets 40 D-Mark in hand.",
+     "look": "people queueing in a long line in a German street",
+     "tag": "40 D-MARK"
+    },
+    {
+     "text": "Das alte Geld, die Reichsmark, ist von einem Tag auf den anderen fast nichts mehr wert.",
+     "en": "The old money, the Reichsmark, is worth almost nothing from one day to the next.",
+     "look": "a hand holding old German banknotes"
+    },
+    {
+     "text": "Wie kam es dazu? Und woher kamen die neuen Scheine, von denen vorher niemand wissen durfte?",
+     "en": "How did it come to this? And where did the new notes come from, which nobody was allowed to know about?",
+     "look": "wooden crates being unloaded from a ship in a harbour"
+    },
     {
      "text": "Bis Mitte neunzehnhundertachtundvierzig war die Reichsmark das allein in Deutschland gültige Zahlungsmittel.",
      "en": "Until mid-1948, the Reichsmark was the only valid means of payment in Germany.",
@@ -341,11 +357,6 @@
      "look": "various small-denomination paper notes spread out on a flat surface"
     },
     {
-     "text": "Damit ist der erste Schritt zur neuen wirtschaftlichen Ordnung im Lande getan.",
-     "en": "With this, the first step towards the new economic order in the country has been taken.",
-     "look": "people walking past a newly opened shop with goods visible in the window"
-    },
-    {
      "text": "Genau einen Monat später erhält jede natürliche Person noch einmal weitere zwanzig D-Mark bar ausgezahlt.",
      "en": "Exactly one month later, every natural person receives another twenty D-Mark in cash.",
      "look": "a person signing a receipt at a wooden payment counter"
@@ -505,27 +516,6 @@
      "text": "Gleiches galt zu Beginn auch für die alten Briefmarken, die vorerst weiterverwendet werden durften.",
      "en": "The same applied initially to the old postage stamps, which could continue to be used for the time being.",
      "look": "close-up of old postage stamps attached to a grey envelope"
-    },
-    {
-     "text": "Schon von neunzehnhundertsechsunddreißig bis neunzehnhundertfünfundvierzig war ein gewaltiger Geldüberhang durch die Finanzierung entstanden.",
-     "en": "Already from 1936 to 1945, a massive monetary overhang had arisen through financing.",
-     "look": "historical archive footage of industrial production facilities and factory workers"
-    },
-    {
-     "text": "Die Ausgabe von Besatzungsgeld steigerte damals die Geldmenge im Lande drastisch.",
-     "en": "The issue of occupation money drastically increased the money supply in the country at that time.",
-     "look": "large piles of paper money being sorted in a dark banking hall"
-    },
-    {
-     "text": "Gleichzeitig sank das Güterangebot durch Demontagen und Einschränkungen in der landwirtschaftlichen Produktion stark ab.",
-     "en": "At the same time, the supply of goods dropped sharply due to dismantling and restrictions in agricultural production.",
-     "look": "empty shelves in a grocery store with only a few items left"
-    },
-    {
-     "text": "Weil viele Menschen und Betriebe Waren in Erwartung der Reform horteten, blieben die Regale leer.",
-     "en": "Because many people and businesses hoarded goods in anticipation of the reform, the shelves remained empty.",
-     "look": "store owner turning a closed sign on the front door of his shop",
-     "tag": "40 D-MARK"
     }
    ]
   },
@@ -700,16 +690,6 @@
      "look": "an open history book lying on a dark wooden shelf"
     },
     {
-     "text": "Forscher wie Wolfgang Benz und Hans-Ulrich Wehler beschäftigen sich eingehend mit den Hintergründen der Reform.",
-     "en": "Researchers like Wolfgang Benz and Hans-Ulrich Wehler deal in detail with the backgrounds of the reform.",
-     "look": "historians turning pages in large archive books"
-    },
-    {
-     "text": "Auch Werner Abelshauser untersucht die entscheidenden Schritte bei der Entstehung des neuen Geldes.",
-     "en": "Werner Abelshauser also examines the crucial steps during the creation of the new money.",
-     "look": "close-up of a fountain pen writing notes on paper"
-    },
-    {
      "text": "So prägt die Arbeit des amerikanischen Offiziers bis heute das finanzielle Fundament der Bundesrepublik.",
      "en": "Thus, the work of the American officer shapes the financial foundation of the Federal Republic to this day.",
      "look": "modern bank buildings seen from a low angle on a clear day"
@@ -748,37 +728,6 @@
      "text": "Diese verbleibenden Beträge zeigen das enorme Ausmaß dieser historischen und wirtschaftspolitischen Umwälzung in Nachkriegsdeutschland.",
      "en": "These remaining amounts show the enormous scale of this historical and economic policy upheaval in postwar Germany.",
      "look": "close-up of a coin being placed on a counter"
-    },
-    {
-     "text": "Die neuen Banknoten und Münzen ersetzten die alten Zahlungsmittel und beendeten die schwierige Zeit des Tauschhandels.",
-     "en": "The new banknotes and coins replaced the old means of payment and ended the difficult period of barter trade.",
-     "look": "people buying goods in a shop using paper money"
-    },
-    {
-     "text": "Die Regale in den Geschäften füllten sich nach und nach wieder mit dringend benötigten Waren für die Bevölkerung.",
-     "en": "The shelves in the shops gradually filled up again with goods urgently needed by the population.",
-     "look": "grocer arranging fresh vegetables on a wooden market stall"
-    },
-    {
-     "text": "Die wirtschaftliche Grundlage für die kommenden Jahrzehnte der Bundesrepublik Deutschland war damit erfolgreich gelegt worden.",
-     "en": "The economic basis for the coming decades of the Federal Republic of Germany had thus been successfully laid.",
-     "look": "modern factory building with workers entering the main entrance"
-    },
-    {
-     "text": "Der offiziell verwendete Name der neuen Währung knüpfte direkt an die traditionelle deutsche Währungseinheit an.",
-     "en": "The officially used name of the new currency directly tied to the traditional German currency unit.",
-     "look": "metal coin lying on a dark surface close up"
-    },
-    {
-     "text": "Zahlreiche historische Quellen dokumentieren diesen entscheidenden Wendepunkt in der deutschen Wirtschaftsgeschichte nach dem Weltkrieg.",
-     "en": "Numerous historical sources document this decisive turning point in German economic history after the world war.",
-     "look": "historian turning pages of an old document in a library"
-    },
-    {
-     "text": "Bis zum Stichtag am einunddreißigsten August zweitausendsechsundzwanzig blieben diese Bestände in den Händen der Bürger ungetauscht.",
-     "en": "Until the deadline on 31 August 2026, these holdings remained unexchanged in the hands of citizens.",
-     "look": "safe opened in a dark room showing piles of cash",
-     "tag": "5,58 MRD. DM"
     }
    ]
   }
