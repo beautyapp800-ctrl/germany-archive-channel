@@ -25,10 +25,12 @@
   "stop-45053612112",
   "run-46191263468-1",
   "run-46204112022-1",
-  "run-46208964156-1"
+  "run-46208964156-1",
+  "run-46214810171-1"
  ],
  "topic_fails": {
   "waehrungsreform": 1,
-  "hungerwinter": 2
+  "hungerwinter": 2,
+  "mauerbau": 1
  }
 }
