@@ -1,6 +1,6 @@
 {
  "date": "2026-11-29",
- "checked_at": "2026-11-29T16:01:56Z",
+ "checked_at": "2026-11-29T16:47:18Z",
  "waiting": [
   [
    "schwarzmarkt",
@@ -10,6 +10,6 @@
  ],
  "reserve": [],
  "actions": [
-  "2 scripts ready, 2 videos missing; writing the next script"
+  "stock 1 waiting + 0 reserve; build of truemmerfrauen started"
  ]
 }
