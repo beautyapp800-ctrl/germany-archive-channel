@@ -1,6 +1,6 @@
 {
  "date": "2026-11-29",
- "checked_at": "2026-11-29T03:29:12Z",
+ "checked_at": "2026-11-29T04:29:24Z",
  "waiting": [
   [
    "waehrungsreform",
@@ -15,6 +15,6 @@
  ],
  "reserve": [],
  "actions": [
-  "stock 2 waiting + 0 reserve; build of care-pakete started"
+  "care-pakete: build failed (run 46220565277); the next topic goes first"
  ]
 }
