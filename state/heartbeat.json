@@ -1,6 +1,6 @@
 {
  "date": "2026-11-29",
- "checked_at": "2026-11-29T02:13:51Z",
+ "checked_at": "2026-11-29T02:28:56Z",
  "waiting": [
   [
    "waehrungsreform",
@@ -15,8 +15,6 @@
  ],
  "reserve": [],
  "actions": [
-  "hungerwinter skipped after 2 failed builds",
-  "stock 2 waiting + 0 reserve; build of mauerbau started",
   "1 scripts ready, 1 videos missing; writing the next script"
  ]
 }
