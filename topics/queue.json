@@ -132,7 +132,8 @@
     "relief germany",
     "food aid germany"
    ],
-   "status": "queued"
+   "status": "queued",
+   "script_fails": 1
   },
   {
    "slug": "truemmerfrauen",
