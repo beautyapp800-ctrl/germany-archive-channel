@@ -49,5 +49,12 @@
    "en": "ok"
   },
   "thumbnail": "pending: channel not verified (episodes/schwarzmarkt/thumbnail.jpg)"
+ },
+ {
+  "slug": "hungerwinter",
+  "state": "qa-failed",
+  "qa_failed": [
+   "frames"
+  ]
  }
 ]
