@@ -12,14 +12,17 @@
    "2026-11-28T22:57:46Z"
   ],
   "hungerwinter": [
-   "2026-11-28T23:58:20Z"
+   "2026-11-28T23:58:20Z",
+   "2026-11-29T00:58:35Z"
   ]
  },
  "noted": [
   "stop-45053612112",
-  "run-46191263468-1"
+  "run-46191263468-1",
+  "run-46204112022-1"
  ],
  "topic_fails": {
-  "waehrungsreform": 1
+  "waehrungsreform": 1,
+  "hungerwinter": 1
  }
 }
