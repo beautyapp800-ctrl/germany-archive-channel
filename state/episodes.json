@@ -63,5 +63,12 @@
   "qa_failed": [
    "frames"
   ]
+ },
+ {
+  "slug": "care-pakete",
+  "state": "qa-failed",
+  "qa_failed": [
+   "frames"
+  ]
  }
 ]
