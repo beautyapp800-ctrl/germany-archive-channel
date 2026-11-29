@@ -1,6 +1,6 @@
 {
  "date": "2026-11-29",
- "checked_at": "2026-11-29T04:29:24Z",
+ "checked_at": "2026-11-29T12:01:06Z",
  "waiting": [
   [
    "waehrungsreform",
@@ -15,6 +15,6 @@
  ],
  "reserve": [],
  "actions": [
-  "care-pakete: build failed (run 46220565277); the next topic goes first"
+  "slot 2026-11-29T16:00:00Z not checked, not sure about the channel: the state knows videos the list lacks: ['MGwhaaZnV30']"
  ]
 }
