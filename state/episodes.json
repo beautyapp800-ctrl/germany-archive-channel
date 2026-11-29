@@ -70,5 +70,12 @@
   "qa_failed": [
    "frames"
   ]
+ },
+ {
+  "slug": "truemmerfrauen",
+  "state": "qa-failed",
+  "qa_failed": [
+   "frames"
+  ]
  }
 ]
