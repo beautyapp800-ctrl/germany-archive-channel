@@ -1,6 +1,6 @@
 {
  "date": "2026-11-29",
- "checked_at": "2026-11-29T16:47:18Z",
+ "checked_at": "2026-11-29T17:32:26Z",
  "waiting": [
   [
    "schwarzmarkt",
@@ -10,6 +10,6 @@
  ],
  "reserve": [],
  "actions": [
-  "stock 1 waiting + 0 reserve; build of truemmerfrauen started"
+  "truemmerfrauen: build failed (run 46285955897); the next topic goes first"
  ]
 }
