@@ -1,0 +1,740 @@
+{
+ "slug": "care-pakete",
+ "title": "CARE-Pakete 1946: Was steckte wirklich im Hilfspaket aus den USA?",
+ "year_label": "1946",
+ "place": "Deutschland",
+ "hook_question": "Was ging an Bord des Frachters American Ranger am 15. Juli 1946 in Bremerhaven an Land?",
+ "intro": "Im Jahr 1946 starteten die ersten CARE-Pakete in Deutschland und brachten dringend benötigte Lebensmittel in die besetzten Zonen. Wir zeigen, wie die private Hilfsorganisation den Menschen in der Not nach dem Krieg half.",
+ "hashtags": [
+  "#CarePakete",
+  "#Nachkriegszeit",
+  "#Geschichte",
+  "#1946"
+ ],
+ "tags": [
+  "Care-Paket",
+  "1946",
+  "Deutschland",
+  "Hilfsorganisation",
+  "Lebensmittel",
+  "Besatzungszonen",
+  "Wiederaufbau",
+  "USA"
+ ],
+ "cover": {
+  "hero": "An elderly person opening a cardboard box filled with food in a ruined city",
+  "hooks": [
+   "WAS WAR DRIN?",
+   "HILFE AUS AMERIKA",
+   "DAS ERSTE PAKET"
+  ],
+  "tag": "100 MILLIONEN",
+  "stamp": "ECHT?"
+ },
+ "sources": [
+  {
+   "what": "CARE-Paket",
+   "where": "de.wikipedia.org/wiki/CARE-Paket",
+   "revision": 267817929
+  },
+  {
+   "what": "Nachkriegszeit",
+   "where": "de.wikipedia.org/wiki/Nachkriegszeit",
+   "revision": 271177115
+  },
+  {
+   "what": "Marshallplan",
+   "where": "de.wikipedia.org/wiki/Marshallplan",
+   "revision": 271097086
+  }
+ ],
+ "chapters": [
+  {
+   "title": "Die Ankunft in Bremerhaven",
+   "lines": [
+    {
+     "text": "Am fünfzehnten Juli neunzehnhundertsechsundvierzig legt der Frachter American Ranger im Hafen von Bremerhaven an.",
+     "en": "On 15 July 1946, the freighter American Ranger docks in the port of Bremerhaven.",
+     "look": "a large cargo ship docking at a harbor pier",
+     "tag": "15. JULI 1946"
+    },
+    {
+     "text": "An Bord befinden sich die allerersten CARE-Pakete für die Amerikanische Besatzungszone in Deutschland.",
+     "en": "On board are the very first CARE packages for the American occupation zone in Germany.",
+     "look": "large cardboard boxes stacked on a ship deck"
+    },
+    {
+     "text": "Nach dem Ende des Zweiten Weltkrieges sind Millionen von Menschen ohne ausreichende Nahrung.",
+     "en": "After the end of the Second World War, millions of people are without sufficient food.",
+     "look": "people walking through a heavily damaged city street"
+    },
+    {
+     "text": "Es fehlt an allem: Kleidung, Medikamente und das Nötigste zum Überleben sind kaum noch vorhanden.",
+     "en": "Everything is lacking: clothing, medicines, and the bare necessities for survival are barely available.",
+     "look": "empty market stalls and people waiting in line"
+    },
+    {
+     "text": "Die Städte sind stark zerstört, und die Infrastruktur liegt nach den Kriegsjahren am Boden.",
+     "en": "The cities are heavily destroyed, and the infrastructure is shattered after the war years.",
+     "look": "ruined buildings and rubble blocking a road"
+    },
+    {
+     "text": "Zusätzlich müssen sehr viele Flüchtlinge aus den ehemals deutschen Gebieten versorgt werden.",
+     "en": "In addition, very many refugees from the formerly German territories must be provided for.",
+     "look": "groups of people carrying bundles and suitcases on a road"
+    },
+    {
+     "text": "Die Besatzungsmächte kämpfen mit riesigen Problemen bei der Versorgung der hungernden Bevölkerung.",
+     "en": "The occupying powers struggle with huge problems in supplying the starving population.",
+     "look": "officials looking at documents in an office"
+    },
+    {
+     "text": "Aus diesem Grund gründeten amerikanische Wohlfahrtsverbände im November neunzehnhundertfünfundvierzig die Organisation CARE.",
+     "en": "For this reason, American welfare associations founded the CARE organization in November 1945.",
+     "look": "people sitting around a table having a meeting"
+    },
+    {
+     "text": "Die meisten dieser ersten Pakete, die jetzt in Bremerhaven ankommen, wurden von US-Bürgern an Verwandte geschickt.",
+     "en": "Most of these first packages arriving now in Bremerhaven were sent by US citizens to relatives.",
+     "look": "people sorting parcels in a warehouse"
+    },
+    {
+     "text": "Es sind private Hilfssendungen, die den Menschen in der Not konkret zur Seite stehen sollen.",
+     "en": "These are private relief shipments meant to help the people in need in a concrete way.",
+     "look": "close-up of hands opening a cardboard box"
+    },
+    {
+     "text": "Diese erste Schiffsladung bildet den Beginn einer beispiellosen Welle von Hilfsprogrammen für Europa.",
+     "en": "This first shipload marks the beginning of an unprecedented wave of aid programs for Europe.",
+     "look": "workers unloading crates from a ship with cranes"
+    }
+   ]
+  },
+  {
+   "title": "Gründung von CARE",
+   "lines": [
+    {
+     "text": "Die Regale in den zerstörten Städten waren leer und die Not im Alltag wuchs von Tag zu Tag.",
+     "en": "The shelves in the destroyed cities were empty, and the hardship in daily life grew day by day.",
+     "look": "empty market stalls with broken wooden boards on a city square"
+    },
+    {
+     "text": "Um diesen Hunger zu bekämpfen, handelten die Menschen in den vereinigten Staaten von Amerika sehr schnell.",
+     "en": "To combat this hunger, the people in the United States of America acted very quickly.",
+     "look": "historic black and white footage of a busy harbor with cargo ships"
+    },
+    {
+     "text": "Am siebten und zwanzigsten November neunzehnhundertfünfundvierzig schlossen sich genau zweiundzwanzig Wohlfahrtsverbände zusammen.",
+     "en": "On 27 November 1945, exactly 22 welfare organizations joined together.",
+     "look": "a group of men sitting around a large conference table discussing papers",
+     "tag": "22 VERBÄNDE"
+    },
+    {
+     "text": "In den Vereinigten Staaten gründeten diese Organisationen gemeinsam die private Hilfsorganisation für die leidende Bevölkerung.",
+     "en": "In the United States, these organizations jointly founded the private relief organization for the suffering population.",
+     "look": "people signing documents with fountain pens in a bright office room"
+    },
+    {
+     "text": "Der offizielle Name dieser neuen Initiative lautete Cooperative for American Remittances to Europe.",
+     "en": "The official name of this new initiative was Cooperative for American Remittances to Europe.",
+     "look": "a close-up shot of an old typewriter typing capital letters on paper"
+    },
+    {
+     "text": "Daraus entstand die weltbekannte Kurzform, die bis heute Millionen von Menschen ein Begriff ist.",
+     "en": "From this emerged the world-famous abbreviation that has been familiar to millions of people to this day.",
+     "look": "stamped capital letters on a shipping label attached to a cardboard box"
+    },
+    {
+     "text": "Die Aufgabe dieser Gemeinschaft bestand darin, die dringend benötigten Hilfsaktionen für ganz Europa zu koordinieren.",
+     "en": "The task of this community was to coordinate the urgently needed relief operations for the whole of Europe.",
+     "look": "large wall maps marked with pins and shipping routes in an office"
+    },
+    {
+     "text": "Zusätzlich unterstützte auch das amerikanische Militär diese wichtige Arbeit direkt vor Ort.",
+     "en": "Additionally, the American military also directly supported this important work on site.",
+     "look": "soldiers in uniform loading heavy wooden crates into a military truck"
+    },
+    {
+     "text": "Aus den eigenen Beständen stellte die Armee damals zwei Millionen achthunderttausend Armeerationspakete bereit.",
+     "en": "From its own stocks, the army provided two million eight hundred thousand army ration packages back then.",
+     "look": "stacks of olive-drab military ration boxes piled high in a warehouse"
+    },
+    {
+     "text": "Diese überschüssigen Vorräte bildeten die absolute Grundlage für die allerersten Lebensmittellieferungen in die betroffenen Regionen.",
+     "en": "These surplus supplies formed the absolute basis for the very first food deliveries to the affected regions.",
+     "look": "workers opening military supply crates with crowbars in a large storage hall"
+    }
+   ]
+  },
+  {
+   "title": "Hilfe der US-Armee",
+   "lines": [
+    {
+     "text": "Auch die amerikanische Armee beteiligte sich an den grossen Hilfsaktionen für die hungernden Menschen in Europa.",
+     "en": "The American army also participated in the major relief operations for the starving people in Europe.",
+     "look": "american soldiers unloading crates from a military truck"
+    },
+    {
+     "text": "Sie stellte aus ihren eigenen Depots eine enorme Menge an Verpflegung für die bedürftige Zivilbevölkerung zur Verfügung.",
+     "en": "It made an enormous amount of provisions available from its own depots for the needy civilian population.",
+     "look": "stacked cardboard boxes and military crates in a warehouse"
+    },
+    {
+     "text": "Durch das Ende des Krieges wurden diese Bestände auf einen Schlag völlig überflüssig.",
+     "en": "Due to the end of the war, these supplies suddenly became completely superfluous.",
+     "look": "empty military storage facility with wooden pallets"
+    },
+    {
+     "text": "Die US-Armee entschied sich jedoch dazu, diese überschüssigen Rationen nicht einfach zu vernichten oder einzulagern.",
+     "en": "However, the US army decided not to simply destroy or store these surplus rations.",
+     "look": "officers looking at documents and supply lists in an office"
+    },
+    {
+     "text": "Stattdessen bildeten genau diese Depots die allererste Grundlage für die beginnenden Lebensmittellieferungen nach Deutschland.",
+     "en": "Instead, exactly these depots formed the very first basis for the beginning food deliveries to Germany.",
+     "look": "workers loading food packages onto the back of a large truck"
+    },
+    {
+     "text": "In den zerstörten Städten warteten die Familien unterdessen sehnsüchtig auf jede Form von nahrhafter Unterstützung.",
+     "en": "In the destroyed cities, families meanwhile waited longingly for every form of nutritious support.",
+     "look": "people standing outside ruined residential buildings in a city"
+    },
+    {
+     "text": "Die Not war in den besetzten Gebieten nach dem Ende der Kampfhandlungen überall unvorstellbar gross.",
+     "en": "The hardship in the occupied zones after the end of hostilities was unimaginably great everywhere.",
+     "look": "rubble-filled streets with walking citizens in winter coats"
+    },
+    {
+     "text": "Viele Menschen hatten keinen Zugang zu geregelten Mahlzeiten oder ausreichenden Vorratskammern.",
+     "en": "Many people had no access to regular meals or sufficient pantries.",
+     "look": "an empty kitchen table with an old ceramic plate"
+    },
+    {
+     "text": "Die amerikanischen Armeeverpackungen brachten daher erstmals wieder wertvolle Kalorien direkt in die Haushalte.",
+     "en": "The American army packages therefore brought valuable calories directly into the households for the first time again.",
+     "look": "a woman opening a food package on a simple wooden table"
+    },
+    {
+     "text": "So half dieser militärische Rückhalt den Menschen dabei, die schwerste Zeit der Nachkriegsperiode überhaupt zu überstehen.",
+     "en": "Thus, this military backing helped people to survive the hardest time of the post-war period at all.",
+     "look": "family members sharing a simple meal together indoors"
+    }
+   ]
+  },
+  {
+   "title": "Freigabe der Zonen",
+   "lines": [
+    {
+     "text": "Nach dem Ende des zweiten Weltkrieges gab es in ganz Europa grosse Not und einen Mangel an allem.",
+     "en": "After the end of the Second World War, there was great hardship and a lack of everything across Europe.",
+     "look": "people walking past ruined houses in a destroyed city"
+    },
+    {
+     "text": "Milch, Fleisch und andere wichtige Lebensmittel fehlten den Menschen in den besetzten Gebieten fast überall.",
+     "en": "Milk, meat, and other important foods were missing for the people in the occupied zones almost everywhere.",
+     "look": "empty market stalls with no goods on them"
+    },
+    {
+     "text": "Das generelle Verbot, Hilfslieferungen nach Deutschland zu senden, dauerte nicht mehr lange und endete im Dezember neunzehnhundertfünfundvierzig.",
+     "en": "The general ban on sending relief supplies to Germany did not last much longer and ended in December 1945.",
+     "look": "a closed wooden border gate on a road"
+    },
+    {
+     "text": "Im Sommer des darauffolgenden Jahres öffneten sich schliesslich die ersten Wege für die lebenswichtigen Hilfspakete.",
+     "en": "In the summer of the following year, the first paths for the vital relief packages finally opened.",
+     "look": "postal workers sorting large cardboard boxes in a warehouse"
+    },
+    {
+     "text": "Wenige Wochen später folgte der nächste wichtige Schritt für die betroffene Bevölkerung in den anderen Regionen.",
+     "en": "A few weeks later, the next important step for the affected population in the other regions followed.",
+     "look": "people looking at papers and shipping documents on a table"
+    },
+    {
+     "text": "Vom einundzwanzigsten Juni neunzehnhundertsechsundvierzig an durften die Sendungen auch in die britische Besatzungszone gesandt werden.",
+     "en": "From 21 June 1946, the shipments were also allowed to be sent to the British occupation zone.",
+     "look": "postal employees loading boxes onto the back of a truck"
+    },
+    {
+     "text": "Ein paar Monate darauf weiteten die Helfer das Programm auf den nächsten Bereich des geteilten Landes aus.",
+     "en": "A few months later, the helpers expanded the program to the next area of the divided country.",
+     "look": "a large map of Europe with different zones marked on it"
+    },
+    {
+     "text": "Die ersten dieser Sendungen trafen schliesslich im Juli neunzehnhundertsechsundvierzig an Bord eines Frachters in Bremerhaven ein.",
+     "en": "The first of these shipments finally arrived in July 1946 on board a freighter in Bremerhaven.",
+     "look": "cargo boxes being unloaded from a ship with a crane"
+    },
+    {
+     "text": "Meistens wurden diese ersten Hilfsgüter direkt von Bürgern in den Vereinigten Staaten an ihre Verwandten verschickt.",
+     "en": "Mostly, these first relief goods were sent directly by citizens in the United States to their relatives.",
+     "look": "a person holding a letter and a small parcel in a room"
+    }
+   ]
+  },
+  {
+   "title": "Die Französische Zone",
+   "lines": [
+    {
+     "text": "Ab Dezember neunzehnhundertsechsundvierzig war der Versand von CARE-Paketen auch in die Französische Besatzungszone möglich.",
+     "en": "From December 1946, the shipping of CARE packages was also possible into the French occupation zone.",
+     "look": "a snowy border checkpoint with wooden barriers and French flags"
+    },
+    {
+     "text": "Damit waren nun die drei westlichen Besatzungszonen für die dringend benötigten Hilfslieferungen erreichbar.",
+     "en": "Thus, the three western occupation zones were now reachable for the urgently needed relief supplies.",
+     "look": "a map of occupied Germany showing three western zones marked with colors"
+    },
+    {
+     "text": "Millionen von Menschen litten in dieser Zeit weiterhin unter schwerer Not und großen Entbehrungen.",
+     "en": "Millions of people continued to suffer from severe hardship and great deprivation during this time.",
+     "look": "exhausted people waiting in a long line on a ruined street"
+    },
+    {
+     "text": "Die wirtschaftliche Lage im ganzen Land blieb äußerst angespannt und die Versorgung war schwierig.",
+     "en": "The economic situation in the entire country remained extremely tense and the supply was difficult.",
+     "look": "empty market stalls with no goods on wooden boards"
+    },
+    {
+     "text": "Die Menschen in den Städten und Dörfern warteten sehnsüchtig auf Hilfe von außen.",
+     "en": "The people in the cities and villages waited longingly for help from outside.",
+     "look": "women looking out of a broken window of a damaged house"
+    },
+    {
+     "text": "Jedes einzelne Paket brachte lebenswichtige Nahrungsmittel direkt zu den hungernden Familien.",
+     "en": "Every single package brought vital foodstuffs directly to the starving families.",
+     "look": "hands opening a cardboard box filled with food cans and bags"
+    },
+    {
+     "text": "Im März neunzehnhundertsiebenundvierzig begann die Organisation damit, eigene Pakete zu schnüren.",
+     "en": "In March 1947, the organization began to pack its own packages.",
+     "look": "workers in a large warehouse packing cardboard boxes by hand"
+    },
+    {
+     "text": "Ein solches Paket enthielt unter anderem Rindfleisch in Kraftbrühe, Steaks und feine Leber.",
+     "en": "Such a package contained, among other things, beef in bouillon, steaks, and fine liver.",
+     "look": "various metal cans and food items arranged on a simple wooden table"
+    },
+    {
+     "text": "Auch Speck, Margarine und Schweineschmalz gehörten zur reichhaltigen Standard-Ausstattung dazu.",
+     "en": "Bacon, margarine, and lard were also part of the rich standard equipment.",
+     "look": "blocks of fat and wrapped bacon in a cardboard box"
+    },
+    {
+     "text": "Süßigkeiten wie Zucker, Honig und Schokolade waren ebenfalls in großer Menge enthalten.",
+     "en": "Sweets like sugar, honey, and chocolate were also included in large quantities.",
+     "look": "bars of chocolate and bags of white sugar on a table"
+    },
+    {
+     "text": "Dazu kamen Rosinen, Aprikosen-Konserven sowie Eipulver und Vollmilch-Pulver für den täglichen Bedarf.",
+     "en": "In addition came raisins, canned apricots, as well as egg powder and whole milk powder for daily needs.",
+     "look": "cans of fruit and small packages of powder next to each other"
+    },
+    {
+     "text": "Abgerundet wurde der Inhalt durch zwei Pfund Kaffee, der damals sehr wertvoll war.",
+     "en": "The contents were rounded off by two pounds of coffee, which was very valuable at the time.",
+     "look": "a person holding a package of coffee beans in a kitchen"
+    }
+   ]
+  },
+  {
+   "title": "Neue Standard-Pakete ab 1947",
+   "lines": [
+    {
+     "text": "Im März neunzehnhundertsiebenundvierzig änderte sich die Zusammenstellung der amerikanischen Hilfslieferungen für die hungernde Bevölkerung in Europa grundlegend.",
+     "en": "In March 1947, the composition of American relief supplies for the starving population in Europe changed fundamentally.",
+     "look": "people sorting cardboard boxes in a warehouse"
+    },
+    {
+     "text": "Die Hilfsorganisation CARE begann in diesem Monat damit, Pakete zu verschicken, deren Inhalt die Organisation selbst zusammengestellt hatte.",
+     "en": "The relief organization CARE began in this month to send packages whose contents the organization had put together itself.",
+     "look": "workers packing goods into cardboard boxes on a long table"
+    },
+    {
+     "text": "Diese neuen standardisierten Pakete brachten den Menschen im zerstörten Nachkriegseuropa deutlich mehr Lebensmittel als die vorherigen Sendungen.",
+     "en": "These new standardized packages brought the people in destroyed post-war Europe significantly more food than the previous shipments.",
+     "look": "close-up of canned goods and food items on a wooden table"
+    },
+    {
+     "text": "Besonders bei den Grundnahrungsmitteln gab es in den Kartons nun einen spürbaren Zuwachs an lebenswichtigen Nährstoffen für den Alltag.",
+     "en": "Especially regarding basic foods, there was now a noticeable increase in vital nutrients for everyday life in the cartons.",
+     "look": "stacks of heavy cardboard boxes piled up in a room"
+    },
+    {
+     "text": "Die Organisation achtete bei den neu zusammengestellten Kisten gezielt auf eine noch reichhaltigere und energiereichere Versorgung der Familien.",
+     "en": "The organization specifically paid attention to an even richer and more energy-dense supply for families in the newly compiled boxes.",
+     "look": "people opening large cardboard boxes with food in a simple kitchen"
+    },
+    {
+     "text": "Werfen wir einen genaueren Blick auf den Inhalt dieser Hilfssendungen, die damals direkt in die Haushalte der Menschen gelangten.",
+     "en": "Let us take a closer look at the contents of these relief shipments that reached people's households directly back then.",
+     "look": "hands unpacking tins and packages from a cardboard box"
+    },
+    {
+     "text": "In den Kartons befanden sich ab dem Frühjahr des Jahres neunzehnhundertsiebenundvierzig deutlich mehr Fleischprodukte als in den früheren Sendungen.",
+     "en": "Starting in the spring of the year 1947, the cartons contained significantly more meat products than the earlier shipments.",
+     "look": "cans of meat and other provisions arranged on a table"
+    },
+    {
+     "text": "Auch der Anteil an wertvollen Fetten und verschiedenen Milchprodukten wurde für die Empfänger in den besetzten Zonen kräftig erhöht.",
+     "en": "The share of valuable fats and various dairy products was also strongly increased for recipients in the occupied zones.",
+     "look": "blocks of fat and bags of milk powder placed on a cloth"
+    },
+    {
+     "text": "Zusätzlich packten die Helfer reichlich Kohlenhydrate in die schweren Kartons, um den großen Mangel vor Ort wirksam zu lindern.",
+     "en": "Additionally, the helpers packed plenty of carbohydrates into the heavy cartons to effectively alleviate the great shortage on site.",
+     "look": "bags of sugar and flour stacked next to each other"
+    },
+    {
+     "text": "Jedes einzelne dieser neu konzipierten Hilfspakete brachte eine enorm hohe Energiemenge direkt zu den bedürftigen Familien.",
+     "en": "Every single one of these newly designed relief packages brought an enormously high amount of energy directly to the needy families.",
+     "look": "family members looking happily at food items on a table"
+    }
+   ]
+  },
+  {
+   "title": "Fleisch und Fleischprodukte",
+   "lines": [
+    {
+     "text": "Nach dem Krieg fehlten in den zerstörten Städten Nahrungsmittel und wichtige Hilfsgüter für die hungernden Menschen in Deutschland.",
+     "en": "After the war, food and important relief supplies for the starving people in Germany were missing in the destroyed cities.",
+     "look": "ruined buildings and rubble in a German city street"
+    },
+    {
+     "text": "Diese Hilfslieferungen sollten die tägliche Ernährung der Bevölkerung spürbar verbessern und enthielten deutlich mehr Fleisch und Fette.",
+     "en": "These relief supplies were intended to noticeably improve the daily diet of the population and contained significantly more meat and fats.",
+     "look": "people opening relief packages at a wooden table indoors"
+    },
+    {
+     "text": "Ein solches Paket brachte damals eine enorme Energiemenge von ungefähr vierzigtausend Kilokalorien direkt in die Haushalte.",
+     "en": "Such a package brought back then an enormous amount of energy of approximately 40,000 kilocalories directly into households.",
+     "look": "various food items spread out on a simple wooden kitchen table",
+     "tag": "40.000 KCAL"
+    },
+    {
+     "text": "Zum Fleischsortiment gehörte ab dem März neunzehnhundertsiebenundvierzig genau ein Pfund Rindfleisch in einer herzhaften Kraftbrühe.",
+     "en": "Starting in March 1947, the meat assortment included exactly one pound of beef in a hearty bouillon.",
+     "look": "a close-up of a metal food can on a table"
+    },
+    {
+     "text": "Ebenfalls in die Kisten gepackt wurden jeweils ein Pfund Steaks sowie ein Pfund Nieren für die Versorgung.",
+     "en": "Also packed into the boxes were one pound of steaks and one pound of kidneys for supply.",
+     "look": "hands unpacking meat cans from a cardboard box"
+    },
+    {
+     "text": "Zusätzlich fanden die Helfer Platz für ein halbes Pfund frische Leber in den sorgfältig zusammengestellten Kartons.",
+     "en": "Additionally, the helpers found space for half a pound of fresh liver in the carefully compiled cartons.",
+     "look": "a person holding a canned food item in a kitchen"
+    },
+    {
+     "text": "Ein halbes Pfund Corned Beef ergänzte das Angebot an tierischen Produkten für die Familien in den Besatzungszonen.",
+     "en": "Half a pound of corned beef supplemented the range of animal products for families in the occupation zones.",
+     "look": "stacked tin cans on a shelf in a pantry"
+    },
+    {
+     "text": "Als besonderes Fleisch zum Mittagessen wanderten dreiviertel Pfund Prem in das standardisierte Paket aus Amerika.",
+     "en": "As a special meat for lunch, three-quarters of a pound of Prem went into the standardized package from America.",
+     "look": "a person opening a rectangular meat tin with a key"
+    },
+    {
+     "text": "Ein halbes Pfund Speck rundete die fleischhaltigen Lebensmittel in den schweren Hilfssendungen schließlich ab.",
+     "en": "Half a pound of bacon finally rounded off the meat-containing foods in the heavy relief shipments.",
+     "look": "slices of bacon on a small white plate on a table"
+    },
+    {
+     "text": "Diese reichhaltigen Lebensmittelspenden halfen den Menschen in Deutschland dabei, die schwere Zeit nach dem Krieg zu überstehen.",
+     "en": "These rich food donations helped the people in Germany to survive the difficult time after the war.",
+     "look": "family members looking gratefully at unpacked food packages"
+    }
+   ]
+  },
+  {
+   "title": "Fett und Milchprodukte",
+   "lines": [
+    {
+     "text": "Zur normalen Ausstattung der Pakete gehörten auch Fette und verschiedene Milchprodukte für die Menschen in den zerstörten Städten.",
+     "en": "The normal equipment of the packages also included fats and various dairy products for the people in the destroyed cities.",
+     "look": "people walking past ruined buildings in a city street"
+    },
+    {
+     "text": "Die Standard-Ausstattung umfasste im März neunzehnhundertsiebenundvierzig genau zwei Pfund Margarine für den täglichen Bedarf.",
+     "en": "In March 1947, the standard equipment included exactly two pounds of margarine for daily needs.",
+     "look": "a close-up of packaged margarine blocks on a wooden table"
+    },
+    {
+     "text": "Zusätzlich packten die Helfer ein Pfund Schweineschmalz in die schweren Kartons für die Familien in den Besatzungszonen.",
+     "en": "Additionally, the helpers packed one pound of lard into the heavy cartons for the families in the occupation zones.",
+     "look": "hands opening a cardboard box filled with food supplies"
+    },
+    {
+     "text": "Auch für die Versorgung mit Milchprodukten war in diesen großen amerikanischen Hilfssendungen bestens gesorgt.",
+     "en": "Provision for the supply of dairy products was also very well made in these large American relief shipments.",
+     "look": "a person holding a tin container in a modest kitchen"
+    },
+    {
+     "text": "Als wertvolle Milchprodukte enthielt das Paket unter anderem ein halbes Pfund feines Eipulver.",
+     "en": "As valuable dairy products, the package contained, among other things, half a pound of fine egg powder.",
+     "look": "a small packet of powder sitting on a kitchen table"
+    },
+    {
+     "text": "Zusätzlich enthielt das CARE-Paket jeweils zwei Pfund Vollmilch-Pulver für den bitter nötigen Nachschub.",
+     "en": "Additionally, the CARE package contained two pounds of whole milk powder each for the bitterly needed replenishment.",
+     "look": "a person pouring milk powder from a small bag into a bowl"
+    },
+    {
+     "text": "Diese sorgfältig zusammengestellten Lebensmittel brachten wichtige Kalorien direkt in die Haushalte der hungernden Bevölkerung.",
+     "en": "These carefully compiled foods brought important calories directly into the households of the starving population.",
+     "look": "family members sitting around a kitchen table looking at food"
+    },
+    {
+     "text": "Die dringend benötigten Fette halfen den Menschen beim Überleben in der schweren Nachkriegszeit.",
+     "en": "The urgently needed fats helped people survive in the difficult post-war period.",
+     "look": "an elderly person opening a package with food in a room"
+    },
+    {
+     "text": "Viele Familien in den Städten warteten sehnsüchtig auf diese wertvollen Hilfslieferungen aus den Vereinigten Staaten.",
+     "en": "Many families in the cities waited longingly for these valuable relief supplies from the United States.",
+     "look": "people standing by a window looking out onto a street"
+    },
+    {
+     "text": "Die weltweite Organisation half mit solchen Aktionen den Menschen über die größte Not hinweg.",
+     "en": "The worldwide organization helped people overcome the greatest hardship with such actions.",
+     "look": "historical archive footage of relief workers handling supplies"
+    }
+   ]
+  },
+  {
+   "title": "Süßungsmittel und Genussmittel",
+   "lines": [
+    {
+     "text": "Nach dem Ende des Zweiten Weltkrieges herrschte in vielen zerstörten Städten große Not und akuter Mangel an lebenswichtigen Gütern.",
+     "en": "After the end of the Second World War, great hardship and an acute shortage of vital goods prevailed in many destroyed cities.",
+     "look": "ruined buildings and rubble in a heavily damaged city street"
+    },
+    {
+     "text": "Um den Menschen in dieser schweren Zeit zu helfen, schickten die Helfer aus Amerika reich gefüllte Kartons über den Ozean.",
+     "en": "To help the people in this difficult time, helpers from America sent richly filled cartons across the ocean.",
+     "look": "hands packing boxes with food in a warehouse"
+    },
+    {
+     "text": "Neben deftigen Fleischwaren und wertvollen Fetten befanden sich auch wichtige Nährstoffe für den täglichen Bedarf in den Paketen.",
+     "en": "Besides hearty meat products and valuable fats, the packages also contained important nutrients for daily needs.",
+     "look": "close-up of canned food and packages on a wooden table"
+    },
+    {
+     "text": "Für die süße Abwechslung auf dem Tisch sorgten dabei ganz konkrete Mengen an Zucker und Honig.",
+     "en": "Specific amounts of sugar and honey provided sweet variety on the table.",
+     "look": "a woman opening a paper bag of sugar in a modest kitchen"
+    },
+    {
+     "text": "Auch für den besonderen Genuss war in den Hilfslieferungen aus den Vereinigten Staaten bestens gesorgt.",
+     "en": "The relief supplies from the United States also provided well for special enjoyment.",
+     "look": "a smiling child holding a small chocolate bar in a room"
+    },
+    {
+     "text": "Genau ein Pfund Schokolade steckte als süße Gabe für die Menschen in der Kiste.",
+     "en": "Exactly one pound of chocolate was included as a sweet treat for the people in the box.",
+     "look": "a person breaking a large bar of dark chocolate into pieces"
+    },
+    {
+     "text": "Als wertvolle Genussmittel und Geschmacksträger fanden die Empfänger außerdem zwei Pfund feinen Kaffee in ihrer Zuteilung.",
+     "en": "As valuable luxury foods and flavor enhancers, recipients also found two pounds of fine coffee in their allotment.",
+     "look": "a person opening a sealed package of coffee beans"
+    },
+    {
+     "text": "Die Zusammensetzung wurde durch fruchtige Komponenten perfekt ergänzt, die den Alltag etwas aufhellten.",
+     "en": "The composition was perfectly complemented by fruity components that brightened up everyday life somewhat.",
+     "look": "jars of canned fruit sitting on a simple kitchen shelf"
+    },
+    {
+     "text": "Dazu gehörten genau ein Pfund getrocknete Rosinen sowie ein Pfund leckere Aprikosen-Konserven.",
+     "en": "These included exactly one pound of dried raisins as well as one pound of delicious canned apricots.",
+     "look": "a bowl filled with dark raisins and canned fruit next to it"
+    },
+    {
+     "text": "Diese sorgfältig ausgewählten Lebensmittel brachten den bedürftigen Familien ein Stück Normalität und neue Lebenskraft zurück.",
+     "en": "These carefully selected foods brought a piece of normality and new vitality back to the needy families.",
+     "look": "a family sitting together at a table looking at unpacked food supplies",
+     "tag": "GENUSSMITTEL"
+    }
+   ]
+  },
+  {
+   "title": "Bilanz in Westdeutschland",
+   "lines": [
+    {
+     "text": "Fast zehn Millionen CARE-Pakete erreichten im Laufe der Jahre Westdeutschland.",
+     "en": "Almost ten million CARE packages reached West Germany over the years.",
+     "look": "cardboard boxes stacked in a large warehouse"
+    },
+    {
+     "text": "Diese Hilfslieferungen kamen zwischen neunzehnhundertsechsundvierzig und neunzehnhundertsechzig an.",
+     "en": "These relief supplies arrived between 1946 and 1960.",
+     "look": "people unloading cardboard packages from a truck"
+    },
+    {
+     "text": "Die Hilfe verteilte sich über einen langen Zeitraum in das Land.",
+     "en": "The aid was distributed across the country over a long period.",
+     "look": "a delivery truck driving through a ruined city street"
+    },
+    {
+     "text": "Ein ganz wichtiger Teil dieser Kartons ging direkt in die geteilte Stadt.",
+     "en": "A very important part of these cartons went directly to the divided city.",
+     "look": "an aerial view of a heavily destroyed urban area"
+    },
+    {
+     "text": "Allein drei Millionen Pakete wurden nach West-Berlin geschickt.",
+     "en": "Three million packages alone were sent to West Berlin.",
+     "look": "women carrying heavy cardboard boxes through rubble"
+    },
+    {
+     "text": "Dort herrschte im Alltag eine besonders große Not bei den Menschen.",
+     "en": "There, people faced particularly great hardship in their daily lives.",
+     "look": "families standing in line outdoors waiting for rations"
+    },
+    {
+     "text": "Ein großer Teil dieser lebenswichtigen Sendungen kam auf einem außergewöhnlichen Weg an.",
+     "en": "A large part of these vital shipments arrived via an extraordinary route.",
+     "look": "large cargo airplanes flying low in the sky"
+    },
+    {
+     "text": "In den Jahren neunzehnhundertachtundvierzig und neunzehnhundertneunundvierzig lief eine massive Aktion an.",
+     "en": "In the years 1948 and 1949, a massive operation started.",
+     "look": "heavy transport aircraft landing on a concrete runway"
+    },
+    {
+     "text": "Die Hilfsgüter wurden damals über die Berliner Luftbrücke transportiert.",
+     "en": "The relief supplies were transported via the Berlin Airlift back then.",
+     "look": "workers quickly unloading cargo from a large airplane"
+    },
+    {
+     "text": "So erreichten die Kartons trotz der schwierigen Blockade die bedürftigen Familien.",
+     "en": "Thus, the cartons reached the needy families despite the difficult blockade.",
+     "look": "people opening a food package together in a small room"
+    },
+    {
+     "text": "Jedes einzelne Paket brachte echte Hilfe in die Wohnungen der Stadt.",
+     "en": "Every single package brought real help into the homes of the city.",
+     "look": "cans and food items spread out on a wooden table"
+    },
+    {
+     "text": "Die Amerikaner unterstützten die Bevölkerung in dieser harten Nachkriegszeit nachhaltig.",
+     "en": "The Americans sustainably supported the population during this hard post-war period.",
+     "look": "empty cardboard boxes piled up after being unpacked",
+     "tag": "10 MIO. PAKETE"
+    }
+   ]
+  },
+  {
+   "title": "Gesamtzahl in Europa",
+   "lines": [
+    {
+     "text": "Nach dem Ende des zweiten Weltkrieges liefen in den vereinigten Staaten amerikanische Hilfsprogramme an.",
+     "en": "After the end of the Second World War, American aid programs started in the United States.",
+     "look": "black and white archival footage of cargo ships in an American harbor"
+    },
+    {
+     "text": "Insgesamt einhundert Millionen CARE-Pakete wurden im Laufe der Zeit in ganz Europa verteilt.",
+     "en": "A total of one hundred million CARE packages were distributed across Europe over time.",
+     "look": "piles of cardboard boxes stacked high inside a large warehouse",
+     "tag": "100 MIO PAKETE"
+    },
+    {
+     "text": "Diese Hilfslieferungen starteten im Rahmen dieser großen humanitären Aktionen für die Bevölkerung.",
+     "en": "These relief supplies started as part of these major humanitarian actions for the population.",
+     "look": "people opening large cardboard boxes in a modest room"
+    },
+    {
+     "text": "CARE entwickelte sich im Laufe der Jahrzehnte zu einer der größten privaten Hilfsorganisationen der Welt.",
+     "en": "Over the decades, CARE developed into one of the largest private relief organizations in the world.",
+     "look": "modern office building exterior with a sign of a humanitarian organization"
+    },
+    {
+     "text": "Früher verschickten die Menschen diese berühmten Pakete mit wertvollen Lebensmitteln.",
+     "en": "In the past, people sent these famous packages with valuable foodstuffs.",
+     "look": "close-up of hands tying a string around a heavy cardboard box"
+    },
+    {
+     "text": "Heute leistet die Nichtregierungsorganisation stattdessen moderne Nothilfe und Entwicklungszusammenarbeit.",
+     "en": "Today, the non-governmental organization instead provides modern emergency aid and development cooperation.",
+     "look": "aid workers handing out supplies to people in a developing country"
+    },
+    {
+     "text": "Dazu arbeitet die Organisation in enger Abstimmung mit lokalen Partnerorganisationen zusammen.",
+     "en": "To this end, the organization works in close coordination with local partner organizations.",
+     "look": "several people sitting around a table looking at maps and documents"
+    },
+    {
+     "text": "Weltweit werden solche Projekte gegenwärtig in über einhundert Ländern umgesetzt.",
+     "en": "Worldwide, such projects are currently implemented in over one hundred countries.",
+     "look": "panoramic view of a rural village with simple houses"
+    },
+    {
+     "text": "Dabei arbeiten vor Ort überwiegend einheimische Mitarbeiterinnen und Mitarbeiter für die Hilfsorganisation.",
+     "en": "Local employees mostly work on site for the relief organization.",
+     "look": "men and women working together distributing medical supplies"
+    },
+    {
+     "text": "Ein zentrales Anliegen der Organisation ist vor allem die globale Armutsminderung.",
+     "en": "A central concern of the organization is above all the global reduction of poverty.",
+     "look": "poor children smiling in front of a modest brick building"
+    },
+    {
+     "text": "Zudem setzt sich die Organisation konsequent für die Gleichstellung der Geschlechter ein.",
+     "en": "In addition, the organization consistently advocates for gender equality.",
+     "look": "women attending a workshop sitting together in a bright room"
+    }
+   ]
+  },
+  {
+   "title": "Wandel der Organisation",
+   "lines": [
+    {
+     "text": "Heute verschickt die Organisation keine klassischen Pakete mehr wie in der damaligen schweren Nachkriegszeit.",
+     "en": "Today, the organization no longer sends classic packages like in the difficult post-war period back then.",
+     "look": "modern office building with people working at desks and computers"
+    },
+    {
+     "text": "Stattdessen leistet die bekannte Nichtregierungsorganisation heute eine völlig andere Form der weltweiten humanitären Hilfe.",
+     "en": "Instead, the well-known non-governmental organization today provides a completely different form of worldwide humanitarian aid.",
+     "look": "workers in a modern warehouse loading relief supplies into transport vehicles"
+    },
+    {
+     "text": "Die moderne Nothilfe und die Entwicklungszusammenarbeit stehen im Zentrum der heutigen weltweiten Aufgaben von CARE.",
+     "en": "Modern emergency aid and development cooperation are at the center of CARE's global tasks today.",
+     "look": "aid workers showing agricultural tools to local farmers in a rural area"
+    },
+    {
+     "text": "Dazu setzt die Organisation in über einhundert Ländern zahlreiche wichtige Projekte um.",
+     "en": "To this end, the organization implements numerous important projects in over one hundred countries.",
+     "look": "children sitting together in a newly built school classroom"
+    },
+    {
+     "text": "Überwiegend arbeiten einheimische Mitarbeiterinnen und Mitarbeiter direkt in den verschiedenen Projektgebieten.",
+     "en": "Predominantly, local female and male employees work directly in the various project areas.",
+     "look": "local workers smiling while building a water well in a village"
+    },
+    {
+     "text": "Darüber hinaus setzt sich CARE konsequent für die tatsächliche Gleichstellung der Geschlechter ein.",
+     "en": "In addition, CARE consistently advocates for the actual equality of the genders.",
+     "look": "group of women and men attending a training workshop together"
+    },
+    {
+     "text": "Diese weltweiten Hilfsprojekte bilden den heutigen Schwerpunkt der Organisation.",
+     "en": "These worldwide aid projects form the current focus of the organization.",
+     "look": "medical worker examining a child in a health clinic"
+    },
+    {
+     "text": "Damit knüpft die moderne Arbeit an die historischen Hilfsaktionen nach dem Ende des Krieges an.",
+     "en": "Thus, the modern work connects to the historical relief actions after the end of the war.",
+     "look": "historic black and white photo of a city in ruins next to a modern city"
+    },
+    {
+     "text": "Die historischen Quellen dokumentieren diese Entwicklung vom Lebensmittellieferanten zur globalen Hilfsorganisation.",
+     "en": "The historical sources document this development from a food supplier to a global relief organization.",
+     "look": "hands opening an old archive book with black and white photographs inside",
+     "tag": "QUELLEN"
+    }
+   ]
+  }
+ ]
+}
