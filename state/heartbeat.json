@@ -1,15 +1,20 @@
 {
  "date": "2026-11-30",
- "checked_at": "2026-11-30T03:19:08Z",
+ "checked_at": "2026-11-30T03:34:13Z",
  "waiting": [
   [
    "schwarzmarkt",
    "scheduled",
    "2026-12-06T16:00:00Z"
+  ],
+  [
+   "vertriebene",
+   "built",
+   null
   ]
  ],
  "reserve": [],
  "actions": [
-  "2 scripts ready, 2 videos missing; writing the next script"
+  "vertriebene: built but not on YouTube; upload started again"
  ]
 }
