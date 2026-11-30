@@ -84,5 +84,12 @@
   "run_id": "46341657469",
   "doubt": "the state knows videos the list lacks: ['MGwhaaZnV30']",
   "doubt_mailed": true
+ },
+ {
+  "slug": "kaefer",
+  "state": "qa-failed",
+  "qa_failed": [
+   "frames"
+  ]
  }
 ]
