@@ -1,0 +1,761 @@
+{
+ "slug": "kaefer",
+ "title": "1955: 5.000 Mark für den millionsten VW Käfer in Wolfsburg",
+ "year_label": "1955",
+ "place": "Wolfsburg",
+ "hook_question": "Wie wurde ein einfacher Wagen aus Wolfsburg für 5.000 Reichsmark zum Welterfolg?",
+ "intro": "Die Dokumentation zeigt die Geschichte des VW Käfer in Wolfsburg, den Preis von 5.000 Reichsmark und den Meilenstein des millionsten Wagens im Jahr 1955.",
+ "hashtags": [
+  "#Käfer",
+  "#Volkswagen",
+  "#Wolfsburg",
+  "#Wirtschaftswunder"
+ ],
+ "tags": [
+  "VW Käfer",
+  "Wolfsburg",
+  "1955",
+  "Volkswagenwerk",
+  "Wirtschaftswunder",
+  "Automobil",
+  "Ferdinand Porsche",
+  "Typ 1"
+ ],
+ "cover": {
+  "hero": "A shiny VW Beetle on an assembly line in Wolfsburg",
+  "hooks": [
+   "5000 MARK",
+   "MILLIONSTER WAGEN",
+   "1955 WOLFSBURG"
+  ],
+  "tag": "1.000.000 WAGEN",
+  "stamp": "GEWICHTIG!"
+ },
+ "sources": [
+  {
+   "what": "VW Käfer",
+   "where": "de.wikipedia.org/wiki/VW_Käfer",
+   "revision": 271179822
+  },
+  {
+   "what": "Volkswagenwerk Wolfsburg",
+   "where": "de.wikipedia.org/wiki/Volkswagenwerk_Wolfsburg",
+   "revision": 272573483
+  },
+  {
+   "what": "Wirtschaftswunder",
+   "where": "de.wikipedia.org/wiki/Wirtschaftswunder",
+   "revision": 269010379
+  }
+ ],
+ "chapters": [
+  {
+   "title": "Der Entwicklungsauftrag von 1934",
+   "lines": [
+    {
+     "text": "Am zweiundzwanzigsten Juni neunzehnhundertvierunddreißig erhält Ferdinand Porsche einen offiziellen Entwicklungsauftrag für den Prototyp eines sparsamen und preisgünstigen Personenkraftwagens.",
+     "en": "On 22 June 1934, Ferdinand Porsche receives an official development contract for the prototype of an economical and inexpensive passenger car.",
+     "look": "an engineer working at a drawing board with a technical blueprint and drafting tools",
+     "tag": "22. JUNI 1934"
+    },
+    {
+     "text": "Kurz zuvor hatte die Forderung nach einem günstigen Auto für die deutsche Bevölkerung im Rahmen einer großen Automobilausstellung in Berlin im Mittelpunkt gestanden.",
+     "en": "Shortly before, the demand for an affordable car for the German population had been the focus at a large car exhibition in Berlin.",
+     "look": "historic footage of visitors walking through a large exhibition hall with vintage automobiles",
+     "tag": "BERLIN 1933"
+    },
+    {
+     "text": "Der Reichsverband der Deutschen Automobilindustrie übergibt diesen entscheidenden Auftrag an das Stuttgarter Konstruktionsbüro des bekannten Konstrukteurs.",
+     "en": "The Reichsverband der Deutschen Automobilindustrie hands over this crucial order to the Stuttgart design office of the well-known designer.",
+     "look": "historic document with official signatures lying on a dark wooden table in an office",
+     "tag": "PORSCHE"
+    },
+    {
+     "text": "Um die anfallenden Produktionskosten gezielt zu senken, sind weitreichende Materialänderungen und technische Einsparungen für das Fahrzeug eingeplant.",
+     "en": "To specifically reduce the incurred production costs, far-reaching material changes and technical savings are planned for the vehicle.",
+     "look": "workers examining different synthetic material samples and raw parts in a workshop",
+     "tag": "KOSTEN"
+    },
+    {
+     "text": "Bestehende Rohstoffimporte sollen in großem Umfang durch Erzeugnisse aus der heimischen Chemieindustrie ersetzt werden.",
+     "en": "Existing raw material imports are to be replaced on a large scale by products from the domestic chemical industry.",
+     "look": "chemical laboratory flasks and glass tubes filled with bubbling colorful liquids",
+     "tag": "CHEMIE"
+    },
+    {
+     "text": "Besonders deutlich zeigt sich dieser geplante Ersatz bei den Autoreifen, die künftig aus dem synthetischen Material Buna hergestellt werden sollen.",
+     "en": "This planned replacement is particularly evident in the car tires, which are to be made from the synthetic material Buna in the future.",
+     "look": "rubber tires stacked in a high pile in a bright industrial production hall",
+     "tag": "BUNA"
+    },
+    {
+     "text": "Auch für die weiche Polsterung im Innenraum ist kein teures Naturmaterial vorgesehen, stattdessen greift man konsequent auf künstliches Leder zurück.",
+     "en": "No expensive natural material is planned for the soft upholstery in the interior, instead, artificial leather is consistently used.",
+     "look": "a worker stretching and fitting artificial leather over a car seat frame",
+     "tag": "KUNSTLEDER"
+    },
+    {
+     "text": "Selbst die Scheiben des Wagens sollen aus praktischen Gründen nicht aus klassischem Flachglas, sondern aus leichtem Kunststoff gefertigt werden.",
+     "en": "Even the windows of the car are not to be made of classic flat glass for practical reasons, but of lightweight plastic.",
+     "look": "transparent plastic sheets lying on a workbench next to cutting tools",
+     "tag": "KUNSTSTOFF"
+    },
+    {
+     "text": "Trotz all dieser Sparmaßnahmen zeigt die deutsche Automobilindustrie zunächst überhaupt kein echtes Interesse an einer späteren Serienproduktion des Fahrzeugs.",
+     "en": "Despite all these cost-saving measures, the German automotive industry initially shows no real interest in later series production of the vehicle.",
+     "look": "several automotive factory directors standing together and talking in front of a closed gate",
+     "tag": "INTERESSE"
+    },
+    {
+     "text": "Der geforderte niedrige Verkaufspreis von neunhundertneunzig Reichsmark wird von den beteiligten Fachleuten schlicht und einfach als völlig unrealistisch eingestuft.",
+     "en": "The demanded low selling price of 990 Reichsmarks is simply classified as completely unrealistic by the involved experts.",
+     "look": "an accountant calculating numbers with a mechanical desk calculator on a wooden desk",
+     "tag": "990 RM"
+    },
+    {
+     "text": "Weil die privaten Hersteller abwinken, übernimmt eine große staatliche Organisation den weiteren Bau der dringend benötigten Fabrik in Wolfsburg.",
+     "en": "Because private manufacturers wave it off, a large state organisation takes over the further construction of the urgently needed factory in Wolfsburg.",
+     "look": "aerial view of a vast industrial construction site with scaffolding and cranes",
+     "tag": "WOLFSBURG"
+    }
+   ]
+  },
+  {
+   "title": "Grundsteinlegung und Standortwahl",
+   "lines": [
+    {
+     "text": "Ein neuer Ort entsteht für das große Projekt der Massenproduktion von Kraftfahrzeugen in Deutschland.",
+     "en": "A new location is being created for the major project of mass motor vehicle production in Germany.",
+     "look": "aerial view of a vast open landscape with construction machinery"
+    },
+    {
+     "text": "Der passende Standort wird in einer ländlich geprägten Gegend im Urstromtal der Aller gefunden.",
+     "en": "The suitable location is found in a rural area in the Urstromtal der Aller.",
+     "look": "panoramic shot of a wide river valley with fields and trees"
+    },
+    {
+     "text": "Hier wird die Fabrik als Stadt des KdF-Wagens bei Fallersleben auf dem Reißbrett geplant.",
+     "en": "Here the factory is planned on the drawing board as the city of the KdF car near Fallersleben.",
+     "look": "old architectural blueprints laid out on a large wooden table"
+    },
+    {
+     "text": "Seit neunzehnhundertfünfundvierzig trägt diese neu gegründete Siedlung den Namen Wolfsburg.",
+     "en": "Since 1945, this newly founded settlement has borne the name Wolfsburg.",
+     "look": "street sign showing the name of the city with old residential buildings behind it"
+    },
+    {
+     "text": "Der Meilenstein für das ehrgeizige Bauvorhaben wird am sechsundzwanzigsten Mai neunzehnhundertachtunddreißig gelegt.",
+     "en": "The milestone for the ambitious construction project is laid on 26 May 1938.",
+     "look": "historic photograph of people gathered outdoors for a foundation stone ceremony",
+     "tag": "26. MAI 1938"
+    },
+    {
+     "text": "Rund siebzigtausend Zuschauer und Beteiligte wohnen diesem großen Ereignis vor Ort bei.",
+     "en": "Around seventy thousand spectators and participants attend this major event on site.",
+     "look": "crowd of thousands of people standing closely together in an open field"
+    },
+    {
+     "text": "Die gigantische Werksfront erhält eine gewaltige Länge von rund eintausenddreihundert Metern.",
+     "en": "The gigantic factory front gets a massive length of around one thousand three hundred meters.",
+     "look": "long industrial facade of a massive factory building stretching into the distance"
+    },
+    {
+     "text": "Direkt auf dem nördlichen Ufer des Mittellandkanals entsteht ein großes Heizkraftwerk für die Fabrik.",
+     "en": "Directly on the northern bank of the Mittelland Canal, a large thermal power station is being built for the factory.",
+     "look": "industrial power plant with tall brick chimneys standing by a canal"
+    },
+    {
+     "text": "Das so geschaffene Werk soll sich in den kommenden Jahrzehnten zum globalen Zentrum entwickeln.",
+     "en": "The plant created in this way is to develop into the global center in the coming decades.",
+     "look": "modern industrial manufacturing plant with many cars parked outside"
+    },
+    {
+     "text": "Nach dem Ende des Weltkrieges wird die Produktion im zweiten Halbjahr des Jahres neunzehnhundertfünfundvierzig wieder aufgenommen.",
+     "en": "After the end of the world war, production is resumed in the second half of 1945.",
+     "look": "workers standing inside a large industrial factory hall next to machinery"
+    },
+    {
+     "text": "Aus der geplanten Fabrik am Kanal wird das bedeutende Stammwerk der späteren Volkswagen Aktiengesellschaft.",
+     "en": "The planned factory on the canal becomes the important headquarters of the later Volkswagen AG.",
+     "look": "wide shot of the main administration building of the large automobile factory"
+    }
+   ]
+  },
+  {
+   "title": "Kriegsjahre und Zwangsarbeit",
+   "lines": [
+    {
+     "text": "In den Kriegsjahren verändert sich die Arbeit in dem großen neuen Werk im Aller-Urstromtal grundlegend und radikal.",
+     "en": "During the war years, the work in the large new plant in the Aller valley changes fundamentally and radically.",
+     "look": "large industrial factory buildings seen from a distance with smoke rising from a chimney"
+    },
+    {
+     "text": "Statt Personenkraftwagen rollen ab dem Spätsommer neunzehnhundertvierzig vor allem Geländefahrzeuge vom Fließband.",
+     "en": "Instead of passenger cars, off-road vehicles roll off the assembly line starting in the late summer of 1940.",
+     "look": "military style utility vehicles parked outside a large industrial workshop"
+    },
+    {
+     "text": "Zwischen August neunzehnhundertvierzig und April neunzehnhundertfünfundvierzig werden genau einundfünfzigtausendachthundertachtundachtzig Kübelwagen im Werk hergestellt.",
+     "en": "Between August 1940 and April 1945, exactly 50,788 bucket cars are manufactured in the plant.",
+     "look": "workers standing next to military vehicles inside a factory hall",
+     "tag": "50.788 WAGEN"
+    },
+    {
+     "text": "Ab dem Herbst neunzehnhundertzweiundvierzig kommt ein weiteres militärisches Modell für den Einsatz hinzu.",
+     "en": "From the autumn of 1942, another military model is added for operational use.",
+     "look": "a specialized amphibious vehicle driving slowly on a dirt road near water"
+    },
+    {
+     "text": "Insgesamt vierzehntausendzweihundertsechsundsiebzig Schwimmwagen vom Typ einhundertsechsundsechzig verlassen in den folgenden Jahren die Hallen.",
+     "en": "A total of 14,276 type 166 amphibious vehicles leave the halls in the following years.",
+     "look": "workers assembling metal parts of vehicle bodies inside a dim factory building"
+    },
+    {
+     "text": "Für die schwere Rüstungsproduktion vor Ort greift die Werksleitung auf zehntausende zwangsverpflichtete Menschen zurück.",
+     "en": "For the heavy armaments production on site, the plant management resorts to tens of thousands of forced laborers.",
+     "look": "group of people in simple clothing walking together along a fenced industrial road"
+    },
+    {
+     "text": "Von neunzehnhundertvierzig bis neunzehnhundertfünfundvierzig müssen etwa zwanzigtausend Menschen dort harte Zwangsarbeit leisten.",
+     "en": "From 1940 to 1945, about 20,000 people have to perform hard forced labor there.",
+     "look": "workers pushing heavy metal carts through a large factory courtyard"
+    },
+    {
+     "text": "Unter den Arbeitskräften befinden sich auch zahlreiche Kriegsgefangene und Häftlinge aus Lagern.",
+     "en": "Among the workforce there are also numerous prisoners of war and inmates from camps.",
+     "look": "men in worn clothing carrying tools while walking near industrial buildings"
+    },
+    {
+     "text": "Für temporäre Bauarbeiten am Standort wird im Jahr neunzehnhundertzweiundvierzig ein eigenes Lager eingerichtet.",
+     "en": "For temporary construction work at the site, a separate camp is established in the year 1942.",
+     "look": "wooden barracks standing in a row behind high wire fences under an overcast sky"
+    },
+    {
+     "text": "Dieses besondere Lager existiert vom achten April bis zum elften Oktober neunzehnhundertzweiundvierzig.",
+     "en": "This special camp exists from 8 April to 11 October 1942.",
+     "look": "close-up of a wooden barracks wall with a small window"
+    },
+    {
+     "text": "Später entsteht zusätzlich ein weiteres Außenlager, das von neunzehnhundertvierundvierzig bis neunzehnhundertfünfundvierzig betrieben wird.",
+     "en": "Later, an additional subcamp is created, which is operated from 1944 to 1945.",
+     "look": "empty fenced area with several simple wooden huts seen from a slightly elevated angle"
+    },
+    {
+     "text": "Erst nach dem Ende des Weltkrieges und dem Neustart der Produktion endet dieses dunkelste Kapitel des Standortes.",
+     "en": "Only after the end of the world war and the restart of production does this darkest chapter of the location end.",
+     "look": "ruined industrial structures and clearing work with simple tools after the war"
+    }
+   ]
+  },
+  {
+   "title": "Zerstörung und Neuanfang",
+   "lines": [
+    {
+     "text": "Das große Werk im Aller Tal gerät im Laufe des Jahres neunzehnhundertvierzig in den Fokus alliierter Bomber.",
+     "en": "The large factory in the Aller valley becomes the focus of allied bombers in the course of the year 1944.",
+     "look": "archive footage of heavy bomber planes flying in formation in the sky"
+    },
+    {
+     "text": "Bei insgesamt fünf Luftangriffen im Jahr neunzehnhundertvierzig ist die Fabrik im Laufe dieser Einsätze das erklärte Angriffsziel.",
+     "en": "During a total of five air raids in the year 1944, the factory is the declared target during these operations.",
+     "look": "black and white footage of explosions and smoke rising from a large industrial plant"
+    },
+    {
+     "text": "Nach dem letzten Angriff am fünften August neunzehnhundertvierzig zählen die Techniker schwere Schäden im gesamten Komplex.",
+     "en": "After the last attack on August 5, 1944, technicians count severe damage throughout the entire complex.",
+     "look": "factory workers inspecting heavily damaged industrial machinery inside a dark workshop"
+    },
+    {
+     "text": "Acht große Pressen sind nach den Detonationen schwer beschädigt und fünfzig Werkzeug und Produktionsmaschinen komplett zerstört.",
+     "en": "Eight large presses are severely damaged after the detonations and fifty tool and production machines are completely destroyed.",
+     "look": "twisted metal and broken parts of heavy industrial presses lying on a concrete floor"
+    },
+    {
+     "text": "Am elften April neunzehnhundertfünfundvierzig erreichen Einheiten der US Army das Betriebsgelände und nehmen das Werk ein.",
+     "en": "On April 11, 1945, units of the US Army reach the company premises and take over the plant.",
+     "look": "american military jeeps and soldiers driving through the gates of a large factory complex"
+    },
+    {
+     "text": "Eine Bestandsaufnahme nach dem Ende des Krieges zeigt das genaue Ausmaß der baulichen Zerstörungen an den Gebäuden.",
+     "en": "An inventory after the end of the war shows the exact extent of the structural damage to the buildings.",
+     "look": "panoramic view of large factory halls with partially collapsed roofs and broken glass windows"
+    },
+    {
+     "text": "Genau zwanzig Prozent der gesamten Werksbauten sind nach den Kriegsjahren zerstört und müssen aufwendig wieder aufgebaut werden.",
+     "en": "Exactly twenty percent of all factory buildings are destroyed after the war years and must be laboriously rebuilt.",
+     "look": "construction workers rebuilding a shattered brick wall of a large industrial building"
+    },
+    {
+     "text": "Trotz der massiven Schäden an den Hallen zeigt sich ein überraschend stabiles Bild bei der technischen Ausrüstung vor Ort.",
+     "en": "Despite the massive damage to the halls, a surprisingly stable picture emerges regarding the technical equipment on site.",
+     "look": "close-up of large machine parts inside a factory hall covered with light dust"
+    },
+    {
+     "text": "Dreiundneunzig Prozent der Maschinenausrüstung befinden sich nach dem Krieg noch in einem völlig verwendungsfähigen Zustand.",
+     "en": "Ninety-three percent of the machine equipment is still in a completely usable condition after the war.",
+     "look": "mechanics cleaning and checking large metal industrial lathes with oily rags",
+     "tag": "93 PROZENT"
+    }
+   ]
+  },
+  {
+   "title": "Neustart unter britischer Regie",
+   "lines": [
+    {
+     "text": "Nach dem Ende des Weltkrieges übernimmt die britische Militärregierung die Kontrolle über das schwer beschädigte Werk in Wolfsburg.",
+     "en": "After the end of the world war, the British military government takes control of the heavily damaged plant in Wolfsburg.",
+     "look": "British military officers inspecting industrial buildings"
+    },
+    {
+     "text": "Major Ivan Hirst leitet die britische Verwaltung vor Ort und sorgt für einen schnellen Neustart noch im Jahr neunzehnhundertfünfundvierzig.",
+     "en": "Major Ivan Hirst leads the British administration on site and ensures a quick restart still in the year 1945.",
+     "look": "a British military officer walking through factory halls",
+     "tag": "1945 NEUSTART"
+    },
+    {
+     "text": "Zu jener Zeit umfasst die Belegschaft des Werkes genau sechstausend Personen, die unter schwierigsten Bedingungen mit dem Wiederaufbau beginnen.",
+     "en": "At that time, the workforce of the plant comprises exactly 6,000 people who begin rebuilding under the most difficult conditions.",
+     "look": "factory workers clearing rubble inside a large industrial hall"
+    },
+    {
+     "text": "Im Laufe des Jahres neunzehnhundertfünfundvierzig werden fast zweitausend Volkswagen in mühsamer Handarbeit auf dem Werksgelände gebaut.",
+     "en": "In the course of the year 1945, nearly 2,000 Volkswagens are built by laborious manual work on the factory premises.",
+     "look": "several workers standing around an unfinished car chassis"
+    },
+    {
+     "text": "Das hergestellte Fahrzeug erhält nach dem Neustart den offiziellen Namen Volkswagen und wird zum zentralen Produkt des Standortes.",
+     "en": "After the restart, the manufactured vehicle receives the official name Volkswagen and becomes the central product of the location.",
+     "look": "close-up of a vehicle standing inside a factory hall"
+    },
+    {
+     "text": "Kurz darauf im Jahr neunzehnhundertsechsundvierzig steigert sich die Produktion deutlich und es werden bereits rund zehntausend Fahrzeuge hergestellt.",
+     "en": "Shortly afterwards in the year 1946, production increases significantly and around 10,000 vehicles are already produced.",
+     "look": "multiple completed cars parked outside a factory building"
+    },
+    {
+     "text": "Nicht alle Beteiligten glauben jedoch an den langfristigen Erfolg dieses kompakten Autos mit Heckantrieb und luftgekühltem Boxermotor.",
+     "en": "However, not all participants believe in the long-term success of this compact car with rear-wheel drive and air-cooled boxer engine.",
+     "look": "men in suits looking at technical blueprints and drawings"
+    },
+    {
+     "text": "Fahrzeugexperten aus Großbritannien reisen in dieser Zeit nach Wolfsburg, um die technischen Anlagen und die Konstruktion genau zu begutachten.",
+     "en": "Vehicle experts from Great Britain travel to Wolfsburg during this time to closely examine the technical facilities and the design.",
+     "look": "foreign experts inspecting car engines inside a workshop"
+    },
+    {
+     "text": "Nach einer detaillierten Prüfung befinden die britischen Experten jedoch, dass das Fahrzeug keineswegs den technischen Erfordernissen eines Automobils entspricht.",
+     "en": "After a detailed examination, however, the British experts judge that the vehicle by no means meets the technical requirements of an automobile.",
+     "look": "an expert shaking his head while looking at a car part"
+    },
+    {
+     "text": "Angesichts dieser harten Einschätzung empfehlen die britischen Fachleute den Verantwortlichen sogar, das gesamte Werk in Wolfsburg komplett abzureißen.",
+     "en": "Given this harsh assessment, the British specialists even recommend to those responsible that the entire plant in Wolfsburg be completely demolished.",
+     "look": "wide shot of factory halls with broken roofs and damaged walls"
+    }
+   ]
+  },
+  {
+   "title": "Privatkauf für 5000 Reichsmark",
+   "lines": [
+    {
+     "text": "Ab neunzehnhundertsechsundvierzig konnte der Wagen für fünftausend Reichsmark von Privatpersonen erworben werden.",
+     "en": "From 1946, the car could be purchased by private individuals for 5,000 Reichsmark.",
+     "look": "a dark passenger car driving down a tree-lined road in Germany",
+     "tag": "5.000 MARK"
+    },
+    {
+     "text": "Ein solcher Autokauf war allerdings an eine bestimmte Bedingung geknüpft.",
+     "en": "However, such a car purchase was tied to a specific condition.",
+     "look": "a person holding an official paper document in their hands outdoors"
+    },
+    {
+     "text": "Der Erwerb des Fahrzeugs war nämlich nur mit einem speziellen Bezugsschein möglich.",
+     "en": "The acquisition of the vehicle was actually only possible with a special purchase permit.",
+     "look": "a close-up of a stamped paper document on a wooden desk"
+    },
+    {
+     "text": "Zuvor gab es im Werk ganz andere Prioritäten bei der Verteilung der Autos.",
+     "en": "Previously, the plant had completely different priorities in the distribution of the cars.",
+     "look": "workers standing inside a large industrial factory building near machinery"
+    },
+    {
+     "text": "Bis zum Jahresende neunzehnhundertfünfundvierzig wurden eintausendsiebenhundertfünfundachtzig Wagen hergestellt.",
+     "en": "By the end of the year 1945, one thousand seven hundred and eighty-five cars were produced.",
+     "look": "several newly produced small cars parked closely together in a factory yard"
+    },
+    {
+     "text": "Diese Fahrzeuge wurden damals direkt an die Besatzungsmächte sowie an die Deutsche Post geliefert.",
+     "en": "These vehicles were delivered directly to the occupying powers and the German Post Office at the time.",
+     "look": "a delivery van with a postal logo parked on a cobblestone street"
+    },
+    {
+     "text": "Die ersten zwanzigtausend Nachkriegsautos gingen im Anschluss ausschließlich an die Behörden der Alliierten.",
+     "en": "The first twenty thousand post-war cars subsequently went exclusively to the Allied authorities.",
+     "look": "official sedan cars driving through the gates of a large industrial complex"
+    },
+    {
+     "text": "Der frühere KdF-Wagen erhielt nach dem Krieg den offiziellen Namen Volkswagen.",
+     "en": "The former KdF car received the official name Volkswagen after the war.",
+     "look": "the front hood of a small passenger car showing the chrome emblem"
+    },
+    {
+     "text": "Die Produktion lief unter den veränderten Bedingungen der Nachkriegszeit allmählich wieder stark an.",
+     "en": "Production gradually started up strongly again under the changed conditions of the post-war period.",
+     "look": "assembly line workers putting parts onto a vehicle chassis inside a factory hall"
+    },
+    {
+     "text": "Somit prägte das Fahrzeug trotz aller Hürden den Beginn einer neuen automobilen Epoche.",
+     "en": "Thus, despite all hurdles, the vehicle shaped the beginning of a new automotive era.",
+     "look": "a small rounded car driving away along a country road in sunny weather"
+    }
+   ]
+  },
+  {
+   "title": "Währungsreform von 1948",
+   "lines": [
+    {
+     "text": "Im Sommer neunzehnhundertachtundvierzig ändert sich das Leben in den westlichen Besatzungszonen schlagartig.",
+     "en": "In the summer of 1948, life in the western occupation zones changes abruptly.",
+     "look": "people walking on a busy sidewalk in a German city"
+    },
+    {
+     "text": "Am einundzwanzigsten Juni wird die Reichsmark durch die neue Deutsche Mark abgelöst.",
+     "en": "On 21 June, the Reichsmark is replaced by the new Deutsche Mark.",
+     "look": "paper money and coins on a wooden table",
+     "tag": "21. JUNI 1948"
+    },
+    {
+     "text": "Diese Währungsreform beendet den bis dahin weit verbreiteten Tauschhandel und die Schwarzmarktwirtschaft praktisch über Nacht.",
+     "en": "This currency reform ends the widespread barter trade and black market economy practically overnight.",
+     "look": "open-air market stalls with goods being sold for money"
+    },
+    {
+     "text": "Ende der neunziger Jahre beginnt im Westen Deutschlands ein dynamischer wirtschaftlicher Aufschwung.",
+     "en": "At the end of the 1940s, a dynamic economic upswing begins in western Germany.",
+     "look": "factory chimneys smoking in the distance behind a cityscape"
+    },
+    {
+     "text": "Die wirtschaftliche Ausgangslage bietet dafür eine erstaunlich stabile Grundlage nach dem Ende des Krieges.",
+     "en": "The economic starting position provides a surprisingly stable basis for this after the end of the war.",
+     "look": "large industrial factory buildings seen from a distance"
+    },
+    {
+     "text": "Anders als beim Wohnraum sind etwa achtzig bis fünfundachtzig Prozent der Produktionskapazitäten völlig unzerstört geblieben.",
+     "en": "Unlike residential space, about eighty to eighty-five percent of production capacities have remained completely undamaged.",
+     "look": "large metal stamping machines inside an industrial workshop"
+    },
+    {
+     "text": "Die industriellen Gesamtkapazitäten nach dem Krieg übertrafen sogar jene des letzten Friedensjahres neunzehnhundertachtunddreißig.",
+     "en": "The total industrial capacities after the war even exceeded those of the last pre-war year 1938.",
+     "look": "gears and rotating industrial machinery operating inside a plant"
+    },
+    {
+     "text": "Dieses unerwartet schnelle und nachhaltige Wirtschaftswachstum prägt die kommende Epoche der jungen Bundesrepublik nachhaltig.",
+     "en": "This unexpectedly fast and sustainable economic growth shapes the coming era of the young Federal Republic sustainably.",
+     "look": "workers assembling metal parts on a factory floor"
+    },
+    {
+     "text": "Auch im Stammwerk in Wolfsburg läuft die Arbeit unter diesen veränderten Bedingungen immer kräftiger an.",
+     "en": "Work at the main plant in Wolfsburg also starts up with increasing strength under these changed conditions.",
+     "look": "workers walking through the main entrance gate of a large factory"
+    },
+    {
+     "text": "Das einzige dort produzierte Modell bleibt der Volkswagen mit seinem luftgekühlten Vierzylinderboxermotor.",
+     "en": "The only model produced there remains the Volkswagen with its air-cooled four-cylinder boxer engine.",
+     "look": "close-up of an automotive engine block being mounted"
+    },
+    {
+     "text": "Für private Käufer ist der Wagen zu einem festen Preis von fünftausend Reichsmark beziehungsweise D-Mark zu erwerben.",
+     "en": "For private buyers, the car can be purchased at a fixed price of 5,000 Reichsmarks or Deutschmarks.",
+     "look": "a small car parked outside a brick building on a paved street"
+    }
+   ]
+  },
+  {
+   "title": "Der Name Volkswagen und Typ 1",
+   "lines": [
+    {
+     "text": "Fast fünf Jahre lang bleibt der Wagen das einzige Modell der späteren Volkswagen Aktiengesellschaft im Hauptwerk.",
+     "en": "For almost five years, the car remains the only model of the later Volkswagen AG in the main plant.",
+     "look": "an empty assembly hall with a single car standing on the floor"
+    },
+    {
+     "text": "Erst im Jahr neunzehnhundertfünfzig bekommt der Wagen die werksinterne Bezeichnung Typ eins.",
+     "en": "Only in the year 1950 does the car receive the internal factory designation Type 1.",
+     "look": "a close-up of a metal badge on a car body"
+    },
+    {
+     "text": "Damals erfolgt die Markteinführung des Transporters, welcher als zweites Modell neben dem Typ eins gebaut wird.",
+     "en": "At that time, the transport vehicle is introduced to the market, built as the second model alongside Type 1.",
+     "look": "a delivery van driving out of a factory gate"
+    },
+    {
+     "text": "Wer im Jahr neunzehnhundertsechzig sagt, er fahre einen Volkswagen, dem glaubt jeder.",
+     "en": "Whoever says in 1960 that they drive a Volkswagen, everyone believes them.",
+     "look": "a man standing next to his car on a suburban street"
+    },
+    {
+     "text": "Jedem Menschen ist damals völlig klar, dass zu dieser Zeit der Typ eins gemeint ist.",
+     "en": "It is completely clear to every person at that time that Type 1 is meant.",
+     "look": "people walking past a parked car on a sidewalk"
+    },
+    {
+     "text": "Das Volkswagenwerk baut in diesen Jahren neben diesem Klassiker nur noch den Transporter.",
+     "en": "In these years, the Volkswagen plant builds only the transporter alongside this classic model.",
+     "look": "two different vehicles parked side by side in front of a brick building"
+    },
+    {
+     "text": "Die Historie dieses außergewöhnlichen Autos erstreckt sich über einen unglaublich langen Zeitraum.",
+     "en": "The history of this extraordinary car spans over an unbelievably long period of time.",
+     "look": "an old photograph showing a row of cars under construction"
+    },
+    {
+     "text": "Von Ende neunzehnhundertachtunddreißig bis zum Sommer zweitausendunddrei läuft die Produktion des Wagens.",
+     "en": "From the end of 1938 until the summer of 2003, the production of the car runs.",
+     "look": "a modern assembly line with robotic arms welding metal parts"
+    },
+    {
+     "text": "Mit über einundzwanzig Millionen gebauten Fahrzeugen entsteht das weltweit meistverkaufte Automobil.",
+     "en": "With over 21 million vehicles built, the best-selling automobile in the world is created.",
+     "look": "a vast parking lot filled with hundreds of new cars"
+    },
+    {
+     "text": "Erst im Juni zweitausendundzwei wird dieser Rekord von dem modernen Modell VW Golf übertroffen.",
+     "en": "Only in June 2002 is this record surpassed by the modern VW Golf model.",
+     "look": "a modern hatchback car driving on a paved road"
+    }
+   ]
+  },
+  {
+   "title": "Urheberrechtsstreit um das Konzept",
+   "lines": [
+    {
+     "text": "Schon im Jahre neunzehnhundertfünfundzwanzig entwarf Béla Barényi viele wichtige Details für das Konzept des späteren Volkswagens.",
+     "en": "As early as 1925, Béla Barényi designed many important details for the concept of the later Volkswagen.",
+     "look": "sketches and technical drawings of car parts on old paper"
+    },
+    {
+     "text": "Er konnte später vor Gericht genau nachweisen, dass er Porsche dieses Konzept detailliert dargelegt hatte.",
+     "en": "He was later able to prove in court in detail that he had explained this concept to Porsche.",
+     "look": "old court documents with stamps and signatures on a wooden desk"
+    },
+    {
+     "text": "Dazu gehörte insbesondere der luftgekühlte Vierzylinder-Boxermotor, der im Heck des kompakten Fahrzeugs platziert werden sollte.",
+     "en": "This included in particular the air-cooled four-cylinder boxer engine, which was to be placed in the rear of the compact vehicle.",
+     "look": "an exposed car engine with cooling fins and cylinders in a workshop"
+    },
+    {
+     "text": "Dieter Landenberger, der Leiter des historischen Archivs von Porsche, bestätigte später diesen entscheidenden Teil.",
+     "en": "Dieter Landenberger, the head of Porsche's historical archive, later confirmed this crucial part.",
+     "look": "a man turning pages in a thick archival book in a library"
+    },
+    {
+     "text": "Durch ein entsprechendes Gerichtsurteil konnte Barényi im Jahre neunzehnhundertdreiundfünfzig seine Urheberschaft erfolgreich durchsetzen.",
+     "en": "Through a corresponding court ruling, Barényi was able to successfully enforce his authorship in 1953.",
+     "look": "a close-up of a typewritten court verdict on paper"
+    },
+    {
+     "text": "Auch seine verunglimpften Leistungen hatte er zuvor im Jahr neunzehnhundertzweiundfünfzig gerichtlich sanktionieren und schützen lassen.",
+     "en": "He had also previously had his disparaged achievements judicially sanctioned and protected in 1952.",
+     "look": "a hand holding an official legal document with a red seal"
+    },
+    {
+     "text": "Damit war die Frage geklärt, wer die wesentlichen Grundlagen für den Bau des bekannten Volkswagens erdacht hatte.",
+     "en": "This clarified the question of who had conceived the essential foundations for the construction of the famous Volkswagen.",
+     "look": "old blueprints and rulers spread out on a large drawing table"
+    },
+    {
+     "text": "Der weltweite Erfolg des Autos ging trotz dieses jahrelangen Streits um das Konzept unaufhaltsam weiter voran.",
+     "en": "Despite this years-long dispute over the concept, the worldwide success of the car continued relentlessly.",
+     "look": "many completed cars driving on a road outside the factory"
+    },
+    {
+     "text": "Millionen Menschen weltweit nutzten das Fahrzeug als zuverlässiges und robustes Transportmittel im ganz normalen Alltag.",
+     "en": "Millions of people worldwide used the vehicle as a reliable and robust means of transport in everyday life.",
+     "look": "a family walking past a parked car on a cobblestone street"
+    },
+    {
+     "text": "Die Konstruktion bewährte sich über viele Jahrzehnte hinweg auf den Straßen rund um den gesamten Erdball.",
+     "en": "The design proved itself over many decades on roads all around the globe.",
+     "look": "cars driving along a scenic highway with mountains in the background"
+    },
+    {
+     "text": "Bis heute bleibt das Automobil ein festes Symbol der industriellen Geschichte und der technischen Entwicklung.",
+     "en": "To this day, the automobile remains a firm symbol of industrial history and technical development.",
+     "look": "an old car parked in front of a historic red brick building"
+    }
+   ]
+  },
+  {
+   "title": "Export und weltweiter Erfolg",
+   "lines": [
+    {
+     "text": "Anfang der neunzehnhundertfünfziger Jahre wird der Wagen mit wachsendem Erfolg in die Vereinigten Staaten von Amerika exportiert.",
+     "en": "In the early 1950s, the car is exported to the United States of America with growing success.",
+     "look": "a ship loaded with cars arriving at a harbor"
+    },
+    {
+     "text": "Dort steigt das Modell zu einer großen Popularität als erschwingliches, sparsames und robustes Gebrauchsauto auf.",
+     "en": "There, the model rises to great popularity as an affordable, economical, and robust utility car.",
+     "look": "a small car driving along a dusty American highway"
+    },
+    {
+     "text": "In den Vereinigten Staaten bürgert sich rasch der spöttisch-liebevoll gemeinte Spitzname Beetle oder Bug ein.",
+     "en": "In the United States, the mock-affectionate nickname Beetle or Bug quickly becomes established.",
+     "look": "people standing on a sidewalk looking at a parked car"
+    },
+    {
+     "text": "Die Produktion des Autos erreicht in Wolfsburg und zahlreichen Montagewerken in aller Welt nun ungeahnte Höhen.",
+     "en": "The production of the car now reaches unprecedented heights in Wolfsburg and numerous assembly plants worldwide.",
+     "look": "interior view of a busy factory assembly hall with workers"
+    },
+    {
+     "text": "In vielen Ländern übernimmt der Volkswagen-Konzern schließlich die jeweilige fremdsprachige Bezeichnung als offiziellen Modellnamen.",
+     "en": "In many countries, the Volkswagen group finally adopts the respective foreign-language designation as the official model name.",
+     "look": "a close-up of a car emblem mounted on the back of a vehicle"
+    },
+    {
+     "text": "Bereits im Juli neunzehnhundertachtunddreißig druckte eine Zeitung aus New York den Begriff Beetle in einem Artikel ab.",
+     "en": "Already in July 1938, a newspaper from New York printed the term Beetle in an article.",
+     "look": "someone turning the pages of an old newspaper"
+    },
+    {
+     "text": "Damals malte die Berichterstattung die Vision von tausenden glänzenden kleinen Käfern auf den Autobahnen aus.",
+     "en": "At that time, the reporting painted the vision of thousands of shiny little beetles on the highways.",
+     "look": "black and white archival footage of cars driving on a highway"
+    },
+    {
+     "text": "In Deutschland selbst setzt sich diese Bezeichnung erst spät zur Abgrenzung gegen neuere Fahrzeuge durch.",
+     "en": "In Germany itself, this designation only catches on late to distinguish it from newer vehicles.",
+     "look": "two different car models parked next to each other on a street"
+    },
+    {
+     "text": "In der zweiten Hälfte der sechziger Jahre übernimmt der Konzern den Namen schließlich für seine eigenen Werbekampagnen.",
+     "en": "In the second half of the 1960s, the group finally adopts the name for its own advertising campaigns.",
+     "look": "a large billboard advertisement poster on a city street"
+    },
+    {
+     "text": "Weltweit ist der Name inzwischen verbreitet, von den Niederlanden über Frankreich bis nach Italien und Spanien.",
+     "en": "Worldwide, the name is now widespread, from the Netherlands through France to Italy and Spain.",
+     "look": "various foreign license plates mounted on the back of cars"
+    },
+    {
+     "text": "Zusätzlich tragen zahlreiche lokale Spitznamen wie Kugel-Porsche oder Fusca überall auf dem Globus zur Bekanntheit bei.",
+     "en": "In addition, numerous local nicknames like Kugel-Porsche or Fusca contribute to the fame all over the globe.",
+     "look": "children playing near a parked small car in a sunny street"
+    },
+    {
+     "text": "Auch eine bekannte Realfilm-Komödie aus dem Jahr neunzehnhundertachtundsechzig steigert die Popularität des Autos gewaltig.",
+     "en": "A well-known live-action comedy film from the year 1968 also enormously increases the popularity of the car.",
+     "look": "people entering a cinema building in the evening hours"
+    }
+   ]
+  },
+  {
+   "title": "Spitznamen rund um den Globus",
+   "lines": [
+    {
+     "text": "Auf der ganzen Welt bekommt der Wagen die unterschiedlichsten Namen und wird überall auf dem Globus bekannt.",
+     "en": "All over the world, the car gets different names and becomes known across the globe.",
+     "look": "a classic car driving on a dusty road in a foreign country"
+    },
+    {
+     "text": "In Deutschland erhält das bekannte Auto Spitznamen wie Kugel- oder Buckel-Porsche.",
+     "en": "In Germany, the well-known car receives nicknames like Kugel- or Buckel-Porsche.",
+     "look": "a parked classic car seen from the side on a German street"
+    },
+    {
+     "text": "Wer in Schweden unterwegs ist, fährt laut der dortigen Bezeichnung eine Bubbla, was Blase bedeutet.",
+     "en": "Whoever is on the road in Sweden drives a Bubbla, which means bubble, according to the local name.",
+     "look": "a classic car driving past a wooden house in a Swedish landscape"
+    },
+    {
+     "text": "In der Dominikanischen Republik sprechen die Menschen hingegen vom Cepillo, was übersetzt Bürste heißt.",
+     "en": "In the Dominican Republic, however, people speak of the Cepillo, which translates to brush.",
+     "look": "a classic car parked near a palm tree in a sunny region"
+    },
+    {
+     "text": "In Brasilien und auch in Uruguay wird das Fahrzeug von jeher ganz schlicht Fusca genannt.",
+     "en": "In Brazil and also in Uruguay, the vehicle has always been called quite simply Fusca.",
+     "look": "people walking past a parked classic car on a sunny street"
+    },
+    {
+     "text": "In Bolivien ist der Wagen unter dem Namen Peta im Straßenbild zu sehen.",
+     "en": "In Bolivia, the car can be seen in the streets under the name Peta.",
+     "look": "a classic car driving down a narrow street in a South American city"
+    },
+    {
+     "text": "In Polen hat sich für den Volkswagen der Begriff Garbus eingebürgert, der den Buckligen meint.",
+     "en": "In Poland, the term Garbus, meaning the hunchbacked one, has become established for the Volkswagen.",
+     "look": "an older car parked next to an apartment building in an eastern European city"
+    },
+    {
+     "text": "Wer in der Türkei einen Blick auf das Auto wirft, nennt es schlicht Kaplumbağa, was Schildkröte bedeutet.",
+     "en": "Whoever takes a look at the car in Turkey simply calls it Kaplumbağa, which means turtle.",
+     "look": "a classic car driving along a coastal road with hills in the background"
+    },
+    {
+     "text": "Diese vielfältigen Bezeichnungen zeigen, wie stark sich das Automobil im weltweiten Alltag der Menschen verankert hat.",
+     "en": "These diverse designations show how strongly the automobile has anchored itself in the everyday lives of people worldwide.",
+     "look": "several different cars driving on a multi-lane highway from a high angle"
+    },
+    {
+     "text": "Von Schweden bis nach Südamerika prägt das robuste Modell das Straßenbild in vielen verschiedenen Ländern nachhaltig.",
+     "en": "From Sweden to South America, the robust model sustainably shapes the street scene in many different countries.",
+     "look": "a classic car crossing a bridge in a metropolitan area"
+    },
+    {
+     "text": "Die zahlreichen Namen verdeutlichen den riesigen internationalen Erfolg und die globale Beliebtheit dieses ganz besonderen Volkswagens.",
+     "en": "The numerous names illustrate the huge international success and global popularity of this very special Volkswagen.",
+     "look": "a close-up of the front headlights and bumper of a classic car"
+    }
+   ]
+  },
+  {
+   "title": "Das Ende der Ära",
+   "lines": [
+    {
+     "text": "Mit Beginn der Produktion des Nachfolgers VW Golf I endete die Käfer-Fertigung in Wolfsburg Mitte neunzehnhundertvierundsiebzig.",
+     "en": "With the start of production of the successor VW Golf I, Beetle production in Wolfsburg ended in mid-1974.",
+     "look": "workers assembling cars on a modern assembly line in a large factory hall"
+    },
+    {
+     "text": "Das Werk in Emden baute die Käfer-Limousine noch bis Anfang neunzehnhundertachtundsiebzig weiter.",
+     "en": "The Emden plant continued building the Beetle sedan until early 1978.",
+     "look": "workers painting car bodies in a brightly lit industrial plant"
+    },
+    {
+     "text": "Die Produktion des Cabriolets bei Karmann in Osnabrück endete im Januar neunzehnhundertachtzig.",
+     "en": "Production of the convertible at Karmann in Osnabrück ended in January 1980.",
+     "look": "a convertible car standing in a factory hall with workers around it"
+    },
+    {
+     "text": "Im Juli zweitausenddrei lief schließlich in Mexiko der letzte weltweit gebaute Käfer vom Band.",
+     "en": "In July 2003, the last worldwide built Beetle finally rolled off the assembly line in Mexico.",
+     "look": "the final car driving slowly out of a factory gate while people watch"
+    },
+    {
+     "text": "Insgesamt wurden genau einundzwanzig Millionen fünfhundertneunundzwanzigtausendvierhundertvierundsechzig Volkswagen Käfer hergestellt.",
+     "en": "A total of 21,529,464 Volkswagen Beetles were manufactured.",
+     "look": "thousands of finished cars parked closely together on a huge storage lot",
+     "tag": "21.529.464 WAG"
+    },
+    {
+     "text": "Knapp fünfzehn Komma acht Millionen Stück dieser Fahrzeuge entstammen dabei allein der deutschen Produktion.",
+     "en": "Just under 15.8 million pieces of these vehicles originate from German production alone.",
+     "look": "an aerial view of a massive automotive factory complex with many chimneys"
+    },
+    {
+     "text": "Das Auto prägte über Jahrzehnte hinweg das Straßenbild in vielen verschiedenen Ländern rund um den Globus.",
+     "en": "For decades, the car shaped the street scene in many different countries around the globe.",
+     "look": "several cars driving together along a sunny coastal road"
+    },
+    {
+     "text": "Von Schweden bis nach Südamerika erwies sich das robuste Modell als zuverlässiges und sparsames Transportmittel.",
+     "en": "From Sweden to South America, the robust model proved to be a reliable and economical means of transport.",
+     "look": "a small car parked on a gravel road in front of a simple house"
+    }
+   ]
+  }
+ ]
+}
