@@ -209,7 +209,8 @@
     "marshall plan germany",
     "european recovery"
    ],
-   "status": "queued"
+   "status": "skipped",
+   "skipped_why": "not enough free pictures: 4 films, 32 photos"
   },
   {
    "slug": "kaefer",
