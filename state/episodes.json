@@ -81,6 +81,8 @@
  {
   "slug": "vertriebene",
   "state": "built",
-  "run_id": "46341657469"
+  "run_id": "46341657469",
+  "doubt": "the state knows videos the list lacks: ['MGwhaaZnV30']",
+  "doubt_mailed": true
  }
 ]
