@@ -1,0 +1,716 @@
+{
+ "slug": "flucht-westberlin",
+ "title": "Flucht nach West-Berlin 1959: Wie lief die Flucht ab?",
+ "year_label": "1959",
+ "place": "Berlin",
+ "hook_question": "Wie kam man im Jahr 1959 eigentlich von Ost nach West?",
+ "intro": "Im Jahr 1959 riskieren Tausende die Flucht nach West-Berlin. Die Dokumentation zeigt den Ablauf der Flucht, die strengen Gesetze und das Notaufnahmelager Marienfelde.",
+ "hashtags": [
+  "#Berlin1959",
+  "#Flucht",
+  "#Marienfelde",
+  "#Geschichtsdoku"
+ ],
+ "tags": [
+  "Flucht nach West-Berlin",
+  "Berlin 1959",
+  "Notaufnahmelager Marienfelde",
+  "Republikflucht",
+  "Sektorengrenze",
+  "DDR 1959",
+  "Flüchtlingslager",
+  "Grenzsicherung"
+ ],
+ "cover": {
+  "hero": "A family arriving at a refugee reception building",
+  "hooks": [
+   "FLUCHT NACH BERLIN",
+   "RISIKO 1959",
+   "WEG IN DEN WESTEN"
+  ],
+  "tag": "1.000.000 FLÜCHTLINGE",
+  "stamp": "VERBOTEN!"
+ },
+ "sources": [
+  {
+   "what": "Ungesetzlicher Grenzübertritt im DDR-Recht",
+   "where": "de.wikipedia.org/wiki/Ungesetzlicher_Grenzübertritt_im_DDR-Recht",
+   "revision": 271300884
+  },
+  {
+   "what": "West-Berlin",
+   "where": "de.wikipedia.org/wiki/West-Berlin",
+   "revision": 272399116
+  },
+  {
+   "what": "Notaufnahmelager Marienfelde",
+   "where": "de.wikipedia.org/wiki/Notaufnahmelager_Marienfelde",
+   "revision": 270660183
+  }
+ ],
+ "chapters": [
+  {
+   "title": "Der Weg nach West-Berlin",
+   "lines": [
+    {
+     "text": "Im August neunzehnhundertachtundfünfzig kamen sechzehntausend Flüchtlinge aus der Sowjetzone nach West-Berlin.",
+     "en": "In August 1958, 16,000 refugees came from the Soviet zone to West Berlin.",
+     "look": "a crowded platform at a train station in Berlin",
+     "tag": "16.000 FLÜCHTE"
+    },
+    {
+     "text": "Das waren im August neunzehnhundertachtundfünfzig zweitausend Flüchtlinge mehr als im Vorjahresmonat.",
+     "en": "In August 1958, that was 2,000 refugees more than in the previous year's month.",
+     "look": "people standing in a long queue outside a building"
+    },
+    {
+     "text": "Bis zum zwanzigsten September neunzehnhundertsechsundfünfzig wurde offiziell der einmillionste Flüchtling im Lager aufgenommen.",
+     "en": "By September 20, 1956, the one-millionth refugee was officially received in the camp.",
+     "look": "the entrance gate of a large reception camp"
+    },
+    {
+     "text": "Der ungesetzliche Grenzübertritt war in der DDR eine Straftat nach Paragraph einundzwanzig des Strafgesetzbuches.",
+     "en": "Illegal border crossing was a criminal offense in the GDR under section 213 of the penal code.",
+     "look": "a close-up of a heavy metal stamp on a legal document"
+    },
+    {
+     "text": "Vor dem ersten Juli neunzehnhundertachtundsechzig gab es dafür eine Strafbestimmung im Paßgesetz von neunzehnhundertvierundfünfzig.",
+     "en": "Before July 1, 1968, there was a corresponding penal provision in the 1954 Passport Act.",
+     "look": "an old paper document lying on a wooden desk"
+    },
+    {
+     "text": "Die Strafandrohung lag bei bis zu drei Jahren Gefängnis oder einer Geldstrafe.",
+     "en": "The threatened penalty was up to three years in prison or a fine.",
+     "look": "metal bars on a small prison window seen from the inside"
+    },
+    {
+     "text": "Das Oberste Gericht der DDR nannte das Benutzen von Steighilfen eine gefährliche Methode.",
+     "en": "The Supreme Court of the GDR called the use of climbing aids a dangerous method.",
+     "look": "a simple wooden ladder leaning against a high concrete wall"
+    },
+    {
+     "text": "Wegen der strengen Sicherung der Grenze war ein Grenzübertritt ohne Hilfsmittel oder Verstecke kaum möglich.",
+     "en": "Because of tight border security, crossing without aids or hiding places was hardly possible.",
+     "look": "a narrow path running alongside a high wire fence"
+    },
+    {
+     "text": "Die Grenze durfte nur mit gültigen Dokumenten über die kontrollierten Passierpunkte passiert werden.",
+     "en": "The border could only be crossed with valid documents via controlled checkpoints.",
+     "look": "a wooden barrier gate blocking a wide road at the border"
+    },
+    {
+     "text": "Die Grenztruppen der DDR waren für den Grenzschutz zuständig und zur Anwendung von Schusswaffen befugt.",
+     "en": "The border troops of the GDR were responsible for border security and authorized to use firearms.",
+     "look": "armed soldiers in uniform standing in front of a watchtower"
+    },
+    {
+     "text": "Ab Mai neunzehnhundertzweiundfünfzig verschärfte sich für West-Berlin das Flüchtlingsproblem dramatisch.",
+     "en": "From May 1952, the refugee problem for West Berlin worsened dramatically.",
+     "look": "a packed tram car driving through a street in Berlin"
+    },
+    {
+     "text": "Am dreißigsten Juli neunzehnhundertzweiundfünfzig wurde der Grundstein für das Notaufnahmelager Marienfelde gelegt.",
+     "en": "On July 30, 1952, the foundation stone was laid for the Marienfelde emergency reception camp.",
+     "look": "workers laying bricks on a large construction site"
+    }
+   ]
+  },
+  {
+   "title": "Das Notaufnahmelager Marienfelde",
+   "lines": [
+    {
+     "text": "Seit neunzehnhundertachtundvierzig zogen zunehmend Menschen aus der damaligen Sowjetischen Besatzungszone in die westlichen Zonen und nach West-Berlin.",
+     "en": "Since 1948, increasingly people moved from the former Soviet occupation zone to the western zones and to West Berlin.",
+     "look": "people with suitcases walking along a street in a city"
+    },
+    {
+     "text": "Speziell für Berlin war dieser Zustrom angesichts der katastrophalen Versorgung mit Wohnraum ein wirklich großes Problem.",
+     "en": "Especially for Berlin, this influx was a really big problem given the catastrophic housing supply.",
+     "look": "crowded people standing in a damaged urban neighborhood"
+    },
+    {
+     "text": "Am achtzehnten Januar neunzehnhundertfünfzig wurde eine Notaufnahmestelle in der Kuno-Fischer-Straße in Berlin-Charlottenburg eröffnet.",
+     "en": "On 18 January 1950, an emergency reception center opened in Kuno-Fischer-Straße in Berlin-Charlottenburg.",
+     "look": "an old brick building facade with windows facing a street"
+    },
+    {
+     "text": "Der Grenzsicherungsbeschluss vom sechsundzwanzigsten Mai neunzehnhundertzweiundfünfzig versperrte schnell die Fluchtwege über die innerdeutsche Grenze.",
+     "en": "The border security decree of 26 May 1952 quickly blocked escape routes across the inner-German border.",
+     "look": "a metal wire fence stretching across an open landscape"
+    },
+    {
+     "text": "Lediglich die städtische Sektorengrenze zwischen West- und Ost-Berlin blieb zu diesem Zeitpunkt noch relativ unkontrolliert passierbar.",
+     "en": "Only the urban sector border between West and Ost-Berlin remained relatively uncontrolled and passable at this time.",
+     "look": "pedestrians walking past a street corner with sector signs"
+    },
+    {
+     "text": "Wegen der steigenden Zahlen waren die städtischen Einrichtungen zur Aufnahme der ankommenden Flüchtlinge völlig überfüllt.",
+     "en": "Because of rising numbers, the municipal facilities for receiving arriving refugees were completely overcrowded.",
+     "look": "many people sitting closely together in a large indoor hall"
+    },
+    {
+     "text": "Das Gelände an der Marienfelder Allee war damals Eigentum des Bundes in Berlin.",
+     "en": "The site on Marienfelder Allee was property of the federal government in Berlin back then.",
+     "look": "an empty plot of land surrounded by trees and distant houses"
+    },
+    {
+     "text": "Die Nähe zum Flughafen Tempelhof und die Anbindung an die S-Bahn waren ausschlaggebend für diesen Standort.",
+     "en": "The proximity to Tempelhof Airport and the connection to the S-Bahn were decisive for this location.",
+     "look": "an airplane flying low over city rooftops near railway tracks"
+    },
+    {
+     "text": "Am vierzehnten April neunzehnhundertdreiundfünfzig wurde der erste Teilabschnitt des Lagers mit zehn Wohnblocks eingeweiht.",
+     "en": "On 14 April 1953, the first section of the camp with ten residential blocks was inaugurated.",
+     "look": "several newly built multi-story residential buildings in a row",
+     "tag": "14. APRIL 1953"
+    },
+    {
+     "text": "Dieser erste Abschnitt bot Platz für ungefähr zweitausend Flüchtlinge aus der DDR.",
+     "en": "This first section provided space for approximately 2,000 refugees from the GDR.",
+     "look": "people entering the doorway of a modern apartment building"
+    },
+    {
+     "text": "Der reguläre Betrieb im zentralen Notaufnahmelager Marienfelde begann dann im August neunzehnhundertdreiundfünfzig.",
+     "en": "Regular operation in the central Marienfelde emergency reception camp then began in August 1953.",
+     "look": "people walking through the entrance gate of a camp facility"
+    }
+   ]
+  },
+  {
+   "title": "Die Sektorengrenze 1959",
+   "lines": [
+    {
+     "text": "Ab Mai neunzehnhundertzweiundfünfzig verschärfte sich die Situation im westlichen Teil der Stadt drastisch.",
+     "en": "From May 1952, the situation in the western part of the city sharpened drastically.",
+     "look": "people standing in a crowded street in Berlin"
+    },
+    {
+     "text": "Für West-Berlin entwickelte sich das Flüchtlingsproblem in dieser Phase zu einer enormen Belastung.",
+     "en": "For West Berlin, the refugee problem developed into an enormous burden during this phase.",
+     "look": "crowds of people waiting outside a registration building"
+    },
+    {
+     "text": "Ein folgenschwerer Beschluss der Behörden im Osten veränderte die Lage im Mai neunzehnhundertzweiundfünfzig grundlegend.",
+     "en": "A consequential decision by the authorities in the east fundamentally changed the situation in May 1952.",
+     "look": "guards standing near a barrier at a border area"
+    },
+    {
+     "text": "Die direkten Wege aus der Provinz in den Westen existierten von diesem Moment an nicht mehr.",
+     "en": "The direct paths from the province to the west no longer existed from this moment on.",
+     "look": "an empty dirt road leading towards a distant horizon"
+    },
+    {
+     "text": "Lediglich ein einziger Bereich blieb von diesen strengen Absperrungen vorerst noch vollkommen verschont.",
+     "en": "Only a single area remained completely spared from these strict cordons for the time being.",
+     "look": "an empty city street crossing between buildings in an urban area"
+    },
+    {
+     "text": "Menschen konnten diesen verbleibenden Übergang ohne große Kontrollen in beide Richtungen überqueren.",
+     "en": "People could cross this remaining transition in both directions without major controls.",
+     "look": "people crossing a city street with traffic in the background"
+    },
+    {
+     "text": "Genau dieser Umstand machte den Weg in den westlichen Teil der geteilten Stadt möglich.",
+     "en": "Exactly this circumstance made the path into the western part of the divided city possible.",
+     "look": "a street sign indicating a city district in Berlin"
+    },
+    {
+     "text": "Die städtischen Einrichtungen zur Aufnahme der ankommenden Menschen gerieten dadurch schnell an ihre Grenzen.",
+     "en": "The municipal facilities for receiving the arriving people quickly reached their limits as a result.",
+     "look": "a long line of people waiting outside a brick building"
+    },
+    {
+     "text": "Das Notaufnahmelager in Marienfelde und die älteren Dienststellen mussten die großen Menschenmengen bewältigen.",
+     "en": "The emergency reception camp in Marienfelde and the older offices had to cope with the large crowds.",
+     "look": "the entrance area of a large camp building with people entering"
+    }
+   ]
+  },
+  {
+   "title": "Strafrecht in der DDR",
+   "lines": [
+    {
+     "text": "Wer in der Deutschen Demokratischen Republik die Grenze ohne Erlaubnis übertreten wollte, der beging eine schwere Straftat.",
+     "en": "Anyone who crossed the border in the German Democratic Republic without permission committed a serious criminal offense.",
+     "look": "a barbed wire fence running through an open field in the countryside"
+    },
+    {
+     "text": "Dieser ungesetzliche Grenzübertritt galt rechtlich als ein Vergehen gegen die staatliche und öffentliche Ordnung des Staates.",
+     "en": "This illegal border crossing was legally considered an offense against the state and public order.",
+     "look": "a close-up of a heavy iron gate locking shut with a large key"
+    },
+    {
+     "text": "Die zuständigen Behörden stuften den Versuch der Flucht in die Bundesrepublik Deutschland ausdrücklich als strafbare Handlung ein.",
+     "en": "The competent authorities explicitly classified the attempt to flee to the Federal Republic of Germany as a punishable act.",
+     "look": "a wooden desk with official documents and a stamp pad lying on top"
+    },
+    {
+     "text": "Das Gesetz aus dem Jahr neunzehnhundertzweiundfünfzig nannte im Paragraphen acht eine konkrete Gefängnisstrafe für die Täter.",
+     "en": "The 1954 law named a concrete prison sentence for the perpetrators in paragraph 8.",
+     "look": "a hand turning the pages of an old legal document folder"
+    },
+    {
+     "text": "Im neunzehnhundertneunundfünfzigsten Jahr drohte den Menschen für diesen ungesetzlichen Schritt eine Haftstrafe von drei Jahren.",
+     "en": "In the year 1959, people faced a prison sentence of three years for this illegal step.",
+     "look": "a calendar page showing the year 1959 hanging on a white wall"
+    },
+    {
+     "text": "Alternativ dazu stand den Gerichten damals auch eine Geldstrafe als rechtliche Maßnahme zur Verfügung.",
+     "en": "Alternatively, the courts also had a fine available as a legal measure at the time.",
+     "look": "a pile of old coins and banknotes lying on a wooden table"
+    },
+    {
+     "text": "Mit dem Inkrafttreten des Strafgesetzbuchs änderten sich die rechtlichen Vorgaben für die Verfolgung von Grenzübertritten.",
+     "en": "With the entry into force of the penal code, the legal requirements for prosecuting border crossings changed.",
+     "look": "a modern law book standing upright on a shelf next to other books"
+    },
+    {
+     "text": "Für leichtere Fälle blieb im Paragraphen acht des Paßgesetzes eine separate Bestimmung für die Urteilsfindung erhalten.",
+     "en": "For lighter cases, a separate provision for sentencing was retained in paragraph 8 of the Passport Act.",
+     "look": "a magnifying glass lying on top of a typewritten page with paragraphs"
+    },
+    {
+     "text": "Diese Geldstrafe belief sich in den betroffenen Verfahren auf Summen zwischen zehn und dreihundert Mark.",
+     "en": "This fine amounted to sums between 10 and 300 marks in the affected proceedings.",
+     "look": "paper money and coins being counted by hand on a counter",
+     "tag": "300 MARK"
+    }
+   ]
+  },
+  {
+   "title": "Gesetze und Passkontrolle",
+   "lines": [
+    {
+     "text": "Nach dem Passgesetz aus dem Jahr neunzehnhundertvierundfünfzig brauchten deutsche Staatsangehörige ein im Pass eingetragenes Visum.",
+     "en": "According to the 1954 Passport Act, German citizens needed a visa entered in their passport.",
+     "look": "an open passport held in hands with an official stamp inside"
+    },
+    {
+     "text": "Dieses Dokument war zwingend erforderlich, wenn jemand das Gebiet der Deutschen Demokratischen Republik nach dem Ausland verlassen wollte.",
+     "en": "This document was mandatory if someone wanted to leave the territory of the German Democratic Republic for abroad.",
+     "look": "a person showing identity documents at a border checkpoint"
+    },
+    {
+     "text": "Für die Ausstellung von Pässen und Visa war im Inland das Ministerium für Auswärtige Angelegenheiten zuständig.",
+     "en": "The Ministry of Foreign Affairs was domestically responsible for issuing passports and visas.",
+     "look": "an official desk in a government office with stamps and paper documents"
+    },
+    {
+     "text": "Wer damals solche offiziellen Wege nicht nutzen konnte oder wollte, suchte nach anderen Möglichkeiten für den Grenzübertritt.",
+     "en": "Those who could or would not use such official paths back then looked for other ways to cross the border.",
+     "look": "feet walking on a dirt path near a border fence"
+    },
+    {
+     "text": "Visafreie Privatreisen gab es im Alltag lediglich unter ganz bestimmten und streng geregelten gesetzlichen Bedingungen.",
+     "en": "Visa-free private travel in everyday life only existed under very specific and strictly regulated legal conditions.",
+     "look": "a train standing at a station platform with passengers looking out windows"
+    },
+    {
+     "text": "Solche Erleichterungen für private Fahrten galten ausschließlich für das sozialistische Ausland in Verbindung mit einer speziellen Reiseanlage.",
+     "en": "Such facilities for private trips applied exclusively to socialist foreign countries in connection with a special travel document.",
+     "look": "close-up of a travel document and a railway ticket on a wooden table"
+    },
+    {
+     "text": "Viele Menschen versuchten deshalb trotz aller Kontrollen, die Sektorengrenze nach West-Berlin ohne Papiere und ohne offizielle Genehmigung zu überqueren.",
+     "en": "Many people therefore tried despite all controls to cross the sector border to West Berlin without papers and without official permission.",
+     "look": "people walking through a crowded street in a divided city"
+    },
+    {
+     "text": "Dahinter stand oft die Sorge um die persönliche Freiheit und die schwierigen Bedingungen in der sowjetischen Zone.",
+     "en": "Behind this was often the concern for personal freedom and the difficult conditions in the Soviet zone.",
+     "look": "an elderly person looking thoughtfully out of a window"
+    },
+    {
+     "text": "Die Behörden im Osten stuften diesen illegalen Schritt als schwere Straftat und als Angriff auf die staatliche Ordnung ein.",
+     "en": "The authorities in the east classified this illegal step as a serious crime and an attack on state order.",
+     "look": "a large courtroom with empty wooden benches and an elevated desk"
+    }
+   ]
+  },
+  {
+   "title": "Kein legales Verlassen",
+   "lines": [
+    {
+     "text": "Wer das westliche Ausland dauerhaft erreichen wollte, fand bis zum Ende des Jahres neunzehnhundertachtundachtzig keine gesetzliche Grundlage dafür.",
+     "en": "Anyone who wanted to reach the western foreign countries permanently found no legal basis for it until the end of 1988.",
+     "look": "a person holding a travel document at a desk"
+    },
+    {
+     "text": "Ein offizieller Antrag war nötig, um überhaupt eine Chance auf Veränderung zu bekommen.",
+     "en": "An official application was necessary to even get a chance of change.",
+     "look": "hands filling out a paper form with a pen"
+    },
+    {
+     "text": "Doch die Hürden für diesen Schritt waren im Alltag enorm hoch und von Anfang an streng geregelt.",
+     "en": "However, the hurdles for this step were enormously high in everyday life and strictly regulated from the start.",
+     "look": "a closed office door with a sign"
+    },
+    {
+     "text": "Bis zum ersten Januar neunzehnhundertneunundachtzig mussten ablehnende Entscheidungen über Anträge auf Ausreise nicht begründet werden.",
+     "en": "Until January 1, 1989, negative decisions on applications for exit did not have to be justified.",
+     "look": "a stamped document lying on a wooden table"
+    },
+    {
+     "text": "Betroffene Menschen bekamen einfach einen negativen Bescheid ohne jede Erklärung der zuständigen Stellen.",
+     "en": "Affected people simply received a negative decision without any explanation from the responsible authorities.",
+     "look": "a person looking sadly at a letter"
+    },
+    {
+     "text": "Wer damals solch eine ablehnende Antwort erhielt, stand vor verschlossenen Türen im eigenen Land.",
+     "en": "Anyone who received such a rejection answer back then stood before closed doors in their own country.",
+     "look": "a person walking away down an empty street"
+    },
+    {
+     "text": "Eine rechtliche Handhabe gegen den negativen Bescheid fehlte den Antragstellern völlig.",
+     "en": "Applicants completely lacked any legal recourse against the negative decision.",
+     "look": "empty shelves in a small archive room"
+    },
+    {
+     "text": "Der offizielle Weg blieb für viele Menschen damit dauerhaft versperrt und schien aussichtslos.",
+     "en": "The official path thus remained permanently blocked for many people and seemed hopeless.",
+     "look": "a person looking out of a window"
+    },
+    {
+     "text": "Andere Optionen zur dauerhaften Übersiedlung gab es im gesetzlichen Rahmen schlichtweg nicht.",
+     "en": "Other options for permanent relocation simply did not exist within the legal framework.",
+     "look": "a person standing alone on a sidewalk"
+    },
+    {
+     "text": "Die Gesetze ließen den Bürgern keinen Raum für eigene Lebensentwürfe im westlichen Ausland.",
+     "en": "The laws left citizens no room for their own life plans in western foreign countries.",
+     "look": "a person walking past a brick wall"
+    },
+    {
+     "text": "Jeder Versuch einer dauerhaften Veränderung stieß so auf unüberwindbare bürokratische Hürden.",
+     "en": "Every attempt at permanent change thus encountered insurmountable bureaucratic hurdles.",
+     "look": "a stack of paper documents on a desk"
+    }
+   ]
+  },
+  {
+   "title": "Grenzregime und Schüsse",
+   "lines": [
+    {
+     "text": "Nach Paragraph siebenundzwanzig des Grenzgesetzes vom fünfundzwanzigsten März neunzehnhundertzweiundachtzig waren die Grenztruppen der deutschen demokratischen Republik zur Anwendung von Schusswaffen befugt.",
+     "en": "According to Article 27 of the Border Law of 25 March 1982, the border troops of the German Democratic Republic were authorized to use firearms.",
+     "look": "armed border guards standing next to a watchtower near a fence",
+     "tag": "§ 27 GRENZG."
+    },
+    {
+     "text": "Der Schusswaffengebrauch war den Grenzsoldaten zur Verhinderung einer Straftat erlaubt, wenn diese sich den Umständen nach als ein Verbrechen darstellte.",
+     "en": "The use of firearms was permitted for border soldiers to prevent a criminal offense if it turned out to be a crime under the circumstances.",
+     "look": "a soldier looking through binoculars across a wide open strip of land"
+    },
+    {
+     "text": "Als Verbrechen galten nach den Gesetzen unter anderem vorsätzlich begangene gesellschaftsgefährliche Straftaten, die eine Freiheitsstrafe von mindestens zwei Jahren vorsahen.",
+     "en": "According to the laws, crimes included intentionally committed socially dangerous offenses that provided for a prison sentence of at least two years.",
+     "look": "heavy metal bars and barbed wire blocking a city street"
+    },
+    {
+     "text": "Durch diese rechtliche Einordnung wurde jeder ungenaue Grenzübertritt mit Hilfsmitteln automatisch zu einem schweren Fall mit einer erhöhten Strafandrohung.",
+     "en": "Through this legal classification, any inaccurate border crossing with aids automatically became a severe case with an increased threat of punishment.",
+     "look": "document pages with typed legal text under a desk lamp"
+    },
+    {
+     "text": "Da die Grenzsoldaten nur bei Verbrechen zur Schusswaffe greifen durften, schufen die Behörden damit die rechtliche Grundlage für den Waffeneinsatz.",
+     "en": "Since the border soldiers were only allowed to use firearms in the case of crimes, the authorities thus created the legal basis for weapon use.",
+     "look": "a rifle leaning against the wall inside a concrete guard post"
+    },
+    {
+     "text": "Die Abgrenzung zwischen Vergehen und Verbrechen orientierte sich exakt an der Androhung einer Freiheitsstrafe von über zwei Jahren.",
+     "en": "The distinction between misdemeanors and crimes was based precisely on the threat of a prison sentence of over two years.",
+     "look": "an old typewriter standing on a wooden table in an office"
+    },
+    {
+     "text": "Nach tödlichen Schüssen an der Sektorengrenze gab es für die beteiligten Schützen eine ganz besondere Behandlung durch die staatlichen Stellen.",
+     "en": "After fatal shots at the sector border, the involved shooters received a very special treatment by the state authorities.",
+     "look": "medals and military awards lying on a dark cloth surface"
+    },
+    {
+     "text": "Die Grenzschützer wurden nach solchen Vorfällen belobigt und ausgezeichnet sowie mit einer geringfügigen Belohnung bedacht.",
+     "en": "Following such incidents, the border guards were commended and decorated as well as given a minor reward.",
+     "look": "a military document with stamps and signatures on a desk"
+    },
+    {
+     "text": "Ermittlungen in straf- oder disziplinarrechtlicher Hinsicht wurden wegen der tödlichen Schüsse an der Grenze niemals gegen die Schützen geführt.",
+     "en": "Investigations under criminal or disciplinary law were never conducted against the shooters because of the fatal shots at the border.",
+     "look": "an empty hallway with closed doors in an administrative building"
+    }
+   ]
+  },
+  {
+   "title": "Flüchtlingsströme und Verwaltung",
+   "lines": [
+    {
+     "text": "Die neue Einrichtung befand sich damals in der Kuno-Fischer-Straße und nahm die ersten ankommenden Flüchtlinge auf.",
+     "en": "The new facility was located at the time on Kuno-Fischer-Straße and took in the first arriving refugees.",
+     "look": "people standing in front of an office building waiting"
+    },
+    {
+     "text": "Das neue zentrale Lager befand sich im Berliner Ortsteil Marienfelde und übernahm ab da die Abwicklung.",
+     "en": "The new central camp was located in the Berlin district of Marienfelde and took over the processing from then on.",
+     "look": "panoramic view of low-rise camp buildings and trees"
+    },
+    {
+     "text": "Die städtischen Einrichtungen zur Unterbringung und Registrierung der vielen Flüchtlinge waren in dieser Zeit völlig überfüllt.",
+     "en": "The municipal facilities for housing and registering the many refugees were completely overcrowded during this time.",
+     "look": "crowded rooms with people sitting on benches and waiting"
+    },
+    {
+     "text": "Der damalige Berliner Senator für Sozialwesen Otto Friedrich Bach kämpfte an vorderster Front gegen die große Flüchtlingsnot.",
+     "en": "The Berlin Senator for Social Affairs at the time, Otto Friedrich Bach, fought on the front line against the great refugee hardship.",
+     "look": "a man in a suit looking out of an office window"
+    },
+    {
+     "text": "Gleichzeitig musste er sich bei der Bewältigung der Ströme mit der damals schwierigen Bonner Bürokratie auseinandersetzen.",
+     "en": "At the time, he also had to deal with the difficult Bonn bureaucracy while managing the streams of people.",
+     "look": "stacks of paper files on a wooden office desk"
+    }
+   ]
+  },
+  {
+   "title": "Der Häftlingsfreikauf",
+   "lines": [
+    {
+     "text": "Im Jahr nach der Errichtung der Berliner Mauer begann die Bundesregierung mit einer ganz besonderen Aktion.",
+     "en": "In the year after the construction of the Berlin Wall, the federal government began a very special action.",
+     "look": "people walking past a concrete wall in a divided city"
+    },
+    {
+     "text": "Sie fing an, politische Häftlinge aus den Gefängnissen im Osten der Stadt in den Westen freizukaufen.",
+     "en": "She began to buy political prisoners out of prisons in the east of the city to the west.",
+     "look": "heavy iron prison doors opening in an old building"
+    },
+    {
+     "text": "Bis zum Fall der Mauer kaufte die Bundesregierung auf diesem Weg circa fünfunddreißigtausend politische Gefangene frei.",
+     "en": "Until the fall of the Wall, the federal government bought approximately 35,000 political prisoners free in this way.",
+     "look": "a large group of people walking together across a square"
+    },
+    {
+     "text": "Dafür floss eine enorme Summe an Geld aus der Bundesrepublik in die Kassen der Deutschen Demokratischen Republik.",
+     "en": "An enormous sum of money flowed from the Federal Republic into the coffers of the German Democratic Republic.",
+     "look": "piles of German banknotes stacked on a dark wooden table"
+    },
+    {
+     "text": "Insgesamt sollen dreieinhalb Milliarden Mark bei diesen streng geheimen Freikäufen in den Osten geflossen sein.",
+     "en": "A total of 3.5 billion marks are said to have flowed into the east during these strictly secret purchases.",
+     "look": "a metal suitcase being slowly closed in an office room"
+    },
+    {
+     "text": "Diese Menschen hatten oft jahrelang in Haft gesessen, weil sie den Weg in den Westen gesucht hatten.",
+     "en": "These people had often spent years in prison because they had sought the way to the west.",
+     "look": "barbed wire fence viewed from a gloomy angle"
+    },
+    {
+     "text": "Der Staat hatte ihre Fluchtversuche als schwere Straftaten gegen die öffentliche Ordnung und Sicherheit gewertet.",
+     "en": "The state had judged their escape attempts as serious crimes against public order and security.",
+     "look": "a dark courtroom with empty wooden benches and a large desk"
+    },
+    {
+     "text": "Viele von ihnen saßen in den Gefängnissen, weil sie ohne Erlaubnis die Grenze überquert hatten.",
+     "en": "Many of them sat in prisons because they had crossed the border without permission.",
+     "look": "iron prison bars seen from the inside looking out"
+    },
+    {
+     "text": "Mit dem Freikauf endete für die Betroffenen die harte Haftzeit und der Weg nach West-Berlin stand offen.",
+     "en": "With the buyout, the hard imprisonment ended for those affected and the path to West Berlin was open.",
+     "look": "a passenger train arriving at a central railway station platform"
+    },
+    {
+     "text": "Tausende Familien wurden durch diese Zahlungen im Laufe der Jahre aus den Gefängnissen herausgeholt.",
+     "en": "Thousands of families were brought out of prisons by these payments over the course of the years.",
+     "look": "family members hugging each other joyfully at a station entrance"
+    },
+    {
+     "text": "Die Bundesregierung organisierte die Busse und den Transport, um die Menschen in Sicherheit zu bringen.",
+     "en": "The federal government organized the buses and transport to bring the people to safety.",
+     "look": "a white bus driving along a wide road towards a city"
+    },
+    {
+     "text": "Im Notaufnahmelager erhielten die Ankommenden dann die erste Versorgung nach ihrer langen Gefangenschaft.",
+     "en": "In the emergency reception camp, the arrivals then received their first care after their long imprisonment.",
+     "look": "people entering a large brick building through wide doors",
+     "tag": "35.000 HÄFTLIN"
+    }
+   ]
+  },
+  {
+   "title": "Zahlen des Freikaufs",
+   "lines": [
+    {
+     "text": "Die Bundesregierung kaufte in den vergangenen Jahren zahlreiche politische Gefangene aus den Gefängnissen des Ostens frei.",
+     "en": "The federal government bought numerous political prisoners out of the prisons in the east in recent years.",
+     "look": "a row of barred prison windows seen from the outside"
+    },
+    {
+     "text": "Hinter diesen Freikaufen standen oft jahrelange Haftstrafen für Menschen, die zuvor ihre Heimat verlassen wollten.",
+     "en": "Behind these buyouts were often years of imprisonment for people who previously wanted to leave their homeland.",
+     "look": "heavy iron prison doors closing shut"
+    },
+    {
+     "text": "Auf der Seite der Behörden im Osten gab es für die Abwicklung eine ganz konkrete zuständige Stelle.",
+     "en": "On the side of the authorities in the east, there was a very specific responsible office for processing.",
+     "look": "an official sitting at a large wooden desk in an office"
+    },
+    {
+     "text": "Das Sekretariat des Ministers zur Durchführung von Sonderaufgaben übernahm diese Aufgabe unter einer festen Leitung.",
+     "en": "The Secretariat of the Minister for Special Tasks took over this task under a fixed leadership.",
+     "look": "stamping documents with a red ink stamp on a desk"
+    },
+    {
+     "text": "An der Spitze dieser speziellen Dienststelle stand damals ein Mann mit klaren militärischen Rängen.",
+     "en": "At the head of this special department at the time stood a man with clear military ranks.",
+     "look": "a man in a uniform looking over papers in a room"
+    },
+    {
+     "text": "Oberst Heinz Volpert leitete diese sensiblen Vorgänge auf der östlichen Seite der Stadt.",
+     "en": "Colonel Heinz Volpert led these sensitive processes on the eastern side of the city.",
+     "look": "a close-up of a hand signing a document with a fountain pen"
+    },
+    {
+     "text": "Die finanziellen Forderungen für solche Freilassungen waren enorm hoch und belasteten die Kassen der Republik.",
+     "en": "The financial demands for such releases were enormously high and burdened the republic's coffers.",
+     "look": "stacks of German currency notes lying on a table"
+    },
+    {
+     "text": "Ein einzelnes Beispiel zeigt die genauen Kosten für ein solches Menschengeschäft im Alltag der Teilung.",
+     "en": "A single example shows the exact costs for such a human trade in the everyday life of the division.",
+     "look": "a family looking through a window onto a street"
+    },
+    {
+     "text": "Im Jahre neunzehnhundertachtundsiebzig zahlte die Bundesregierung für die Freilassung genau ein Hunderttausend Mark.",
+     "en": "In the year 1978, the federal government paid exactly 100,000 marks for the release.",
+     "look": "counting bundles of paper banknotes on a counter",
+     "tag": "100.000 MARK"
+    },
+    {
+     "text": "Mit diesem Geld wurde damals die Freiheit für ein einzelnes Ehepaar mit einem Kind erkauft.",
+     "en": "With this money, freedom for a single married couple with a child was bought back then.",
+     "look": "a father and mother standing together with their child outdoors"
+    },
+    {
+     "text": "Zuvor hatten die Eltern über neunzehn Monate lang in den harten Haftanstalten gesessen.",
+     "en": "Previously, the parents had spent over nineteen months in the harsh detention facilities.",
+     "look": "a dark corridor inside an old stone prison building"
+    }
+   ]
+  },
+  {
+   "title": "Das Ende der Grenzsperre",
+   "lines": [
+    {
+     "text": "Im Herbst neunzehnhundertneunundachtzig veränderten sich die rechtlichen Grundlagen für Reisen in der DDR grundlegend.",
+     "en": "In autumn 1989, the legal basis for travel in the GDR changed fundamentally.",
+     "look": "people standing on a street holding papers and documents in their hands"
+    },
+    {
+     "text": "Gemäß Beschluss des Ministerrats vom neunten November neunzehnhundertneunundachtzig konnten Privatreisen in das Ausland beantragt werden.",
+     "en": "According to the Council of Ministers' decision of 9 November 1989, private trips abroad could be applied for.",
+     "look": "a public notice posted on a wall surrounded by reading citizens"
+    },
+    {
+     "text": "Einige Monate darauf trat schließlich das neue Reisegesetz am ersten Februar neunzehnhundertneunzig in Kraft.",
+     "en": "A few months later, the new travel law finally came into force on 1 February 1990.",
+     "look": "politicians sitting at a large wooden table in a parliament building"
+    },
+    {
+     "text": "Die Gesetzgebung passte sich in dieser Zeit den massiven gesellschaftlichen Veränderungen und dem Druck der Bevölkerung an.",
+     "en": "During this time, legislation adapted to the massive social changes and the pressure from the population.",
+     "look": "crowds of people walking closely together on a wide city boulevard"
+    },
+    {
+     "text": "Kurz darauf folgte ein weiterer entscheidender Schritt zur Reformierung des bisher geltenden Strafrechts.",
+     "en": "Shortly afterwards, another decisive step followed to reform the previously applicable criminal law.",
+     "look": "close-up of a heavy leather-bound law book lying on a dark wooden desk"
+    },
+    {
+     "text": "Gemäß Paragraph eins des sechsten Strafrechtsänderungsgesetzes vom neunundzwanzigsten Juni neunzehnhundertneunzig gab es eine wichtige Änderung.",
+     "en": "According to Article 1 of the 6th Criminal Law Amendment Act of 29 June 1990, there was an important change.",
+     "look": "a hand slowly turning the pages of an official printed government document"
+    },
+    {
+     "text": "Mit Wirkung zum ersten Juli neunzehnhundertneunzig wurde Paragraph zweihundertdreizehn des Strafgesetzbuches entsprechend umformuliert.",
+     "en": "With effect from 1 July 1990, Paragraph 213 of the Criminal Code was amended accordingly.",
+     "look": "a person using a fountain pen to write notes on a piece of paper"
+    },
+    {
+     "text": "Damit endeten die alten strafrechtlichen Verfolgungen für ungesetzliches Verlassen der Grenze auf diese Weise.",
+     "en": "This ended the old criminal prosecutions for unauthorized leaving of the border in this way.",
+     "look": "an empty metal border barrier standing open on an asphalt road"
+    },
+    {
+     "text": "Jahrzehntelang hatten diese Paragraphen das Leben von Tausenden Menschen bestimmt und harte Strafen bedeutet.",
+     "en": "For decades, these paragraphs had determined the lives of thousands of people and meant harsh punishments.",
+     "look": "black and white archival photographs of border fortifications pinned to a wall"
+    },
+    {
+     "text": "Nun öffneten sich die Wege für die Bürger dauerhaft und die Kontrollen an den Übergängen wichen neuen Regelungen.",
+     "en": "Now the paths for citizens opened permanently and the controls at the crossings gave way to new regulations.",
+     "look": "cars driving past a dismantled checkpoint where guards used to stand"
+    },
+    {
+     "text": "Die historischen Barrieren verschwanden nach fast einem halben Jahrhundert aus dem Stadtbild von Berlin.",
+     "en": "The historical barriers disappeared from the cityscape of Berlin after almost half a century.",
+     "look": "workers using tools to dismantle metal fences under an open sky",
+     "tag": "1. JULI 1990"
+    }
+   ]
+  },
+  {
+   "title": "Gedenken in Marienfelde",
+   "lines": [
+    {
+     "text": "Im Jahre neunzehnhundertdreiundneunzig wurde der Verein Erinnerungsstätte Notaufnahmelager Marienfelde gegründet, um an diese historische Entwicklung zu erinnern.",
+     "en": "In 1993, the Marienfelde Emergency Reception Camp Memorial association was founded to remember this historical development.",
+     "look": "a brick building with a sign and visitors walking outside"
+    },
+    {
+     "text": "Fünf Jahre darauf stufte die Enquete-Kommission des Deutschen Bundestags die Stätte als Gedenkstätte von gesamtstaatlicher Bedeutung ein.",
+     "en": "Five years later, the Enquete Commission of the German Bundestag classified the site as a memorial of national significance.",
+     "look": "politicians sitting in a large assembly hall listening to a speech"
+    },
+    {
+     "text": "Im April zweitausendfünf wurde schließlich die Dauerausstellung Flucht im geteilten Deutschland auf rund vierhundertfünfzig Quadratmetern eröffnet.",
+     "en": "In April 2005, the permanent exhibition Escape in Divided Germany was finally opened on around 450 square meters.",
+     "look": "people walking through a modern museum exhibition with old photographs on the walls",
+     "tag": "450 QUADRATMET"
+    },
+    {
+     "text": "Diese Ausstellung zeigt den Weg der Menschen, die damals aus der Deutschen Demokratischen Republik in den Westteil flohen.",
+     "en": "This exhibition shows the path of the people who fled from the German Democratic Republic to the western part back then.",
+     "look": "visitors looking at historical documents and display cases in a museum"
+    },
+    {
+     "text": "Die historischen Quellen dokumentieren die strengen Kontrollen an der Grenze und die ständigen Gefahren für die Flüchtlinge.",
+     "en": "The historical sources document the strict controls at the border and the constant dangers for the refugees.",
+     "look": "close-up of old paper documents with black stamps and handwriting"
+    },
+    {
+     "text": "Die Gesetzgebung im Osten stufte einen solchen unerlaubten Grenzübertritt als schwere Straftat gegen die staatliche Ordnung ein.",
+     "en": "Legislation in the east classified such an unauthorized border crossing as a serious crime against state order.",
+     "look": "pages of an old law book resting on a wooden table"
+    },
+    {
+     "text": "Grenzsoldaten bekamen den Befehl, die Flucht mit allen Mitteln und notfalls durch den Einsatz von Schusswaffen zu verhindern.",
+     "en": "Border soldiers received the order to prevent the escape by all means and if necessary through the use of firearms.",
+     "look": "soldiers in uniform standing near a border post with binoculars"
+    },
+    {
+     "text": "Trotz dieser lebensgefährlichen Hindernisse versuchten zehntausende Menschen immer wieder, über die Sektorengrenze nach West-Berlin zu gelangen.",
+     "en": "Despite these life-threatening obstacles, tens of thousands of people repeatedly tried to reach West Berlin across the sector border.",
+     "look": "silhouettes of people walking across an open field towards a city skyline"
+    },
+    {
+     "text": "Im Notaufnahmelager Marienfelde erhielten die Ankommenden nach ihrer beschwerlichen Flucht die dringend notwendige erste Betreuung und Versorgung.",
+     "en": "In the Marienfelde emergency reception camp, the arrivals received the urgently needed initial care and supply after their arduous escape.",
+     "look": "people carrying suitcases arriving at the entrance of a camp building"
+    },
+    {
+     "text": "Diese Dokumentation basierte ausschließlich auf den erhaltenen schriftlichen Quellen und den amtlichen Bestimmungen der damaligen Zeit.",
+     "en": "This documentation was based exclusively on the preserved written sources and the official regulations of that time.",
+     "look": "an archivist carefully turning the pages of an old heavy file in a library"
+    }
+   ]
+  }
+ ]
+}
