@@ -20,7 +20,8 @@
    "2026-11-29T00:58:35Z"
   ],
   "mauerbau": [
-   "2026-11-29T02:13:49Z"
+   "2026-11-29T02:13:49Z",
+   "2026-11-30T01:48:38Z"
   ],
   "care-pakete": [
    "2026-11-29T03:29:12Z",
@@ -39,13 +40,14 @@
   "run-46214810171-1",
   "run-46220565277-1",
   "run-46285955897-1",
-  "run-46326596692-1"
+  "run-46326596692-1",
+  "run-46332553306-1"
  ],
  "topic_fails": {
   "waehrungsreform": 1,
   "hungerwinter": 2,
   "mauerbau": 1,
   "care-pakete": 2,
-  "truemmerfrauen": 1
+  "truemmerfrauen": 2
  }
 }

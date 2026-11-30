@@ -158,7 +158,8 @@
     "germany rebuilding",
     "rebuilding germany"
    ],
-   "status": "ready"
+   "status": "skipped",
+   "skipped_why": "its build failed 2 times, last run 46332553306"
   },
   {
    "slug": "vertriebene",
