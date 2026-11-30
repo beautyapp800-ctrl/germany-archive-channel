@@ -298,7 +298,8 @@
     "berlin border",
     "berlin 1961"
    ],
-   "status": "ready"
+   "status": "skipped",
+   "skipped_why": "its build failed 2 times, last run 46337070980"
   },
   {
    "slug": "checkpoint-charlie",

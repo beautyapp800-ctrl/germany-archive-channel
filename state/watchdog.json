@@ -32,6 +32,9 @@
   "truemmerfrauen": [
    "2026-11-29T16:47:18Z",
    "2026-11-30T01:03:26Z"
+  ],
+  "vertriebene": [
+   "2026-11-30T02:33:55Z"
   ]
  },
  "noted": [
@@ -43,12 +46,13 @@
   "run-46220565277-1",
   "run-46285955897-1",
   "run-46326596692-1",
-  "run-46332553306-1"
+  "run-46332553306-1",
+  "run-46337070980-1"
  ],
  "topic_fails": {
   "waehrungsreform": 1,
   "hungerwinter": 2,
-  "mauerbau": 1,
+  "mauerbau": 2,
   "care-pakete": 2,
   "truemmerfrauen": 2
  }
