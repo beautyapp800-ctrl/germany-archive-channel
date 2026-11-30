@@ -252,8 +252,9 @@
     "berlin uprising",
     "east germany 1953"
    ],
-   "status": "queued",
-   "script_fails": 1
+   "status": "skipped",
+   "script_fails": 2,
+   "skipped_why": "its script failed 2 times: 'list' object has no attribute 'get'"
   },
   {
    "slug": "flucht-westberlin",
