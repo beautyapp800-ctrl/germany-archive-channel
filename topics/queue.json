@@ -252,7 +252,8 @@
     "berlin uprising",
     "east germany 1953"
    ],
-   "status": "queued"
+   "status": "queued",
+   "script_fails": 1
   },
   {
    "slug": "flucht-westberlin",
