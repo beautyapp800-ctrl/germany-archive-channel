@@ -1,0 +1,784 @@
+{
+ "slug": "vertriebene",
+ "title": "1946: Zwölf Millionen Neuanfänge – Flucht und Vertreibung in Deutschla",
+ "year_label": "1946",
+ "place": "Deutschland",
+ "hook_question": "Wie verkraftet ein zerstörtes Land zwölf Millionen Menschen ohne Dach über dem Kopf?",
+ "intro": "Die Dokumentation zeigt die Ankunft und Aufnahme von Millionen Vertriebenen im Nachkriegsdeutschland des Jahres 1946. Dabei werden die Vorgaben der Alliierten, die Unterbringung in den Besatzungszonen und die historischen Hintergründe beleuchtet.",
+ "hashtags": [
+  "#Vertriebene",
+  "#Flüchtlinge",
+  "#Nachkriegszeit",
+  "#Geschichte"
+ ],
+ "tags": [
+  "Vertriebene 1946",
+  "Flucht und Vertreibung",
+  "Potsdamer Abkommen",
+  "Heimatvertriebene",
+  "Besatzungszonen",
+  "Geschichte 1946",
+  "Zwangsumsiedlung",
+  "Nachkriegsjahre"
+ ],
+ "cover": {
+  "hero": "crowds of refugees with luggage walking on a dusty road in Germany 1946",
+  "hooks": [
+   "ZWÖLF MILLIONEN",
+   "NEUANFANG 1946",
+   "WO HIN?"
+  ],
+  "tag": "11.900.000 MENSCHEN",
+  "stamp": "VERTRIEBEN?"
+ },
+ "sources": [
+  {
+   "what": "Flucht und Vertreibung Deutscher aus Mittel- und Osteuropa 1945–1950",
+   "where": "de.wikipedia.org/wiki/Flucht_und_Vertreibung_Deutscher_aus_Mittel-_und_Osteuropa_1945–1950",
+   "revision": 272074317
+  },
+  {
+   "what": "Heimatvertriebener (Bundesvertriebenengesetz)",
+   "where": "de.wikipedia.org/wiki/Heimatvertriebener_(Bundesvertriebenengesetz)",
+   "revision": 270819238
+  },
+  {
+   "what": "Lastenausgleich",
+   "where": "de.wikipedia.org/wiki/Lastenausgleich",
+   "revision": 251215103
+  }
+ ],
+ "chapters": [
+  {
+   "title": "Zwölf Millionen Menschen auf der Flucht",
+   "lines": [
+    {
+     "text": "Zwischen neunzehnhundertvierundvierzig und neunzehnhundertachtundvierzig mussten genau elf Millionen neunhunderttausend Deutsche ihre Heimat verlassen.",
+     "en": "Between 1944 and 1948, exactly 11,900,000 Germans had to leave their homeland.",
+     "look": "people walking along a dusty road with bundles and carts",
+     "tag": "11.900.000"
+    },
+    {
+     "text": "Rund zwölf bis vierzehn Millionen Deutsche und deutschstämmige Angehörige waren insgesamt von Flucht und Vertreibung betroffen.",
+     "en": "Around 12 to 14 million Germans and people of German descent were affected by flight and expulsion in total.",
+     "look": "large groups of people waiting at a railway station next to luggage",
+     "tag": "14 MILLIONEN"
+    },
+    {
+     "text": "Diese Ereignisse fanden in den Jahren zwischen neunzehnhundertfünfundvierzig und neunzehnhundertfünfzig statt.",
+     "en": "These events took place in the years between 1945 and 1950.",
+     "look": "old black and white footage of a crowded train platform",
+     "tag": "1945-1950"
+    },
+    {
+     "text": "Etwa die Hälfte aller als Vertriebene bezeichneten Menschen war während des Krieges beim Herannahen der Front geflüchtet.",
+     "en": "About half of all people referred to as expellees had fled during the war as the front approached.",
+     "look": "families resting on the roadside next to horse-drawn wagons",
+     "tag": "HÄLFTE"
+    },
+    {
+     "text": "Die andere Hälfte war in den Nachkriegsjahren von den Maßnahmen betroffen.",
+     "en": "The other half was affected by the measures in the post-war years.",
+     "look": "people standing outside makeshift tents and wooden barracks",
+     "tag": "NACHKRIEG"
+    },
+    {
+     "text": "Die Vertreibungen betrafen die deutschen Ostgebiete sowie Ostmittel-, Ost- und Südosteuropa.",
+     "en": "The expulsions affected the German eastern territories as well as east-central, eastern, and southeastern Europe.",
+     "look": "an old map showing borders of eastern Europe",
+     "tag": "OSTEUROPA"
+    },
+    {
+     "text": "Auf der Potsdamer Konferenz im Jahr neunzehnhundertfünfundvierzig legten die Siegermächte USA, Sowjetunion und Großbritannien die Gebietsverluste fest.",
+     "en": "At the Potsdam Conference in 1945, the victorious powers USA, Soviet Union, and Great Britain determined the territorial losses.",
+     "look": "historic buildings with large flags hanging outside",
+     "tag": "POTSDAM"
+    },
+    {
+     "text": "Bereits im Februar neunzehnhundertfünfundvierzig hatte Josef Stalin auf der Konferenz von Jalta die Abtrennung polnischer Ostgebiete durchgesetzt.",
+     "en": "Already in February 1945, Joseph Stalin had enforced the separation of Polish eastern territories at the Yalta Conference.",
+     "look": "interior of a large meeting room with empty chairs around a heavy table",
+     "tag": "JALTA"
+    },
+    {
+     "text": "Die sowjetische Regierung und das Lubliner Komitee schlossen im Juli neunzehnhundertvierundvierzig einen Geheimvertrag.",
+     "en": "The Soviet government and the Lublin Committee concluded a secret treaty in July 1944.",
+     "look": "close-up of old historical documents on a wooden desk",
+     "tag": "GEHEIMVERTRAG"
+    },
+    {
+     "text": "Darin wurde die Grenze zwischen Polen und Deutschland entlang von Oder und Neiße festgelegt.",
+     "en": "In it, the border between Poland and Germany was defined along the Oder and Neisse rivers.",
+     "look": "a wide river flowing through a flat landscape under a grey sky",
+     "tag": "ODER-NEISSE"
+    },
+    {
+     "text": "Stalin trieb damit eine Westverschiebung Polens und eine ethnische Säuberung der betroffenen Gebiete voran.",
+     "en": "Stalin thus pushed forward a western shift of Poland and an ethnic cleansing of the affected areas.",
+     "look": "abandoned village street with damaged houses and no people",
+     "tag": "WESTVERSCHIEB"
+    },
+    {
+     "text": "Millionen Menschen verloren auf diese Weise ihre angestammte Heimat.",
+     "en": "Millions of people lost their ancestral homeland in this way.",
+     "look": "panoramic view of refugees walking across a bridge with belongings",
+     "tag": "HEIMAT"
+    }
+   ]
+  },
+  {
+   "title": "Die Beschlüsse von Jalta und Potsdam",
+   "lines": [
+    {
+     "text": "Diese Gebiete wandern damals an die Sowjetunion und verändern die politische Landkarte in Ostmitteleuropa grundlegend.",
+     "en": "These territories were then transferred to the Soviet Union and fundamentally changed the political map in East-Central Europe.",
+     "look": "a large old map being pointed at with a wooden stick by a man in a suit"
+    },
+    {
+     "text": "Wenige Monate später treffen sich die Alliierten im August neunzehnhundertfünfundvierzig zur Potsdamer Konferenz.",
+     "en": "A few months later, the Allies meet in August 1945 for the Potsdam Conference.",
+     "look": "several officers and politicians standing outside a large palace in front of parked cars"
+    },
+    {
+     "text": "Dort legen die Siegermächte die neuen Staatsgrenzen für die betroffenen Regionen in Ostmitteleuropa vorläufig fest.",
+     "en": "There, the victorious powers provisionally determine the new state borders for the affected regions in East-Central Europe.",
+     "look": "a close-up of hands drawing a red line on a large paper map with a thick pencil"
+    },
+    {
+     "text": "Zusätzlich wird in dem Potsdamer Abkommen über das Schicksal der dortigen deutschen Bevölkerung entschieden.",
+     "en": "In addition, the Potsdam Agreement decides the fate of the German population living there.",
+     "look": "old typewriters clacking with sheets of paper being inserted by office workers"
+    },
+    {
+     "text": "Das Dokument legt ausdrücklich fest, dass die Ausweisung der Deutschen in ordnungsgemäßer und humaner Weise erfolgen muss.",
+     "en": "The document explicitly states that the expulsion of the Germans must take place in an orderly and humane manner.",
+     "look": "people standing in a room looking at printed official notices on a wooden notice board"
+    },
+    {
+     "text": "Die historischen Entscheidungen dieser beiden Konferenzen prägen die dramatischen Ereignisse der kommenden Nachkriegsjahre massiv.",
+     "en": "The historical decisions of these two conferences massively shape the dramatic events of the coming post-war years.",
+     "look": "crowds of exhausted people walking along a dusty rural road carrying bundles and suitcases"
+    },
+    {
+     "text": "Millionen Menschen müssen ihre bisherige Heimat verlassen und den Weg in eine völlig ungewisse Zukunft antreten.",
+     "en": "Millions of people have to leave their previous homeland and embark on the path to a completely uncertain future.",
+     "look": "people sitting on wooden benches inside a crowded waiting room at a train station"
+    },
+    {
+     "text": "Die großen politischen Verschiebungen betreffen am Ende zwölf bis vierzehn Millionen Menschen in den verschiedenen Regionen.",
+     "en": "The major political shifts ultimately affect twelve to fourteen million people in the various regions.",
+     "look": "a wide shot of a railway platform filled with hundreds of people waiting with luggage",
+     "tag": "12-14 MILLIONE"
+    },
+    {
+     "text": "Diese enorme menschliche Tragödie ist das direkte Resultat der Neuordnung nach dem Ende des Zweiten Weltkrieges.",
+     "en": "This enormous human tragedy is the direct result of the reorganization after the end of the Second World War.",
+     "look": "ruined buildings and rubble fields stretching as far as the eye can see in a city center"
+    },
+    {
+     "text": "Die beteiligten Mächte der USA, der Sowjetunion und Großbritanniens schaffen damit Fakten für den gesamten Kontinent.",
+     "en": "The participating powers of the USA, the Soviet Union and Great Britain thus create facts for the entire continent.",
+     "look": "a large globe spinning slowly behind a desk with official documents piled on top"
+    }
+   ]
+  },
+  {
+   "title": "Grenzverschiebung an Oder und Neiße",
+   "lines": [
+    {
+     "text": "Ein Geheimvertrag legt im Sommer neunzehnhundertvierzigundvierzig eine neue Grenzlinie fest.",
+     "en": "A secret treaty in the summer of 1944 defines a new border line.",
+     "look": "a dark wooden desk with old paper maps and a fountain pen"
+    },
+    {
+     "text": "Das Abkommen wird am siebenundzwanzigsten Juli zwischen Polen und der Sowjetunion geschlossen.",
+     "en": "The agreement is concluded between Poland and the Soviet Union on 27 July.",
+     "look": "close-up of a vintage document with handwritten signatures in ink"
+    },
+    {
+     "text": "Die Grenze verläuft westlich von Swinemünde zur Oder und weiter zur Neiße.",
+     "en": "The border runs west of Swinemünde to the Oder and further to the Neisse.",
+     "look": "a wide river flowing through a flat landscape under a gray sky"
+    },
+    {
+     "text": "Stettin soll dabei auf der polnischen Seite verbleiben.",
+     "en": "Stettin is to remain on the Polish side.",
+     "look": "historic brick buildings along a harbor quay with small boats"
+    },
+    {
+     "text": "Die sowjetische Regierung hat zu diesem Zeitpunkt bereits Fakten geschaffen.",
+     "en": "The Soviet government has already created facts by this time.",
+     "look": "soldiers in uniform walking past damaged buildings in a city street"
+    },
+    {
+     "text": "Bereits einige Wochen zuvor wird die Verwaltungshoheit dieser Gebiete an Polen übertragen.",
+     "en": "Just a few weeks earlier, the administrative sovereignty of these areas is transferred to Poland.",
+     "look": "a group of men in civilian suits looking at a large wall map"
+    },
+    {
+     "text": "Die endgültige Festlegung der Westgrenze soll jedoch bis zu einer Friedenskonferenz warten.",
+     "en": "However, the final determination of the western border is to wait until a peace conference.",
+     "look": "an empty wooden conference table with chairs in a high-ceilinged room"
+    },
+    {
+     "text": "Bis dahin bleibt dieser Status bestehen und verändert die Region von Grund auf.",
+     "en": "Until then, this status remains and fundamentally changes the region.",
+     "look": "people with handcarts walking along a country road next to fields"
+    },
+    {
+     "text": "Millionen Menschen verlieren dadurch ihre jahrhundertealten Dörfer und Städte.",
+     "en": "Millions of people thereby lose their centuries-old villages and cities.",
+     "look": "ruined house facades with empty windows and rubble on the ground"
+    },
+    {
+     "text": "Die Vertreibungen treffen die Bevölkerung in den östlichen Regionen mit voller Härte.",
+     "en": "The expulsions hit the population in the eastern regions with full force.",
+     "look": "elderly people sitting on wooden benches with simple luggage by their side"
+    },
+    {
+     "text": "Niemand weiß zu diesem Zeitpunkt, wo die Reise im Güterwaggon enden wird.",
+     "en": "Nobody knows at this point where the journey in the freight car will end.",
+     "look": "heavy iron doors of a freight train being closed from the outside"
+    }
+   ]
+  },
+  {
+   "title": "Flucht vor der Front ab Herbst 1944",
+   "lines": [
+    {
+     "text": "Ab Herbst neunzehnhundertvierundvierzig setzten sich wachsende Flüchtlingsströme aus Ostpreußen, Pommern, Schlesien und Ostbrandenburg in Bewegung.",
+     "en": "From autumn 1944, growing refugee flows from East Prussia, Pomerania, Silesia and East Brandenburg set in motion.",
+     "look": "people with bundles walking along a snowy country road"
+    },
+    {
+     "text": "Örtliche deutsche Behörden ordneten diese Flucht an oder die Menschen flohen aus Angst vor den Gefahren der näherrückenden Kriegsfront.",
+     "en": "Local German authorities ordered this flight or people fled out of fear of the dangers of the approaching war front.",
+     "look": "horse-drawn carts loaded with luggage standing on a road"
+    },
+    {
+     "text": "Zusätzlich machten Berichte und Gerüchte über schwere Gewalttaten in bereits von der Roten Armee eroberten Gebieten die Runde.",
+     "en": "Additionally, reports and rumors about severe acts of violence in areas already conquered by the Red Army circulated.",
+     "look": "women and children sitting in a cold railway wagon looking out"
+    },
+    {
+     "text": "In diesen besetzten Regionen kam es zu Massakern, Massenvergewaltigungen, Deportationen und Plünderungen durch die anrückenden Soldaten.",
+     "en": "In these occupied regions, massacres, mass rapes, deportations and looting by the advancing soldiers occurred.",
+     "look": "damaged houses and ruins of a small village in winter"
+    },
+    {
+     "text": "Diese schrecklichen Nachrichten und Erlebnisse trieben immer mehr Familien dazu, ihre Dörfer und Städte fluchtartig zu verlassen.",
+     "en": "These terrible news and experiences drove more and more families to leave their villages and towns in a hurry.",
+     "look": "people walking through a snowy landscape carrying heavy bags"
+    },
+    {
+     "text": "Die Ereignisse betrafen im Laufe der Zeit Millionen Menschen in den genannten östlichen Gebieten des deutschen Reiches.",
+     "en": "The events affected millions of people in the mentioned eastern territories of the German Reich over time.",
+     "look": "crowds of refugees waiting at a railway station platform"
+    },
+    {
+     "text": "Dies war auch eine direkte Folge der nationalsozialistischen Gewaltherrschaft und der begangenen Kriegsverbrechen in diesen Regionen.",
+     "en": "This was also a direct consequence of National Socialist violent rule and the committed war crimes in these regions.",
+     "look": "old black and white map of Europe showing borders"
+    },
+    {
+     "text": "Damit veränderte sich die geografische Struktur für die betroffenen deutschsprachigen Bevölkerungsgruppen nachhaltig und dramatisch.",
+     "en": "This changed the geographical structure for the affected German-speaking population groups lastingly and dramatically.",
+     "look": "piled up old suitcases and belongings in a storage hall"
+    },
+    {
+     "text": "Zwölf bis vierzehn Millionen Menschen litten unter den Folgen dieser gewaltigen historischen Umwälzungen nach dem Ende des Krieges.",
+     "en": "Twelve to fourteen million people suffered from the consequences of these massive historical upheavals after the end of the war.",
+     "look": "a group of tired refugees resting on the roadside",
+     "tag": "12-14 MIO MENS"
+    }
+   ]
+  },
+  {
+   "title": "Wilde Vertreibungen und Kontrollen",
+   "lines": [
+    {
+     "text": "Bereits im Oktober neunzehnhundertvierundvierzig beginnen sogenannte wilde Vertreibungen auf dem Balkan und in der Slowakei.",
+     "en": "Already in October 1944, so-called wild expulsions begin in the Balkans and in Slovakia.",
+     "look": "people with bundles walking along a dusty dirt road"
+    },
+    {
+     "text": "Die ortsansässige nichtdeutsche Bevölkerung treibt die Menschen damals aus ihren angestammten Häusern und Dörfern fort.",
+     "en": "The local non-German population drives the people out of their ancestral homes and villages back then.",
+     "look": "several armed men standing near houses in a village"
+    },
+    {
+     "text": "Das Potsdamer Abkommen markiert im August neunzehnhundertfünfundvierzig einen zentralen Wendepunkt für die betroffenen Regionen.",
+     "en": "The Potsdam Agreement marks a turning point in August 1945 for the affected regions.",
+     "look": "historic buildings with flags flying in front of them"
+    },
+    {
+     "text": "Damit endet der Übergang von individueller Flucht zur offiziell organisierten Vertreibung der deutschen Bevölkerung.",
+     "en": "This ends the transition from individual flight to the officially organized expulsion of the German population.",
+     "look": "people waiting with luggage at a rural train station"
+    },
+    {
+     "text": "Ab Anfang neunzehnhundertsechsundvierzig ändert sich die Lage durch internationale Kontrolle auf den Straßen und Wegen grundlegend.",
+     "en": "From early 1946, the situation changes fundamentally due to international control on the roads and paths.",
+     "look": "soldiers in uniform checking documents of people with carts"
+    },
+    {
+     "text": "Die Zwangsaussiedlungen gehen von nun an in einer wesentlich geordneteren Form vor sich als in den vorherigen Monaten.",
+     "en": "The forced resettlementations from now on proceed in a much more orderly form than in the previous months.",
+     "look": "groups of people walking in lines behind horse-drawn wagons"
+    },
+    {
+     "text": "Zuvor gab es kaum Regeln für die Wege der Vertriebenen durch Europa.",
+     "en": "Previously there were hardly any rules for the paths of the expellees through Europe.",
+     "look": "people resting by the roadside next to broken wooden carts"
+    },
+    {
+     "text": "Internationale Kontrollposten versuchen ab diesem Zeitpunkt die großen Menschenströme zu lenken und zu beaufsichtigen.",
+     "en": "International checkpoints try from this point on to direct and supervise the large streams of people.",
+     "look": "border guards standing near a wooden barrier on a road"
+    },
+    {
+     "text": "Zwölf bis vierzehn Millionen Menschen sind von diesen historischen Ereignissen in Ostmittel-, Ost- und Südosteuropa insgesamt betroffen.",
+     "en": "Twelve to fourteen million people are affected by these historical events in East-Central, Eastern and Southeastern Europe in total.",
+     "look": "a large crowd of people with suitcases on a station platform",
+     "tag": "12-14 MILLIONE"
+    },
+    {
+     "text": "Viele Familien müssen ihre Heimat endgültig verlassen und suchen in den verbleibenden Regionen einen Neuanfang.",
+     "en": "Many families have to leave their homeland permanently and seek a new beginning in the remaining regions.",
+     "look": "a family walking through the ruins of a destroyed city"
+    }
+   ]
+  },
+  {
+   "title": "Verteilung auf die Besatzungszonen",
+   "lines": [
+    {
+     "text": "Die alliierten Planungen sahen klare Aufnahmequoten für die einzelnen Besatzungszonen vor.",
+     "en": "The allied plans provided clear admission quotas for the individual occupation zones.",
+     "look": "a large map of Germany divided into occupation zones with markers on it"
+    },
+    {
+     "text": "Vornehmlich wiesen die Behörden die Menschen in die britische Zone und in die amerikanische Zone ein.",
+     "en": "Mainly the authorities assigned the people to the British zone and the American zone.",
+     "look": "people standing in front of administrative buildings with British and American flags"
+    },
+    {
+     "text": "Frankreich hatte an der Potsdamer Konferenz im Jahr neunzehnhundertfünfundvierzig nicht teilnehmen dürfen.",
+     "en": "France had not been allowed to participate in the Potsdam Conference in the year 1945.",
+     "look": "historic black and white footage of an empty chair at a conference table"
+    },
+    {
+     "text": "Deshalb verweigerte Frankreich die Aufnahme der organisierten Transporte in seine Zone bis neunzehnhundertachtundvierzig.",
+     "en": "Therefore France refused the admission of organized transports into its zone until 1948.",
+     "look": "a closed border barrier on a country road with guards standing nearby"
+    },
+    {
+     "text": "In Österreich fanden etwa vierhundertdreißigtausend Vertriebene Aufnahme nach den schweren Erlebnissen.",
+     "en": "In Austria, around 430,000 expellees found refuge after the severe experiences.",
+     "look": "groups of people with simple luggage arriving at a rural train station in the mountains"
+    },
+    {
+     "text": "Dort gründeten diese Menschen im Jahr neunzehnhundertfünfundvierzig den Verband der Volksdeutschen Landsmannschaften.",
+     "en": "There, these people founded the Association of Ethnic German Landsmannschaften in the year 1945.",
+     "look": "men sitting around a wooden table in a room during a meeting and talking"
+    },
+    {
+     "text": "Die Regierungen und Behörden mussten die großen Menschenmengen in den verschiedenen Regionen unterbringen.",
+     "en": "Governments and authorities had to accommodate the large crowds of people in the various regions.",
+     "look": "an overcrowded reception camp with tents and temporary shelters in an open field",
+     "tag": "430.000 MENSCH"
+    },
+    {
+     "text": "Die Ankommenden suchten nach den langen Fahrten in den Zügen eine erste Bleibe.",
+     "en": "The arrivals sought a first place to stay after the long journeys in the trains.",
+     "look": "people stepping out of overcrowded railway carriages onto a station platform"
+    },
+    {
+     "text": "Viele Familien bauten sich in den zugewiesenen Dörfern und Städten ein neues Dasein auf.",
+     "en": "Many families built a new existence for themselves in the assigned villages and towns.",
+     "look": "people carrying wooden crates and simple furniture into a small apartment"
+    },
+    {
+     "text": "Die Helfer vor Ort verteilten die Hilfsgüter an die neu eingetroffenen Familien.",
+     "en": "The helpers on site distributed the relief supplies to the newly arrived families.",
+     "look": "boxes of food and blankets being handed out to people from the back of a truck"
+    },
+    {
+     "text": "Schritt für Schritt fanden die Menschen in den Nachkriegsjahren ihren Platz in der Gesellschaft.",
+     "en": "Step by step, the people found their place in society during the post-war years.",
+     "look": "children playing in a courtyard while adults talk together on a bench"
+    }
+   ]
+  },
+  {
+   "title": "Lager, Zwangsarbeit und Opfer",
+   "lines": [
+    {
+     "text": "Mehrere hunderttausend Menschen wurden in Lagern inhaftiert oder mussten teilweise jahrelang Zwangsarbeit leisten.",
+     "en": "Several hundred thousand people were imprisoned in camps or had to perform forced labor for years in some cases.",
+     "look": "barracks behind barbed wire with people walking in the yard"
+    },
+    {
+     "text": "Hans-Ulrich Wehler schätzt, dass während der Flucht, Vertreibung oder Zwangsumsiedlung eine Million siebenhundertundelnfzigtausend Deutsche ums Leben kamen.",
+     "en": "Hans-Ulrich Wehler estimates that 1.71 million Germans lost their lives during flight, expulsion or forced resettlement.",
+     "look": "piles of old documents and statistical lists on a wooden table"
+    },
+    {
+     "text": "Im Jahr neunzehnhundertachtundfünfzig veröffentlichte das Statistische Bundesamt einen Bericht zur Zahl der Todesopfer.",
+     "en": "In 1958, the Federal Statistical Office published a report on the number of deaths.",
+     "look": "men in suits turning pages of thick federal statistical reports"
+    },
+    {
+     "text": "Die historischen Ereignisse in den östlichen Regionen forderten zahlreiche Menschenleben unter der Zivilbevölkerung.",
+     "en": "The historical events in the eastern regions claimed numerous civilian lives.",
+     "look": "old black and white photographs of destroyed buildings and empty streets"
+    },
+    {
+     "text": "Betroffene Familien erlebten nach dem Ende des Krieges extreme Härten in den Notunterkünften und Lagern.",
+     "en": "Affected families experienced extreme hardships in emergency shelters and camps after the end of the war.",
+     "look": "people standing outside makeshift wooden barracks in cold weather"
+    },
+    {
+     "text": "Die harten Bedingungen in den Lagern prägten den harten Alltag vieler Menschen im Nachkriegsdeutschland.",
+     "en": "The harsh conditions in the camps shaped the difficult daily life of many people in post-war Germany.",
+     "look": "women carrying buckets of water past rows of simple camp buildings"
+    },
+    {
+     "text": "Zwangsarbeit gehörte für einen Teil der Ankommenden zur bitteren Realität in diesen schweren Jahren.",
+     "en": "Forced labor was part of the bitter reality for some of the arrivals during these difficult years.",
+     "look": "workers clearing rubble with simple tools in a ruined city"
+    },
+    {
+     "text": "Statistiker und Forscher versuchten später, das Ausmaß dieser humanitären Katastrophe genau zu erfassen.",
+     "en": "Statisticians and researchers later tried to accurately record the extent of this humanitarian catastrophe.",
+     "look": "a person sitting at a desk and pointing at columns of numbers with a pencil"
+    },
+    {
+     "text": "Die veröffentlichten Zahlen machten das Ausmaß des menschlichen Leids in den Akten sichtbar.",
+     "en": "The published numbers made the extent of human suffering visible in the files.",
+     "look": "close up of a historical document with printed tables and signatures"
+    },
+    {
+     "text": "Viele Überlebende trugen die Erinnerung an diese dunklen Monate und Jahre lange in sich.",
+     "en": "Many survivors carried the memory of these dark months and years within themselves for a long time.",
+     "look": "an elderly person looking thoughtfully out of a small window"
+    },
+    {
+     "text": "Die offiziellen Berichte dokumentierten das schwere Schicksal der Vertriebenen für die kommenden Generationen.",
+     "en": "The official reports documented the heavy fate of the expellees for generations to come.",
+     "look": "stacked archive boxes on metal shelves in a large room",
+     "tag": "1,71 MIO. TOTE"
+    }
+   ]
+  },
+  {
+   "title": "Der Stichtag 31. Dezember 1937",
+   "lines": [
+    {
+     "text": "Für die Gesetzgebung im Nachkriegsdeutschland brauchte es einen festen zeitlichen Rahmen für die Definition der betroffenen Menschen.",
+     "en": "For the legislation in post-war Germany, a fixed temporal framework was needed for the definition of the affected people.",
+     "look": "a close-up of a hand turning pages in a thick law book"
+    },
+    {
+     "text": "Gesetze mussten genau regeln, wer Anspruch auf Entschädigungen und Unterstützung nach den erlittenen Verlusten hatte.",
+     "en": "Laws had to regulate precisely who was entitled to compensation and support after the suffered losses.",
+     "look": "people standing in line at an official registration office in a German city"
+    },
+    {
+     "text": "Als Heimatvertriebene bezeichnet das Gesetz vom neunzehnhundertdreiundfünfzig Personen aus den früheren östlichen Regionen.",
+     "en": "As home expellees, the law of 1953 designates persons from the former eastern regions.",
+     "look": "an elderly couple looking at official documents sitting at a wooden table"
+    },
+    {
+     "text": "Dieser rechtliche Status galt für Menschen, die am einunddreißigsten Dezember neunzehnhundertsiebenunddreißig ihren Wohnsitz dort hatten.",
+     "en": "This legal status applied to people who had their residence there on 31 December 1937.",
+     "look": "a close-up of a calendar page showing a winter date from the thirties",
+     "tag": "31.12.1937"
+    },
+    {
+     "text": "Bereits ein einmaliger Wohnsitz in diesem festgelegten Vertreibungsgebiet vor diesem Datum erfüllte ebenfalls die rechtliche Voraussetzung.",
+     "en": "Already a single residence in this defined expulsion area before this date also fulfilled the legal requirement.",
+     "look": "an old hand-drawn map of eastern European regions spread out on a table"
+    },
+    {
+     "text": "Das Bundesvertriebenengesetz wurde am neunzehnten Mai neunzehnhundertdreiundfünfzig erlassen und definierte die Rechtsstellung neu.",
+     "en": "The Federal Expellees Act was enacted on 19 May 1953 and redefined the legal status.",
+     "look": "official government documents and stamps lying on a desk in an office"
+    },
+    {
+     "text": "Diese gesetzliche Neufassung legte die genauen Bedingungen fest, wer als Heimatvertriebener in der Bundesrepublik anerkannt wurde.",
+     "en": "This new legal version laid down the exact conditions of who was recognized as a home expellee in the Federal Republic.",
+     "look": "people reading a daily newspaper with headlines about new legislation"
+    },
+    {
+     "text": "Auch Fragen des verlorenen Besitzes mussten politisch und finanziell geregelt werden für die vielen Familien.",
+     "en": "Questions of lost property also had to be regulated politically and financially for the many families.",
+     "look": "a family sitting in a simple, sparsely furnished room looking thoughtfully"
+    },
+    {
+     "text": "Das Lastenausgleichsgesetz vom August neunzehnhundertzweiundfünfzig regelte hierbei die Entschädigungen für verloren gegangenen Besitz.",
+     "en": "The Equalization of Burdens Act of August 1952 regulated the compensation for lost property here.",
+     "look": "an official writing numbers down in a ledger with a fountain pen"
+    },
+    {
+     "text": "Damit wurde versucht, die wirtschaftlichen Folgen für die Betroffenen nach den langen Jahren der Not auszugleichen.",
+     "en": "This was an attempt to compensate for the economic consequences for those affected after the long years of hardship.",
+     "look": "a person filling out official application forms at a wooden counter"
+    }
+   ]
+  },
+  {
+   "title": "Statistik und Registrierung 1946",
+   "lines": [
+    {
+     "text": "Die amtlichen Bevölkerungsstatistiken erfassen im Jahr neunzehnhundertsechsundvierzig genau die Menschen, die neu ankommen.",
+     "en": "Official population statistics record exactly the people arriving anew in the year 1946.",
+     "look": "people with luggage walking through a destroyed city street"
+    },
+    {
+     "text": "Ungefähr zweihundertfünfundzwanzigtausend Personen werden in diesem Jahr als Zuzüge aus verschiedenen Nachbarländern registriert.",
+     "en": "Around 225,000 persons are registered this year as arrivals from various neighboring countries.",
+     "look": "a clerk writing names in a thick ledger with a fountain pen",
+     "tag": "225.000 MENSCH"
+    },
+    {
+     "text": "Dazu zählen Menschen aus Österreich und der Schweiz sowie aus Frankreich, Italien und den Benelux-Staatengruppen.",
+     "en": "This includes people from Austria and Switzerland as well as from France, Italy, and the Benelux country groups.",
+     "look": "people standing at a wooden border barrier in the countryside"
+    },
+    {
+     "text": "Für die Durchführung der großen Zählungen in den Jahren neunzehnhundertsechsundvierzig und neunzehnhundertfünfzig gibt es ein Problem.",
+     "en": "For carrying out the major censuses in the years 1946 and 1950, there is a problem.",
+     "look": "an official turning pages of census documents on a wooden desk"
+    },
+    {
+     "text": "Die Angaben zur Staatsangehörigkeit bei volksdeutschen Vertriebenen erweisen sich dabei als äußerst unzuverlässig und schwierig.",
+     "en": "The information on nationality among ethnic German expellees proves to be extremely unreliable and difficult.",
+     "look": "a close-up of a handwritten form with crossed-out entries"
+    },
+    {
+     "text": "Aus diesem Grund greifen die Statistiker auf ein anderes sprachliches Merkmal für die Erfassung zurück.",
+     "en": "For this reason, statisticians resort to another linguistic feature for the recording.",
+     "look": "a person speaking into a microphone while taking notes"
+    },
+    {
+     "text": "Statt der Staatsangehörigkeit wird nun schlicht die jeweilige Muttersprache als verbindliches Kriterium verwendet.",
+     "en": "Instead of nationality, the respective mother tongue is now simply used as a binding criterion.",
+     "look": "a hand pointing at a column in a large statistical table"
+    },
+    {
+     "text": "Auch für den Wohnsitz in den zurückliegenden Jahren muss ein fester Stichtag im System definiert werden.",
+     "en": "Also for the place of residence in past years, a fixed key date must be defined in the system.",
+     "look": "a calendar page hanging on a wall showing an old year"
+    },
+    {
+     "text": "Als maßgeblicher Stichtag für den Wohnsitz in den Bevölkerungsstatistiken dient der erste September neunzehnhundertneununddreißig.",
+     "en": "The first of September 1939 serves as the decisive key date for residence in the population statistics.",
+     "look": "a close-up of a calendar showing September 1939"
+    },
+    {
+     "text": "Zu diesem Zeitpunkt lebten die Betroffenen noch in ihren alten Häusern und gewohnten Dörfern.",
+     "en": "At this time, those affected still lived in their old houses and familiar villages.",
+     "look": "an old rural farmhouse in a quiet landscape before the war"
+    },
+    {
+     "text": "Die nach diesem Stichtag geborenen Kinder werden in den Listen meist nach dem Wohnsitz des Vaters erfasst.",
+     "en": "The children born after this key date are mostly recorded in the lists according to the father's residence.",
+     "look": "a mother holding a small child while looking at official papers"
+    },
+    {
+     "text": "Im Freistaat Bayern gilt allerdings eine andere Regelung für die Zuordnung über die Flüchtlingseigenschaft der Mutter.",
+     "en": "In the Free State of Bavaria, however, a different rule applies for assignment via the mother's refugee status.",
+     "look": "a stamp being pressed onto an official document on a desk"
+    }
+   ]
+  },
+  {
+   "title": "Politisches Verbot und Neuorientierung",
+   "lines": [
+    {
+     "text": "Im Jahre neunzehnhundertsechsundvierzig verbieten die Westalliierten jede politisch orientierte Vereinigung der vielen angekommenen Menschen.",
+     "en": "In the year 1946, the Western Allies ban every politically oriented association of the many arrived people.",
+     "look": "a closed office door with a paper sign and soldiers patrolling outside"
+    },
+    {
+     "text": "Die Besatzungsmächte erlauben in diesen schweren Zeiten damals nur noch Vereine mit reinen kulturellen Aufgaben.",
+     "en": "The occupying powers only allow clubs with purely cultural tasks in these difficult times back then.",
+     "look": "several people sitting in a sparse room talking and listening to music"
+    },
+    {
+     "text": "Niemand darf sich öffentlich zusammenschließen, um politische Forderungen zu formulieren oder die Interessen der Vertriebenen zu vertreten.",
+     "en": "Nobody is allowed to unite publicly to formulate political demands or to represent the interests of the expellees.",
+     "look": "empty chairs in a community hall with a chalkboard on the wall"
+    },
+    {
+     "text": "Dieses strenge Verbot gilt in den westlichen Besatzungszonen für alle Betroffenen über mehrere Jahre hinweg.",
+     "en": "This strict ban applies in the western occupation zones for all affected persons over several years.",
+     "look": "a heavy iron gate locked with a large metal padlock"
+    },
+    {
+     "text": "Im Jahre neunzehnhundertachtundvierzig übernehmen die Kommunisten die alleinige Herrschaft in der Tschechoslowakei.",
+     "en": "In the year 1948, the communists take over sole rule in Czechoslovakia.",
+     "look": "people standing in a city square reading freshly pasted political posters"
+    },
+    {
+     "text": "Durch diesen politischen Umbruch in Osteuropa verändert sich die Lage im Westen allmählich.",
+     "en": "Through this political upheaval in Eastern Europe, the situation in the West gradually changes.",
+     "look": "a newspaper lying on a wooden table with bold headlines"
+    },
+    {
+     "text": "Die Westalliierten beginnen im selben Jahr damit, das bestehende Koalitionsverbot schrittweise zu lockern.",
+     "en": "The Western Allies begin in the same year to gradually loosen the existing coalition ban.",
+     "look": "an official document being stamped on a wooden desk with a large metal stamp"
+    },
+    {
+     "text": "Plötzlich entstehen neue Möglichkeiten für die Menschen, sich zu organisieren und ihre Stimmen zu erheben.",
+     "en": "Suddenly new possibilities arise for the people to organize themselves and raise their voices.",
+     "look": "a group of men standing together in conversation outside an old building"
+    },
+    {
+     "text": "Dabei spielt eine wichtige Eigenschaft der angekommenen Vertriebenen eine ganz entscheidende Rolle im politischen Alltag.",
+     "en": "An important characteristic of the arrived expellees plays a very decisive role in everyday political life.",
+     "look": "a close-up of a person's hands holding an identification paper"
+    },
+    {
+     "text": "Die überwiegende Mehrheit der Vertriebenen teilt eine strikt antikommunistische Einstellung in dieser Zeit.",
+     "en": "The vast majority of expellees share a strictly anti-communist attitude during this time.",
+     "look": "people gathered in a small hall listening to a speaker at a podium"
+    },
+    {
+     "text": "Diese feste Haltung steht im sich verschärfenden Ost-West-Konflikt bei den westlichen Machthabern hoch im Kurs.",
+     "en": "This firm stance is in high demand with the Western rulers in the intensifying East-West conflict.",
+     "look": "politicians shaking hands in front of large flags inside a government room"
+    },
+    {
+     "text": "Erstmals dürfen die Betroffenen ihre Interessen offener vertreten und beginnen mit dem Aufbau eigener Strukturen.",
+     "en": "For the first time, those affected are allowed to represent their interests more openly and begin building their own structures.",
+     "look": "people typing documents on old typewriters in a small office space"
+    }
+   ]
+  },
+  {
+   "title": "Die Charta der Heimatvertriebenen",
+   "lines": [
+    {
+     "text": "In Deutschland entsteht als Dachorganisation der Heimatvertriebenen der Bund der Vertriebenen.",
+     "en": "In Germany, the Association of Expellees is founded as the umbrella organization for the home expellees.",
+     "look": "people sitting in a large hall at a meeting"
+    },
+    {
+     "text": "Diese große Organisation umfasst genau einundzwanzig Landsmannschaften in ihrer Struktur.",
+     "en": "This large organization includes exactly twenty-one regional associations in its structure.",
+     "look": "group of people holding documents and sitting around a table"
+    },
+    {
+     "text": "Zu den mitgliederstärksten Gruppen zählen dabei die Sudetendeutsche Landsmannschaft und die Schlesische Landsmannschaft.",
+     "en": "Among the groups with the largest membership are the Sudeten German Landsmannschaft and the Silesian Landsmannschaft.",
+     "look": "large crowd of people listening to a speaker at a podium"
+    },
+    {
+     "text": "Im Jahr neunzehnhundertfünfzig verfassen die Menschen ein bedeutendes Dokument für ihre Zukunft.",
+     "en": "In the year 1950, the people draft an important document for their future.",
+     "look": "hands of a man writing with a fountain pen on a sheet of paper"
+    },
+    {
+     "text": "Es handelt sich dabei um die Charta der deutschen Heimatvertriebenen aus dieser Zeit.",
+     "en": "This is the Charter of the German Home Expellees from this period.",
+     "look": "close-up of a printed paper document with text headings"
+    },
+    {
+     "text": "In dieser wichtigen Erklärung verzichten die Vertriebenen offiziell auf Rache und Vergeltung.",
+     "en": "In this important declaration, the expellees officially renounce revenge and retaliation.",
+     "look": "man standing up and speaking into a microphone at an event",
+     "tag": "CHARTA 1950"
+    },
+    {
+     "text": "Die Betroffenen setzen damit ein Zeichen für den Neuanfang nach den schweren Jahren.",
+     "en": "Those affected thus set a sign for the new beginning after the difficult years.",
+     "look": "people shaking hands and talking together in a room"
+    },
+    {
+     "text": "Zuvor hatten die Ereignisse des Krieges das Leben von Millionen Menschen tiefgreifend verändert.",
+     "en": "Previously, the events of the war had profoundly changed the lives of millions of people.",
+     "look": "old black and white photographs spread out on a wooden table"
+    },
+    {
+     "text": "Viele Familien mussten ihre alten Heimatgebiete in östlichen Regionen unwiederbringlich zurücklassen.",
+     "en": "Many families had to leave their old homelands in eastern regions behind irretrievably.",
+     "look": "loaded horse-drawn cart moving along a dusty dirt road"
+    },
+    {
+     "text": "Der Bund bündelt nun die Interessen der angekommenen Menschen in ganz Westdeutschland.",
+     "en": "The association now pools the interests of the arrived people throughout West Germany.",
+     "look": "office room with stacked paper files on wooden shelves"
+    },
+    {
+     "text": "Gemeinsam vertreten die Landsmannschaften ihre Anliegen gegenüber Politik und Öffentlichkeit.",
+     "en": "Together, the regional associations represent their concerns to politicians and the public.",
+     "look": "politicians discussing documents together in a parliament building"
+    }
+   ]
+  },
+  {
+   "title": "Rückblick auf den Neuanfang",
+   "lines": [
+    {
+     "text": "Die Gesetzgebung definierte das gesamte Gebiet als einheitliches Vertreibungsgebiet, das im Januar neunzehnhundertvierzehn zum Deutschen Reich gehörte.",
+     "en": "The legislation defined the entire area as a uniform expulsion territory that belonged to the German Reich in January 1914.",
+     "look": "an old map of Europe showing borders from the early twentieth century on a wooden table"
+    },
+    {
+     "text": "Dazu zählten auch jene Regionen, die damals zur Österreichisch-Ungarischen Monarchie gehörten.",
+     "en": "This also included those regions that belonged to the Austro-Hungarian Monarchy at the time.",
+     "look": "historical black-and-white photographs scattered on a desk next to a magnifying glass"
+    },
+    {
+     "text": "Bis neunzehnhundertdreiundneunzig mussten Betroffene im Geltungsbereich des Grundgesetzes aufgenommen worden sein.",
+     "en": "Until 1993, those affected had to have been accepted within the scope of the Basic Law.",
+     "look": "an official government building exterior with a German flag waving in front of it"
+    },
+    {
+     "text": "Nur unter dieser Bedingung erhielten sie den offiziellen Status als Heimatvertriebene.",
+     "en": "Only under this condition did they receive the official status as home expellees.",
+     "look": "close-up of an old official identity card with faded stamps and signatures inside"
+    },
+    {
+     "text": "Das vereinfachte Begriffspaar Flucht und Vertreibung prägte fortan die Erinnerung an diese Epoche.",
+     "en": "The simplified pair of terms flight and expulsion subsequently shaped the memory of this era.",
+     "look": "pages of a thick history book turning slowly under a reading lamp"
+    },
+    {
+     "text": "Doch dieser sprachliche Ausdruck verdeckt die große Vielfalt der historischen Hintergründe.",
+     "en": "However, this linguistic expression obscures the great diversity of historical backgrounds.",
+     "look": "a person holding an old document and reading the small print with a serious expression"
+    },
+    {
+     "text": "Auch die unterschiedlichen Zuwanderungsgründe verschwanden hinter diesen pauschalen Begriffen.",
+     "en": "The various reasons for immigration also disappeared behind these blanket terms.",
+     "look": "black-and-white portraits of elderly people looking thoughtfully into the camera"
+    },
+    {
+     "text": "Millionen Menschen blickten auf jahrelange Entbehrungen in Lagern und Notunterkünften zurück.",
+     "en": "Millions of people looked back on years of hardship in camps and emergency shelters.",
+     "look": "simple wooden bunk beds inside a sparsely furnished barrack room"
+    },
+    {
+     "text": "Die wirtschaftlichen Verluste und der Verlust der Heimat blieben für die Familien bestehen.",
+     "en": "The economic losses and the loss of homeland remained for the families.",
+     "look": "an old suitcase standing alone on the wooden floor of an empty room"
+    },
+    {
+     "text": "Trotz dieser schweren Lasten bauten sich die Ankömmlinge Schritt für Schritt eine neue Existenz auf.",
+     "en": "Despite these heavy burdens, the arrivals built a new existence step by step.",
+     "look": "hands of a craftsman working carefully on a wooden table in a small workshop"
+    },
+    {
+     "text": "Die offiziellen Dokumente und Gesetze spiegeln den harten Weg dieser Generation wider.",
+     "en": "The official documents and laws reflect the hard path of this generation.",
+     "look": "stacked brown archival folders tied together with thick string on a metal shelf",
+     "tag": "ARCHIVMÄRTE"
+    }
+   ]
+  }
+ ]
+}
