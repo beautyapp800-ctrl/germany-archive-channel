@@ -60,7 +60,8 @@
   "run-46326596692-1",
   "run-46332553306-1",
   "run-46337070980-1",
-  "run-46349421750-1"
+  "run-46349421750-1",
+  "run-46354155289-1"
  ],
  "topic_fails": {
   "waehrungsreform": 1,
@@ -68,6 +69,7 @@
   "mauerbau": 2,
   "care-pakete": 2,
   "truemmerfrauen": 2,
-  "kaefer": 1
+  "kaefer": 1,
+  "flucht-westberlin": 1
  }
 }
