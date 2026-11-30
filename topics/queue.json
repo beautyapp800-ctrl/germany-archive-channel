@@ -132,8 +132,9 @@
     "relief germany",
     "food aid germany"
    ],
-   "status": "ready",
-   "script_fails": 1
+   "status": "skipped",
+   "script_fails": 1,
+   "skipped_why": "its build failed 2 times, last run 46326596692"
   },
   {
    "slug": "truemmerfrauen",

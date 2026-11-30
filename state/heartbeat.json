@@ -1,6 +1,6 @@
 {
  "date": "2026-11-30",
- "checked_at": "2026-11-30T00:03:15Z",
+ "checked_at": "2026-11-30T01:03:28Z",
  "waiting": [
   [
    "schwarzmarkt",
@@ -10,6 +10,8 @@
  ],
  "reserve": [],
  "actions": [
-  "stock 1 waiting + 0 reserve; build of care-pakete started"
+  "care-pakete skipped after 2 failed builds",
+  "stock 1 waiting + 0 reserve; build of truemmerfrauen started",
+  "2 scripts ready, 2 videos missing; writing the next script"
  ]
 }
