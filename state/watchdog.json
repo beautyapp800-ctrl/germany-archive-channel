@@ -44,6 +44,9 @@
   ],
   "kaefer": [
    "2026-11-30T03:49:18Z"
+  ],
+  "flucht-westberlin": [
+   "2026-11-30T04:34:55Z"
   ]
  },
  "noted": [
@@ -56,13 +59,15 @@
   "run-46285955897-1",
   "run-46326596692-1",
   "run-46332553306-1",
-  "run-46337070980-1"
+  "run-46337070980-1",
+  "run-46349421750-1"
  ],
  "topic_fails": {
   "waehrungsreform": 1,
   "hungerwinter": 2,
   "mauerbau": 2,
   "care-pakete": 2,
-  "truemmerfrauen": 2
+  "truemmerfrauen": 2,
+  "kaefer": 1
  }
 }

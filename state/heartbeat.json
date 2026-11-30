@@ -1,6 +1,6 @@
 {
  "date": "2026-11-30",
- "checked_at": "2026-11-30T03:49:18Z",
+ "checked_at": "2026-11-30T04:34:55Z",
  "waiting": [
   [
    "schwarzmarkt",
@@ -15,6 +15,7 @@
  ],
  "reserve": [],
  "actions": [
-  "stock 2 waiting + 0 reserve; build of kaefer started"
+  "kaefer: build failed (run 46349421750); the next topic goes first",
+  "stock 2 waiting + 0 reserve; build of flucht-westberlin started"
  ]
 }
