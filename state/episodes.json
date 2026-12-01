@@ -98,5 +98,12 @@
   "qa_failed": [
    "frames"
   ]
+ },
+ {
+  "slug": "checkpoint-charlie",
+  "state": "qa-failed",
+  "qa_failed": [
+   "frames"
+  ]
  }
 ]
