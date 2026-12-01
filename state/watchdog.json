@@ -75,7 +75,8 @@
   "run-46354155289-1",
   "run-46544738494-1",
   "run-46550881794-1",
-  "run-46558770846-1"
+  "run-46558770846-1",
+  "run-46566355972-1"
  ],
  "topic_fails": {
   "waehrungsreform": 1,
@@ -85,6 +86,7 @@
   "truemmerfrauen": 2,
   "kaefer": 2,
   "flucht-westberlin": 2,
-  "checkpoint-charlie": 1
+  "checkpoint-charlie": 1,
+  "kennedy-berlin": 1
  }
 }
