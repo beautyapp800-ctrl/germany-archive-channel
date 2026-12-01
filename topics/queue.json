@@ -277,7 +277,8 @@
     "east german refugees",
     "west berlin refugee"
    ],
-   "status": "ready"
+   "status": "skipped",
+   "skipped_why": "its build failed 2 times, last run 46550881794"
   },
   {
    "slug": "mauerbau",
