@@ -1,6 +1,6 @@
 {
  "date": "2026-12-01",
- "checked_at": "2026-12-01T02:08:23Z",
+ "checked_at": "2026-12-01T03:08:50Z",
  "waiting": [
   [
    "schwarzmarkt",
@@ -15,8 +15,7 @@
  ],
  "reserve": [],
  "actions": [
-  "flucht-westberlin skipped after 2 failed builds",
-  "stock 2 waiting + 0 reserve; build of checkpoint-charlie started",
-  "1 scripts ready, 1 videos missing; writing the next script"
+  "checkpoint-charlie: build failed (run 46558770846); the next topic goes first",
+  "stock 2 waiting + 0 reserve; build of kennedy-berlin started"
  ]
 }
