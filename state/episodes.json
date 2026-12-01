@@ -105,5 +105,12 @@
   "qa_failed": [
    "frames"
   ]
+ },
+ {
+  "slug": "kennedy-berlin",
+  "state": "qa-failed",
+  "qa_failed": [
+   "frames"
+  ]
  }
 ]
