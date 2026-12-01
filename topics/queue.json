@@ -231,7 +231,8 @@
     "volkswagen",
     "wolfsburg"
    ],
-   "status": "ready"
+   "status": "skipped",
+   "skipped_why": "its build failed 2 times, last run 46544738494"
   },
   {
    "slug": "17-juni-1953",
