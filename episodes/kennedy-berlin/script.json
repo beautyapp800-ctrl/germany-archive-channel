@@ -1,0 +1,810 @@
+{
+ "slug": "kennedy-berlin",
+ "title": "Kennedy in Berlin 1963: Der Satz, der die Stadt erobert hat",
+ "year_label": "1963",
+ "place": "Berlin",
+ "hook_question": "Warum jubelte ganz West-Berlin im Juni 1963 plötzlich über einen Satz auf Deutsch?",
+ "intro": "Im Jahr 1963 reist US-Präsident John F. Kennedy nach West-Berlin. Seine Rede vor dem Rathaus Schöneberg wird zu einem historischen Massenereignis.",
+ "hashtags": [
+  "#Berlin",
+  "#Kennedy",
+  "#KalterKrieg",
+  "#Geschichte"
+ ],
+ "tags": [
+  "Kennedy in Berlin 1963",
+  "Ich bin ein Berliner",
+  "Rathaus Schöneberg",
+  "Kalter Krieg",
+  "Willy Brandt",
+  "Luftbrücke",
+  "Berlin 1963",
+  "USA"
+ ],
+ "cover": {
+  "hero": "John F. Kennedy speaking at Rathaus Schoeneberg in Berlin 1963",
+  "hooks": [
+   "ICH BIN EIN BERLINER",
+   "DER BERLIN BESUCH",
+   "1963 HISTORISCH"
+  ],
+  "tag": "26. JUNI",
+  "stamp": "BERLIN!"
+ },
+ "sources": [
+  {
+   "what": "Ich bin ein Berliner",
+   "where": "de.wikipedia.org/wiki/Ich_bin_ein_Berliner",
+   "revision": 270296871
+  },
+  {
+   "what": "Berliner Mauer",
+   "where": "de.wikipedia.org/wiki/Berliner_Mauer",
+   "revision": 272620418
+  },
+  {
+   "what": "West-Berlin",
+   "where": "de.wikipedia.org/wiki/West-Berlin",
+   "revision": 272399116
+  }
+ ],
+ "chapters": [
+  {
+   "title": "Der Besuch im Juni",
+   "lines": [
+    {
+     "text": "Am sechsten und zwanzigsten Juni neunzehnhundertdreiundsechzig reist der amerikanische Präsident John F. Kennedy nach Berlin.",
+     "en": "On 26 June 1963, US President John F. Kennedy travels to Berlin.",
+     "look": "an airplane landing at an airport with people waiting"
+    },
+    {
+     "text": "Der Anlass für den Besuch ist der fünfzehnte Jahrestag der Berliner Luftbrücke.",
+     "en": "The occasion for the visit is the fifteenth anniversary of the Berlin Airlift.",
+     "look": "historic cargo planes parked on a concrete airfield"
+    },
+    {
+     "text": "Zwei Jahre zuvor hat Kennedy den Bau der Mauer hingenommen.",
+     "en": "Two years earlier, Kennedy accepted the construction of the wall.",
+     "look": "concrete wall blocks and barbed wire at a border crossing"
+    },
+    {
+     "text": "Nun soll die Reise die anhaltende Solidarität der Vereinigten Staaten mit West-Berlin verdeutlichen.",
+     "en": "Now the trip is intended to clarify the ongoing solidarity of the United States with West Berlin.",
+     "look": "streets filled with huge crowds of people looking towards a motorcade"
+    },
+    {
+     "text": "Die Vereinigten Staaten wollen West-Berlin nicht dem sowjetischen Kommunismus überlassen.",
+     "en": "The United States do not want to leave West Berlin to Soviet communism.",
+     "look": "large crowds waving small flags along a wide city street"
+    },
+    {
+     "text": "Gleichzeitig ist Kennedy nicht gewillt, konkret etwas gegen die Abriegelung der Westsektoren zu unternehmen.",
+     "en": "At the same time, Kennedy is not willing to take concrete action against the sealing off of the western sectors.",
+     "look": "armed border guards standing near a barrier"
+    },
+    {
+     "text": "Diese Maßnahme bot einen friedlichen Ausweg aus der Berlin-Krise.",
+     "en": "This measure offered a peaceful way out of the Berlin crisis.",
+     "look": "city buildings and streets seen from a distance behind a fence"
+    },
+    {
+     "text": "Die Westmächte sicherten damit ihr Anwesenheitsrecht und ihr Zugangsrecht nach Berlin.",
+     "en": "The Western powers thus secured their right of presence and access to Berlin.",
+     "look": "military jeeps driving down a paved avenue"
+    },
+    {
+     "text": "Auch die Sicherheit und die Rechte der Bürger West-Berlins bleiben gewahrt.",
+     "en": "The security and rights of the citizens of West Berlin also remain preserved.",
+     "look": "pedestrians walking past traditional storefronts on a city street"
+    },
+    {
+     "text": "Im Bereich der antikommunistischen Propaganda sieht der Präsident allerdings großen Handlungsbedarf.",
+     "en": "However, the president sees a great need for action in the area of anti-communist propaganda.",
+     "look": "printing presses rolling out daily newspapers with large headlines"
+    },
+    {
+     "text": "Sein Besuch vor dem Rathaus Schöneberg wird zu einem emotional aufgeladenen Massenereignis ohnegleichen.",
+     "en": "His visit in front of Schöneberg Town Hall becomes an unparallelled emotionally charged mass event.",
+     "look": "massive crowds packed tightly together in a large public square"
+    },
+    {
+     "text": "Die Rede wird live in Radioprogrammen sowie in Fernsehprogrammen der ARD übertragen.",
+     "en": "The speech is broadcast live on radio programs as well as ARD television programs.",
+     "look": "television camera pointing towards a stage with microphones"
+    }
+   ]
+  },
+  {
+   "title": "Die drei Essentials",
+   "lines": [
+    {
+     "text": "Zwar nahm der Präsident den Mauerbau hin, weil dieser einen friedlichen Ausweg bot.",
+     "en": "Although the president accepted the construction of the wall because it offered a peaceful way out.",
+     "look": "black and white footage of a concrete wall in a city street"
+    },
+    {
+     "text": "Doch zugleich sicherten drei feste Bedingungen die Rechte der westlichen Mächte.",
+     "en": "At the same time, three fixed conditions secured the rights of the western powers.",
+     "look": "historic documents lying on a wooden table"
+    },
+    {
+     "text": "Diese sogenannten Essentials garantierten das Recht auf Anwesenheit in den jeweiligen Sektoren.",
+     "en": "These so-called essentials guaranteed the right of presence in the respective sectors.",
+     "look": "military jeeps driving slowly along a city street"
+    },
+    {
+     "text": "Dazu gehörte auch das uneingeschränkte Zugangsrecht nach Berlin für alle Alliierten.",
+     "en": "This also included the unrestricted right of access to Berlin for all allies.",
+     "look": "a military checkpoint with barriers and guards"
+    },
+    {
+     "text": "Drittens schützten diese Vereinbarungen die Sicherheit der Bürger im westlichen Teil.",
+     "en": "Thirdly, these agreements protected the security of citizens in the western part.",
+     "look": "pedestrians walking past a city street corner in the afternoon"
+    },
+    {
+     "text": "Die Rechte der Menschen in West-Berlin blieben durch diese Punkte ebenfalls gewahrt.",
+     "en": "The rights of the people in West Berlin were also preserved by these points.",
+     "look": "elderly people sitting on a bench in a public park"
+    },
+    {
+     "text": "Ohne diese Grundlagen hätte die politische Lage völlig anders ausgesehen.",
+     "en": "Without these foundations, the political situation would have looked completely different.",
+     "look": "empty streets seen from an elevated vantage point"
+    },
+    {
+     "text": "Die Westmächte gaben ihre Position in der geteilten Stadt niemals auf.",
+     "en": "The western powers never gave up their position in the divided city.",
+     "look": "large flags fluttering in the wind on tall poles"
+    },
+    {
+     "text": "So blieb der Zugang zur Stadt trotz aller Abriegelung stets gesichert.",
+     "en": "Thus, access to the city always remained secured despite all sealing off.",
+     "look": "train tracks crossing a border zone with fences"
+    },
+    {
+     "text": "Die Bürger konnten auf den Schutz der Schutzmächte weiterhin vertrauen.",
+     "en": "Citizens could continue to rely on the protection of the protecting powers.",
+     "look": "people talking together standing in front of a building facade"
+    },
+    {
+     "text": "Genau das war die Ausgangslage für den großen Besuch im Juni neunzehnhundertdreiundsechzig.",
+     "en": "That was precisely the starting point for the major visit in June 1963.",
+     "look": "a large crowd of people waiting behind metal barriers",
+     "tag": "3 ESSENTIALS"
+    }
+   ]
+  },
+  {
+   "title": "Handeln im Kalten Krieg",
+   "lines": [
+    {
+     "text": "Sein großer Besuch im Juni neunzehnhundertdreiundsechzig wurde zu einem emotional aufgeladenen Massenereignis ohnegleichen.",
+     "en": "His major visit in June 1963 became an unparallelled emotionally charged mass event.",
+     "look": "a huge dense crowd of people standing tightly packed on a public square",
+     "tag": "JUNI 1963"
+    },
+    {
+     "text": "Die historische Rede vor dem Rathaus wurde live in den Radioprogrammen der Sender übertragen.",
+     "en": "The historic speech in front of the town hall was broadcast live on the radio programs of the stations.",
+     "look": "old radio microphones standing on a wooden podium"
+    },
+    {
+     "text": "Zusätzlich liefen die Liveübertragungen der wichtigen Rede im Fernsehen der Arbeitsgemeinschaft der öffentlich-rechtlichen Rundfunkanstalten.",
+     "en": "In addition, the live broadcasts of the important speech ran on the television of the ARD.",
+     "look": "an old bulky television set showing moving black and white images"
+    },
+    {
+     "text": "Der Ausspruch kam in deutscher Sprache auch im englischen Original der gut neunminütigen Rede zweimal vor.",
+     "en": "The statement also occurred twice in German in the English original of the good nine-minute speech.",
+     "look": "a printed sheet of paper with English text lying on a table"
+    },
+    {
+     "text": "Vor zwei Jahrtausenden war der stolzeste Satz ich bin ein Bürger Roms laut der Rede.",
+     "en": "Two thousand years ago, the proudest boast was I am a citizen of Rome, according to the speech.",
+     "look": "ancient stone ruins under a clear blue sky"
+    },
+    {
+     "text": "Heute in der Welt der Freiheit ist der stolzeste Satz ich bin ein Berliner.",
+     "en": "Today in the world of freedom, the proudest boast is I am a Berliner.",
+     "look": "people walking through a busy street in the western part of the city"
+    },
+    {
+     "text": "Kennedy übte zuvor mit einem bekannten Journalisten die deutschen Passagen im Amtszimmer des Regierenden Bürgermeisters.",
+     "en": "Kennedy previously practiced the German passages with a well-known journalist in the official room of the Governing Mayor.",
+     "look": "two men sitting together at a large wooden desk in an office"
+    },
+    {
+     "text": "Dazu ließ er sich eine genaue Transkription aufschreiben und notierte sich den Satz lasst sie nach Berlin kommen.",
+     "en": "For this purpose, he had an exact transcription written down and noted the sentence let them come to Berlin.",
+     "look": "a close-up of a hand writing words on paper with a pen"
+    },
+    {
+     "text": "Dieser Ausspruch kommt in der Rede viermal vor wenn vor der Verharmlosung des Kommunismus gewarnt wird.",
+     "en": "This statement appears four times in the speech when warning against the trivialization of communism.",
+     "look": "a speaker talking intensely behind a cluster of microphones"
+    },
+    {
+     "text": "Beim vierten Mal sprach Kennedy diesen Satz dann direkt auf Deutsch in das Mikrofon.",
+     "en": "The fourth time, Kennedy then spoke this sentence directly in German into the microphone.",
+     "look": "a vintage microphone with a metal stand against a blurred background"
+    }
+   ]
+  },
+  {
+   "title": "Die Vorbereitung der Sätze",
+   "lines": [
+    {
+     "text": "Der US-Präsident bereitete sich im Juni neunzehnhundertdreiundsechzig intensiv auf seinen großen Auftritt vor.",
+     "en": "The US president prepared intensively for his big appearance in June 1963.",
+     "look": "an American flag standing next to a wooden desk in an office"
+    },
+    {
+     "text": "Er übte die wichtigen deutschen Passagen direkt vor Ort im Amtszimmer.",
+     "en": "He practiced the important German passages directly on site in the office.",
+     "look": "a person sitting at a desk with papers and a pen"
+    },
+    {
+     "text": "Dabei stand ihm der bekannte Journalist Robert H. Lochner tatkräftig zur Seite.",
+     "en": "He was actively supported by the well-known journalist Robert H. Lochner.",
+     "look": "two men sitting together and talking over a document"
+    },
+    {
+     "text": "Dieser Raum befand sich im Arbeitsbereich des Regierenden Bürgermeisters Willy Brandt.",
+     "en": "This room was located in the working area of Governing Mayor Willy Brandt.",
+     "look": "the interior of a large municipal office with large windows"
+    },
+    {
+     "text": "Zusätzlich ließ sich der amerikanische Staatsgast eine genaue Transkription aufschreiben.",
+     "en": "In addition, the American state guest had an exact transcription written down for himself.",
+     "look": "a hand writing down notes with a fountain pen on paper"
+    },
+    {
+     "text": "Auf diese Weise saß jede einzelne Silbe für die spätere Rede perfekt.",
+     "en": "This way, every single syllable was perfect for the later speech.",
+     "look": "close-up of a typewritten page with German text"
+    },
+    {
+     "text": "Kennedy hatte sich neben dem bekannten Zitat auch weitere Sätze notiert.",
+     "en": "Kennedy had also noted down other sentences besides the famous quote.",
+     "look": "a notepad with handwritten sentences in English and German"
+    },
+    {
+     "text": "Dazu gehörte die bekannte Aufforderung Lasst sie nach Berlin kommen.",
+     "en": "This included the well-known demand Let them come to Berlin.",
+     "look": "a microphone standing on a wooden lectern"
+    },
+    {
+     "text": "Auch den klassischen Ausdruck für einen römischen Bürger schrieb er auf.",
+     "en": "He also wrote down the classic expression for a Roman citizen.",
+     "look": "an old dictionary opened on a wooden table"
+    },
+    {
+     "text": "Diese akribische Vorbereitung legte den Grundstein für die historische Wirkung.",
+     "en": "This meticulous preparation laid the foundation for the historical impact.",
+     "look": "a large audience gathering outside in front of a building"
+    },
+    {
+     "text": "Schließlich sollte jedes gesprochene Wort die Menschen in der geteilten Stadt erreichen.",
+     "en": "Ultimately, every spoken word was supposed to reach the people in the divided city.",
+     "look": "people listening closely outdoors on a sunny summer day"
+    }
+   ]
+  },
+  {
+   "title": "Der berühmte Ausspruch",
+   "lines": [
+    {
+     "text": "Der berühmte Ausspruch kommt in der gut neunminütigen Rede genau zweimal vor.",
+     "en": "The famous statement appears exactly twice in the good nine-minute speech.",
+     "look": "a close-up of a microphone on a wooden lectern"
+    },
+    {
+     "text": "Er steht ganz am Anfang und bildet zudem den Schluss der gesamten Rede.",
+     "en": "It stands right at the beginning and also forms the conclusion of the entire speech.",
+     "look": "pages of a typewritten speech lying on a desk"
+    },
+    {
+     "text": "Der erste Satz lautet exakt so: Vor zweitausend Jahren war der stolzeste Satz ‚Ich bin ein Bürger Roms‘.",
+     "en": "The first sentence reads exactly like this: Two thousand years ago, the proudest boast was 'I am a citizen of Rome'.",
+     "look": "black and white archival footage of a speaker looking at his notes",
+     "tag": "ZWEIMAL"
+    },
+    {
+     "text": "Auch im englischen Original wird dieser deutschsprachige Ausdruck an diesen beiden Stellen verwendet.",
+     "en": "This German-language expression is also used at these two points in the English original.",
+     "look": "close-up of a page with English text and handwritten notes"
+    },
+    {
+     "text": "Später griffen andere Persönlichkeiten diese historische Formel für ihre eigenen Zwecke auf.",
+     "en": "Later, other personalities picked up this historical formula for their own purposes.",
+     "look": "a woman speaking at a modern podium outdoors"
+    },
+    {
+     "text": "Während der Jugoslawienkriege in den neunziger Jahren referierte eine US-amerikanische Politikerin diese bekannten Worte.",
+     "en": "During the Yugoslav Wars in the nineties, a US politician referenced these well-known words.",
+     "look": "a map of the Balkans and archive footage of a city under siege"
+    },
+    {
+     "text": "Sie wollte im Hinblick auf den US-Präsidenten nicht unbescheiden wirken und verwies auf die geschichtliche Parallele.",
+     "en": "She did not want to seem immodest with regard to the US President and pointed to the historical parallel.",
+     "look": "a politician holding a microphone during a press conference"
+    },
+    {
+     "text": "Dabei sagte sie in Sarajevo den Satz: Ich bin Sarajevoerin.",
+     "en": "In doing so, she said the sentence in Sarajevo: I am a woman from Sarajevo.",
+     "look": "people walking through a war-damaged street"
+    },
+    {
+     "text": "Auch ein brasilianischer Autor beendete das erste Kapitel seines Buches mit diesem bekannten Verweis.",
+     "en": "A Brazilian author also ended the first chapter of his book with this well-known reference.",
+     "look": "an open book lying on a wooden table next to a pair of glasses"
+    },
+    {
+     "text": "Er schrieb am Ende: Ich bin ein Berliner, wie schon einmal jemand gesagt hat.",
+     "en": "At the end he wrote: I am a Berliner, as someone once said before.",
+     "look": "turning pages of a paperback book"
+    },
+    {
+     "text": "Ein weiterer Redner schloss im Jahr zweitausendacht bei einer Preisverleihung ebenfalls mit dieser Formulierung ab.",
+     "en": "Another speaker also concluded with this phrasing at an award ceremony in two thousand and eight.",
+     "look": "people sitting in an auditorium listening to a speech"
+    },
+    {
+     "text": "In den Vereinigten Staaten entstand indes in den achtziger Jahren eine moderne Sage über den Ausspruch.",
+     "en": "In the United States, meanwhile, a modern legend about the statement arose in the eighties.",
+     "look": "stacked newspapers and magazines in a library archive"
+    },
+    {
+     "text": "Laut dieser Erzählung soll sich der Politiker durch falsche Grammatik damals zum Gespött gemacht haben.",
+     "en": "According to this story, the politician supposedly made himself a laughing stock back then through incorrect grammar.",
+     "look": "a person shaking their head while reading a newspaper article"
+    }
+   ]
+  },
+  {
+   "title": "Bürger der Freiheit",
+   "lines": [
+    {
+     "text": "Heute, in der Welt der Freiheit, ist der stolzeste Satz der Geschichte genau dieser.",
+     "en": "Today, in the world of freedom, the proudest sentence in history is exactly this one.",
+     "look": "a crowd of people listening closely at a public square"
+    },
+    {
+     "text": "Vor tausend Zuhörern am Schöneberger Rathaus sagt der amerikanische Präsident diese berühmten Worte.",
+     "en": "In front of a thousand listeners at Schöneberg Town Hall, the American president says these famous words.",
+     "look": "an American politician speaking into a microphone outdoors"
+    },
+    {
+     "text": "Die Menschen in der geteilten Stadt hören genau zu, was der hohe Gast ihnen zu sagen hat.",
+     "en": "The people in the divided city listen carefully to what the distinguished guest has to say to them.",
+     "look": "close-up of attentive faces in a large crowd"
+    },
+    {
+     "text": "Alle freien Menschen, wo immer sie leben mögen, sind nach seinen Worten Bürger Berlins.",
+     "en": "All free men, wherever they may live, are citizens of Berlin according to his words.",
+     "look": "people waving small flags in a large gathering"
+    },
+    {
+     "text": "Er selbst erklärt auf Deutsch, dass er als freier Mensch stolz darauf sei.",
+     "en": "He himself explains in German that he is proud of it as a free man.",
+     "look": "a politician smiling and looking at notes on a lectern"
+    },
+    {
+     "text": "Diese deutliche Botschaft wird über das Radio direkt in die Wohnzimmer der Bürger übertragen.",
+     "en": "This clear message is broadcast via radio directly into the living rooms of the citizens.",
+     "look": "an old radio sitting on a wooden table in a living room"
+    },
+    {
+     "text": "Auch im Fernsehen verfolgen die Menschen die Livebilder der großen Veranstaltung im Juni neunzehnhundertdreiundsechzig.",
+     "en": "People also follow the live pictures of the big event in June 1963 on television.",
+     "look": "a small television screen showing a black and white broadcast"
+    },
+    {
+     "text": "Die weltweite Resonanz zeigt, welche enorme Symbolkraft dieser historische Tag für den gesamten Westen hat.",
+     "en": "The worldwide response shows what enormous symbolic power this historic day has for the entire West.",
+     "look": "newspapers stacked on a table with headlines"
+    },
+    {
+     "text": "Später greifen andere Persönlichkeiten diese bekannte sprachliche Formel für ihre eigenen politischen Anliegen auf.",
+     "en": "Later, other personalities take up this well-known linguistic formula for their own political concerns.",
+     "look": "a person holding a microphone at a modern press conference"
+    },
+    {
+     "text": "So erinnert eine US-Politikerin während der Kriege in den neunziger Jahren an diese historische Parallele.",
+     "en": "Thus, a US politician reminds people of this historical parallel during the wars in the nineties.",
+     "look": "a female politician speaking at a podium"
+    },
+    {
+     "text": "Ein brasilianischer Autor beendet sogar das erste Kapitel seines Buches mit diesem unvergessenen Zitat.",
+     "en": "A Brazilian author even ends the first chapter of his book with this unforgettable quote.",
+     "look": "an open book lying on a desk next to a pen"
+    }
+   ]
+  },
+  {
+   "title": "Lasst sie nach Berlin kommen",
+   "lines": [
+    {
+     "text": "Der amerikanische Staatsgast notiert sich vor seinem großen Auftritt mehrere wichtige Sätze.",
+     "en": "The American state guest notes down several important sentences before his big appearance.",
+     "look": "a close-up of a handwritten paper with notes on a wooden desk"
+    },
+    {
+     "text": "Darunter steht auch der klare Aufruf, dass man nach Berlin kommen soll.",
+     "en": "Among them is also the clear call that people should come to Berlin.",
+     "look": "a hand holding a fountain pen writing on a sheet of paper"
+    },
+    {
+     "text": "Diesen konkreten Satz nutzt der Präsident in seiner Ansprache genau viermal.",
+     "en": "The president uses this specific sentence exactly four times in his speech.",
+     "look": "a microphone standing on a wooden lectern with an audience in the background"
+    },
+    {
+     "text": "Jedes Mal warnt er dabei vor der ständigen Verharmlosung des Kommunismus.",
+     "en": "Each time he warns against the constant trivialization of communism.",
+     "look": "people in a large hall listening intently with serious expressions"
+    },
+    {
+     "text": "Beim vierten Mal entscheidet sich der Gast für einen ganz besonderen Schritt.",
+     "en": "The fourth time, the guest decides on a very special step.",
+     "look": "a politician standing at a podium looking directly into a microphone"
+    },
+    {
+     "text": "Die Menschen auf dem Rathausplatz hören diese Worte live und direkt.",
+     "en": "The people at the town hall square hear these words live and directly.",
+     "look": "a massive crowd of people standing tightly packed in front of a large building"
+    },
+    {
+     "text": "Zusammen mit dem berühmten Zitat prägt diese Warnung den gesamten historischen Tag.",
+     "en": "Together with the famous quote, this warning shapes the entire historic day.",
+     "look": "wide shot of a crowded square with banners and flags waving in the wind"
+    }
+   ]
+  },
+  {
+   "title": "Jubel und ein Dolmetscher",
+   "lines": [
+    {
+     "text": "Nach dem ersten Ausspruch des berühmten Satzes mit amerikanischem Akzent bricht sofort großer Jubel aus.",
+     "en": "After the first utterance of the famous sentence with an American accent, great cheers break out immediately.",
+     "look": "a crowd of people cheering and clapping on a large square"
+    },
+    {
+     "text": "Die Menge an dem Rathaus bejubelt den Gast aus den Vereinigten Staaten von Amerika sehr laut.",
+     "en": "The crowd at the town hall cheers the guest from the United States of America very loudly.",
+     "look": "people waving and smiling outdoors in front of a building"
+    },
+    {
+     "text": "Direkt beim nächsten Satz folgt dann ein hörbarer Sprechchor einer kleineren Gruppe im großen Publikum.",
+     "en": "Directly with the next sentence, an audible chanting chorus from a smaller group in the large audience follows.",
+     "look": "a small group of people in the crowd calling out together"
+    },
+    {
+     "text": "Der US-Präsident reagiert unmittelbar auf diesen Moment vor Ort und wendet sich an die anwesenden Menschen.",
+     "en": "The US president reacts immediately to this moment on site and turns to the people present.",
+     "look": "a man speaking into several microphones at a lectern"
+    },
+    {
+     "text": "Er sagt nach diesem Zwischenruf einen sehr persönlichen und freundlichen Satz zu den Zuhörern.",
+     "en": "After this interjection, he says a very personal and friendly sentence to the listeners.",
+     "look": "a close-up of a smiling man talking to a microphone"
+    },
+    {
+     "text": "Er erklärt öffentlich, dass er dem Dolmetscher sehr dankbar ist für die Übersetzung seines Deutschen.",
+     "en": "He states publicly that he is very grateful to the interpreter for translating his German.",
+     "look": "a man standing at a podium and gesturing with his hands"
+    },
+    {
+     "text": "Damit würdigt der amerikanische Staatsgast die Arbeit seines Sprachmittlers direkt vor tausenden Menschen auf dem Platz.",
+     "en": "With this, the American state guest appreciates the work of his language mediator directly in front of thousands of people on the square.",
+     "look": "a wide shot of a crowded square with people listening"
+    },
+    {
+     "text": "Dieser offizielle Auftritt im Juni neunzehnhundertdreiundsechzig bleibt den Bürgern im geteilten West-Berlin unvergessen.",
+     "en": "This official appearance in June 1963 remains unforgettable for the citizens in divided West Berlin.",
+     "look": "people standing close together listening intently on a street"
+    },
+    {
+     "text": "Die Reden und Rufe prägen diesen historischen Tag für die gesamte westliche Welt im Kalten Krieg.",
+     "en": "The speeches and calls shape this historic day for the entire Western world during the Cold War.",
+     "look": "microphones on a lectern with a city backdrop behind them"
+    },
+    {
+     "text": "Sowohl im Radio als auch im Fernsehen verfolgen die Menschen die Ereignisse live in ihren Stuben.",
+     "en": "Both on radio and on television, people follow the events live in their living rooms.",
+     "look": "an old radio set standing on a wooden table in a room"
+    },
+    {
+     "text": "Die akustische und visuelle Symbolik zeigt eine tiefe und dauerhafte Solidarität der Schutzmacht.",
+     "en": "The acoustic and visual symbolism shows a deep and lasting solidarity of the protecting power.",
+     "look": "a television screen showing grainy black and white images"
+    }
+   ]
+  },
+  {
+   "title": "Die US-Botschaft",
+   "lines": [
+    {
+     "text": "In den USA entstand in den neunzehnhundertachtziger Jahren eine bekannte Geschichte über den Auftritt.",
+     "en": "In the USA in the 1980s, a well-known story about the appearance emerged.",
+     "look": "people reading newspapers in a park in America"
+    },
+    {
+     "text": "Darin soll sich der amerikanische Staatsgast durch fehlerhafte Grammatik zum Gespött der Berliner gemacht haben.",
+     "en": "In it, the American state guest is said to have made himself a laughing stock of Berliners through faulty grammar.",
+     "look": "close-up of a vintage American television set showing a news broadcast"
+    },
+    {
+     "text": "Angeblich wurde der Satz damals im englischsprachigen Raum als ein süßes Gebäck verstanden.",
+     "en": "Allegedly, the sentence was understood back then in the English-speaking world as a sweet pastry.",
+     "look": "a baker placing pastries on a metal tray in a shop"
+    },
+    {
+     "text": "Genauer gesagt soll das berühmte Zitat damals fälschlicherweise als ein Berliner Pfannkuchen interpretiert worden sein.",
+     "en": "More precisely, the famous quote was allegedly misinterpreted back then as a jelly doughnut.",
+     "look": "close-up of a traditional German pastry on a white plate"
+    },
+    {
+     "text": "Deshalb sei im Publikum vor Ort sofort großes Gelächter über diesen angeblichen Grammatikfehler ausgebrochen.",
+     "en": "Therefore, great laughter supposedly broke out immediately among the audience on site about this alleged grammar mistake.",
+     "look": "crowd of people laughing and clapping outdoors"
+    },
+    {
+     "text": "Obwohl an dieser ganzen Darstellung angeblich nichts stimmt, erfreut sie sich in den Vereinigten Staaten großer Beliebtheit.",
+     "en": "Although supposedly nothing is true about this whole presentation, it enjoys great popularity in the United States.",
+     "look": "people browsing books in a public library in the United States"
+    },
+    {
+     "text": "Meistens wird dieser Ausspruch dort bis heute in diesem Sinne als ein bestimmter Krapfen zitiert.",
+     "en": "Mostly this saying is still cited there today in this sense as a specific doughnut.",
+     "look": "a person holding a newspaper with a headline about the US president"
+    },
+    {
+     "text": "Die älteste bekannte schriftliche Fundstelle dieser modernen Sage stammt aus einem britischen Roman.",
+     "en": "The oldest known written source of this modern legend comes from a British novel.",
+     "look": "an open hardcover book lying on a wooden table"
+    },
+    {
+     "text": "Dieser Roman wurde im neunzehnhundertdreiundachtzigsten Jahr veröffentlicht und sorgte für weitere Verbreitung.",
+     "en": "This novel was published in the year 1983 and caused further dissemination.",
+     "look": "pages of a book being turned by hand"
+    },
+    {
+     "text": "Eine renommierte Zeitung aus New York griff die Behauptung wenig später in einer Rezension auf.",
+     "en": "A renowned newspaper from New York picked up the claim a little later in a review.",
+     "look": "stacks of newspapers piled on a wooden desk"
+    },
+    {
+     "text": "In der deutschen Übersetzung der US-Botschaft vom selben Tag wurde der Satz leicht geändert.",
+     "en": "In the German translation of the US Embassy from the same day, the sentence was slightly changed.",
+     "look": "an official government building with an American flag flying outside",
+     "tag": "US-BOTSCHAFT"
+    },
+    {
+     "text": "Dort lautet dieser offizielle Text genauer gesagt ganz anders als in der tatsächlichen Rede.",
+     "en": "There, this official text sounds quite different than in the actual speech to be exact.",
+     "look": "typewriter typing text on a blank sheet of paper"
+    },
+    {
+     "text": "Der Satz lautet dort: Ich bin dem Dolmetscher dankbar, dass er mein Deutsch noch besser übersetzt hat.",
+     "en": "The sentence there reads: I am grateful to the interpreter for translating my German even better.",
+     "look": "an interpreter speaking into a microphone with headphones on"
+    },
+    {
+     "text": "Genau auf diese schriftliche Passage bezog sich das darauf folgende Gelächter im Publikum.",
+     "en": "Precisely this written passage referred to the subsequent laughter in the audience.",
+     "look": "people smiling and talking together at an official event"
+    }
+   ]
+  },
+  {
+   "title": "Die moderne Sage aus den USA",
+   "lines": [
+    {
+     "text": "In den Vereinigten Staaten taucht in den achtziger Jahren des zwanzigsten Jahrhunderts eine merkwürdige Geschichte auf.",
+     "en": "In the United States in the 1980s, a strange story appears.",
+     "look": "a person reading a book in a modern room"
+    },
+    {
+     "text": "Angeblich soll der berühmte Satz von den Menschen in der Stadt damals als ein Gebäck verstanden worden sein.",
+     "en": "Allegedly, the famous sentence is said to have been understood by the people in the city back then as a pastry.",
+     "look": "a close-up of a sweet pastry on a plate"
+    },
+    {
+     "text": "Die Rede ist von einem Berliner Pfannkuchen, auf Englisch meist als jelly doughnut bezeichnet.",
+     "en": "The talk is of a Berliner Pfannkuchen, referred to in English mostly as a jelly doughnut.",
+     "look": "a sweet pastry filled with jam on a bakery counter"
+    },
+    {
+     "text": "Dieser Roman trägt den Titel Berlin Game und stammt aus der Feder des bekannten Autors Len Deighton.",
+     "en": "This novel bears the title Berlin Game and comes from the pen of the well-known author Len Deighton.",
+     "look": "the cover of an old paperback book"
+    },
+    {
+     "text": "Darin ist die Behauptung über den sprachlichen Fehler allerdings ganz sicher nicht einmal ernst gemeint gewesen.",
+     "en": "In it, however, the claim about the linguistic error was certainly not even meant seriously.",
+     "look": "pages of a novel with printed text"
+    },
+    {
+     "text": "Eine bekannte Zeitung aus New York greift die Geschichte in einer Rezension des Buches kurze Zeit später auf.",
+     "en": "A well-known newspaper from New York picks up the story a short time later in a review of the book.",
+     "look": "someone reading a large daily newspaper"
+    },
+    {
+     "text": "In jener Besprechung wird die Behauptung dann offenbar direkt für die absolute Wahrheit gehalten.",
+     "en": "In that review, the claim is then apparently directly taken for the absolute truth.",
+     "look": "close-up of newspaper columns with text"
+    },
+    {
+     "text": "Eine Glosse in derselben Zeitung im April neunzehnhundertachtundachtzig bringt die Erzählung schließlich völlig losgelöst unter.",
+     "en": "A gloss in the same newspaper in April 1988 finally places the narrative completely detached.",
+     "look": "a printed newspaper page lying on a desk",
+     "tag": "APRIL 1988"
+    }
+   ]
+  },
+  {
+   "title": "Verbreitung der Legende",
+   "lines": [
+    {
+     "text": "Die älteste bekannte Fundstelle dieser Behauptung stammt aus dem Jahr eintausendneunhundertdreiundachtzig.",
+     "en": "The oldest known source of this claim dates from the year 1983.",
+     "look": "a book lying open on a wooden table"
+    },
+    {
+     "text": "Der britische Autor Len Deighton veröffentlicht damals seinen Roman Berlin Game.",
+     "en": "The British author Len Deighton publishes his novel Berlin Game back then.",
+     "look": "a person turning the pages of a paperback book",
+     "tag": "1983 ROMAN"
+    },
+    {
+     "text": "In der Buchkritik einer bekannten New Yorker Zeitung wird die Darstellung schließlich aufgegriffen.",
+     "en": "In the book review of a well-known New York newspaper, the presentation is finally picked up.",
+     "look": "a close-up of printed newspaper columns on paper"
+    },
+    {
+     "text": "Dort nehmen die Leser den vermeintlichen Grammatikfehler offenbar direkt für die absolute historische Wahrheit.",
+     "en": "There, readers apparently take the alleged grammatical error directly for absolute historical truth.",
+     "look": "a person reading a broadsheet newspaper in a library"
+    },
+    {
+     "text": "Eine Glosse in genau diesem Blatt bringt die Geschichte am dreißigsten April neunzehnhundertachtundachtzig heraus.",
+     "en": "A gloss in this exact paper brings out the story on 30 April 1988.",
+     "look": "a hand pointing at a printed article on a page"
+    },
+    {
+     "text": "Die Erzählung erscheint nun völlig losgelöst von der ursprünglichen literarischen Quelle.",
+     "en": "The narrative now appears completely detached from the original literary source.",
+     "look": "a person folding a newspaper and placing it on a desk"
+    },
+    {
+     "text": "Sogar sehr seriöse Medien wie die BBC oder The Guardian verbreiten die Darstellung weiter.",
+     "en": "Even very serious media outlets like the BBC or The Guardian further disseminate the representation.",
+     "look": "a vintage television set standing on a small table"
+    },
+    {
+     "text": "Auch der Sender NBC kolportiert die Geschichte mit dem angeblichen Fettgebäck im Programm.",
+     "en": "The NBC broadcaster also carries the story with the alleged pastry in its program.",
+     "look": "a microphone standing in a broadcasting studio"
+    }
+   ]
+  },
+  {
+   "title": "Grammatik und Berliner Sprache",
+   "lines": [
+    {
+     "text": "In den Vereinigten Staaten hielt sich hartnäckig die Erzählung über einen angeblichen grammatikalischen Fehler des Präsidenten.",
+     "en": "In the United States, the story of an alleged grammatical error by the president persisted stubbornly.",
+     "look": "people reading old newspapers in a library in America"
+    },
+    {
+     "text": "Demnach soll der berühmte Ausspruch von den Menschen vor Ort als süßes Gebäck verstanden worden sein.",
+     "en": "Accordingly, the famous statement was said to have been understood by the locals as sweet pastry.",
+     "look": "a bakery display case with various sweet baked goods"
+    },
+    {
+     "text": "Im englischen Sprachraum wird das Zitat deshalb bis heute meistens mit einem bestimmten Begriff für Pfannkuchen zitiert.",
+     "en": "In the English-speaking world, the quote is therefore still mostly cited today with a specific term for pancakes.",
+     "look": "a person in a kitchen holding a baked pastry in their hand"
+    },
+    {
+     "text": "Doch an dieser ganzen Darstellung stimmt schlichtweg überhaupt nichts, wie ein Blick auf die deutsche Grammatik zeigt.",
+     "en": "Yet simply nothing at all is true about this entire presentation, as a look at German grammar shows.",
+     "look": "an open grammar book lying on a wooden desk"
+    },
+    {
+     "text": "Der unbestimmte Artikel ist im Deutschen bei Nomen als Stellvertreter einer Klasse nämlich vollkommen korrekt.",
+     "en": "The indefinite article is completely correct in German for nouns as representatives of a class.",
+     "look": "a hand pointing at a printed sentence in a German textbook"
+    },
+    {
+     "text": "Dazu kommt eine sprachliche Besonderheit aus der deutschen Hauptstadt selbst, die die Legende weiter entlarvt.",
+     "en": "In addition, there is a linguistic peculiarity from the German capital itself that further exposes the legend.",
+     "look": "a street sign in Berlin showing a city district name"
+    },
+    {
+     "text": "In Berlin nennt man den Berliner Pfannkuchen ohnehin nicht Berliner, sondern schlicht und einfach Pfannkuchen.",
+     "en": "In Berlin, the Berliner pancake is not called Berliner anyway, but simply and plainly pancake.",
+     "look": "powdered pastries lying on a tray in a bakery"
+    },
+    {
+     "text": "Der historische Satz des amerikanischen Staatsgastes war somit grammatikalisch absolut korrekt und wurde vor der Rede geprüft.",
+     "en": "The historical sentence of the American state guest was thus grammatically absolutely correct and was checked before the speech.",
+     "look": "a typewritten speech document with handwritten notes on a table"
+    }
+   ]
+  },
+  {
+   "title": "Das Erbe der Rede",
+   "lines": [
+    {
+     "text": "Was bleibt von diesem historischen Besuch im Juni neunzehnhundertdreiundsechzig?",
+     "en": "What remains of this historic visit in June 1963?",
+     "look": "black and white footage of a large crowd waving in Berlin"
+    },
+    {
+     "text": "Die Rede fand einen ganz besonderen Weg in die weltweite Geschichte.",
+     "en": "The speech found a very special path into worldwide history.",
+     "look": "a large heavy book lying open on a wooden table"
+    },
+    {
+     "text": "Das Dokument wurde offiziell in das Weltdokumentenerbe der UNESCO aufgenommen.",
+     "en": "The document was officially included in the UNESCO Memory of the World register.",
+     "look": "a close-up of a framed official document on a wall",
+     "tag": "UNESCO-ERBE"
+    },
+    {
+     "text": "Doch nicht nur das Papier ist heute von bleibendem Wert.",
+     "en": "However, not only the paper is of lasting value today.",
+     "look": "fingers gently turning the pages of an old archive folder"
+    },
+    {
+     "text": "Das Original des Zettels mit den handschriftlichen Notizen ist erhalten geblieben.",
+     "en": "The original slip of paper with the handwritten notes has been preserved.",
+     "look": "a small piece of paper with handwritten notes behind protective glass"
+    },
+    {
+     "text": "Heute kann man diesen Zettel direkt in der Bundeshauptstadt mit eigenen Augen betrachten.",
+     "en": "Today, one can view this slip of paper directly in the federal capital with one's own eyes.",
+     "look": "people walking through a modern building lobby looking at a display case"
+    },
+    {
+     "text": "Das Ausstellungsstück hat einen sehr prominenten Platz gefunden.",
+     "en": "The exhibit has found a very prominent place.",
+     "look": "a modern building interior with a brightly lit exhibition area"
+    },
+    {
+     "text": "Es ist im Foyer des Bundeskanzleramtes in Berlin für Besucher ausgestellt.",
+     "en": "It is exhibited for visitors in the foyer of the Federal Chancellery in Berlin.",
+     "look": "a security guard standing near a glass exhibition case in a large hall"
+    },
+    {
+     "text": "Dieses besondere Ausstellungsstück hat eine ganz eigene politische Vorgeschichte.",
+     "en": "This special exhibit has a very unique political background history.",
+     "look": "two politicians shaking hands in front of cameras"
+    },
+    {
+     "text": "Es handelte sich nämlich um ein persönliches Staatsgeschenk.",
+     "en": "It was actually a personal state gift.",
+     "look": "an official gift box being opened on a polished wooden desk"
+    },
+    {
+     "text": "Der amerikanische Präsident Barack Obama überreichte das Dokument damals an Angela Merkel.",
+     "en": "US President Barack Obama presented the document to Angela Merkel back then.",
+     "look": "two prominent political figures talking in a brightly lit room"
+    },
+    {
+     "text": "Somit schlägt der berühmte Satz eine Brücke bis in die Gegenwart.",
+     "en": "Thus, the famous sentence builds a bridge right into the present day.",
+     "look": "modern visitors looking at historical exhibits in a museum"
+    },
+    {
+     "text": "Ein einziger Satz hat die geteilte Stadt damals tief im Herzen berührt.",
+     "en": "A single sentence deeply touched the divided city in its heart back then.",
+     "look": "people standing closely together on a public square looking upwards"
+    }
+   ]
+  }
+ ]
+}
