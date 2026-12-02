@@ -1,6 +1,6 @@
 {
  "date": "2026-12-02",
- "checked_at": "2026-12-02T03:13:18Z",
+ "checked_at": "2026-12-02T03:28:23Z",
  "waiting": [
   [
    "schwarzmarkt",
@@ -15,8 +15,6 @@
  ],
  "reserve": [],
  "actions": [
-  "kennedy-berlin skipped after 2 failed builds",
-  "stock 2 waiting + 0 reserve; build of gi-familien started",
   "1 scripts ready, 1 videos missing; writing the next script"
  ]
 }
