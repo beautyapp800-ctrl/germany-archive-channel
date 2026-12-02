@@ -1,6 +1,6 @@
 {
  "date": "2026-12-02",
- "checked_at": "2026-12-02T04:43:45Z",
+ "checked_at": "2026-12-02T04:58:50Z",
  "waiting": [
   [
    "schwarzmarkt",
@@ -11,10 +11,15 @@
    "vertriebene",
    "built",
    null
+  ],
+  [
+   "gi-familien",
+   "built",
+   null
   ]
  ],
  "reserve": [],
  "actions": [
-  "1 scripts ready, 1 videos missing; writing the next script"
+  "gi-familien: built but not on YouTube; upload started again"
  ]
 }
