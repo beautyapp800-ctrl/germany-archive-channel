@@ -116,6 +116,8 @@
  {
   "slug": "gi-familien",
   "state": "built",
-  "run_id": "46800941256"
+  "run_id": "46800941256",
+  "doubt": "the state knows videos the list lacks: ['MGwhaaZnV30']",
+  "doubt_mailed": true
  }
 ]
