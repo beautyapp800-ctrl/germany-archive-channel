@@ -1,6 +1,6 @@
 {
- "date": "2026-12-01",
- "checked_at": "2026-12-01T03:54:01Z",
+ "date": "2026-12-02",
+ "checked_at": "2026-12-02T00:12:22Z",
  "waiting": [
   [
    "schwarzmarkt",
@@ -15,6 +15,6 @@
  ],
  "reserve": [],
  "actions": [
-  "kennedy-berlin: build failed (run 46566355972); the next topic goes first"
+  "vertriebene: built but not on YouTube; upload started again"
  ]
 }
