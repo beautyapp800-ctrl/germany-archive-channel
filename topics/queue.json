@@ -425,7 +425,8 @@
     "germany economy",
     "german industry"
    ],
-   "status": "queued"
+   "status": "queued",
+   "script_fails": 1
   }
  ]
 }
