@@ -1,6 +1,6 @@
 {
  "date": "2026-12-05",
- "checked_at": "2026-12-05T00:11:27Z",
+ "checked_at": "2026-12-05T00:26:32Z",
  "waiting": [
   [
    "schwarzmarkt",
@@ -20,8 +20,6 @@
  ],
  "reserve": [],
  "actions": [
-  "vertriebene: built but not on YouTube; upload started again",
-  "gi-familien: built but not on YouTube; upload started again",
   "0 scripts ready, 1 videos missing; writing the next script"
  ]
 }
