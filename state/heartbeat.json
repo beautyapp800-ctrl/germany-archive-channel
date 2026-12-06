@@ -1,6 +1,6 @@
 {
  "date": "2026-12-06",
- "checked_at": "2026-12-06T01:47:09Z",
+ "checked_at": "2026-12-06T02:02:12Z",
  "waiting": [
   [
    "schwarzmarkt",
@@ -20,7 +20,6 @@
  ],
  "reserve": [],
  "actions": [
-  "slot 2026-12-06T16:00:00Z not checked, not sure about the channel: the state knows videos the list lacks: ['MGwhaaZnV30']",
-  "0 scripts ready, 1 videos missing; writing the next script"
+  "slot 2026-12-06T16:00:00Z not checked, not sure about the channel: the state knows videos the list lacks: ['MGwhaaZnV30']"
  ]
 }
