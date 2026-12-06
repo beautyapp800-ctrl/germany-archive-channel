@@ -1,6 +1,6 @@
 {
- "date": "2026-12-05",
- "checked_at": "2026-12-05T23:46:28Z",
+ "date": "2026-12-06",
+ "checked_at": "2026-12-06T00:01:36Z",
  "waiting": [
   [
    "schwarzmarkt",
@@ -20,6 +20,9 @@
  ],
  "reserve": [],
  "actions": [
-  "slot 2026-12-06T16:00:00Z not checked, not sure about the channel: the state knows videos the list lacks: ['MGwhaaZnV30']"
+  "slot 2026-12-06T16:00:00Z not checked, not sure about the channel: the state knows videos the list lacks: ['MGwhaaZnV30']",
+  "vertriebene: built but not on YouTube; upload started again",
+  "gi-familien: built but not on YouTube; upload started again",
+  "0 scripts ready, 1 videos missing; writing the next script"
  ]
 }
