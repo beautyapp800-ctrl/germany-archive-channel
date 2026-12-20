@@ -1,6 +1,6 @@
 {
  "date": "2026-12-20",
- "checked_at": "2026-12-20T01:58:44Z",
+ "checked_at": "2026-12-20T02:13:51Z",
  "waiting": [
   [
    "vertriebene",
@@ -16,7 +16,6 @@
  "reserve": [],
  "actions": [
   "slot 2026-12-20T16:00:00Z not checked, not sure about the channel: the state knows videos the list lacks: ['MGwhaaZnV30']",
-  "0 scripts ready, 1 videos missing; writing the next script",
   "WARNING: nothing scheduled yet for 2026-12-20T16:00:00Z"
  ]
 }
