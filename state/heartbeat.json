@@ -1,6 +1,6 @@
 {
- "date": "2026-12-20",
- "checked_at": "2026-12-20T15:48:03Z",
+ "date": "2026-12-21",
+ "checked_at": "2026-12-21T00:04:05Z",
  "waiting": [
   [
    "vertriebene",
@@ -15,7 +15,8 @@
  ],
  "reserve": [],
  "actions": [
-  "slot 2026-12-20T16:00:00Z not checked, not sure about the channel: the state knows videos the list lacks: ['MGwhaaZnV30']",
-  "WARNING: nothing scheduled yet for 2026-12-20T16:00:00Z"
+  "vertriebene: built but not on YouTube; upload started again",
+  "gi-familien: built but not on YouTube; upload started again",
+  "0 scripts ready, 1 videos missing; writing the next script"
  ]
 }
