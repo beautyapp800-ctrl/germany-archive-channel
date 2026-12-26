@@ -1,6 +1,6 @@
 {
  "date": "2026-12-26",
- "checked_at": "2026-12-26T01:56:04Z",
+ "checked_at": "2026-12-26T02:11:07Z",
  "waiting": [
   [
    "vertriebene",
@@ -15,7 +15,6 @@
  ],
  "reserve": [],
  "actions": [
-  "0 scripts ready, 1 videos missing; writing the next script",
   "WARNING: nothing scheduled yet for 2026-12-27T16:00:00Z"
  ]
 }
