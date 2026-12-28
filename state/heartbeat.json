@@ -1,6 +1,6 @@
 {
  "date": "2026-12-28",
- "checked_at": "2026-12-28T00:07:24Z",
+ "checked_at": "2026-12-28T00:22:28Z",
  "waiting": [
   [
    "vertriebene",
@@ -15,8 +15,6 @@
  ],
  "reserve": [],
  "actions": [
-  "vertriebene: built but not on YouTube; upload started again",
-  "gi-familien: built but not on YouTube; upload started again",
   "0 scripts ready, 1 videos missing; writing the next script"
  ]
 }
